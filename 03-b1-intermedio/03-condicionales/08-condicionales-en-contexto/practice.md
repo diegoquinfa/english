@@ -47,7 +47,7 @@
 1. «If I ___ you, I'd wait.» a) am b) was c) were d) would be
 2. «If you had told me, I ___ you.» a) would help b) would have helped c) helped d) will help
 3. «If we leave now, we ___ before dark.» a) would arrive b) arrived c) will arrive d) arriving
-4. «If you ___ send me the file, I'd be grateful.» a) could b) can to c) would d) will
+4. «If you ___ send me the file, I'd be grateful.» a) could b) can to c) would to d) will
 5. «I wish you ___ more careful.» a) are b) will be c) would be d) were being
 
 <details><summary>Respuestas</summary>
@@ -63,7 +63,7 @@ C1. c · C2. b · C3. c · C4. a · C5. c
 1. *If I ___ you, I'd wait a few days.* — a) am · b) were · c) was · d) would be
 2. *If you had told me, I ___ you.* — a) would help · b) helped · c) would have helped · d) will help
 3. *If we leave now, we ___ before dark.* — a) would arrive · b) arrived · c) arriving · d) will arrive
-4. *If you ___ send me the file, I'd be grateful.* — a) could · b) can to · c) would · d) will
+4. *If you ___ send me the file, I'd be grateful.* — a) could · b) can to · c) would to · d) will
 5. *I wish you ___ more careful.* — a) are · b) will be · c) would be · d) were being
 6. *Unless we book soon, we ___ the table.* — a) would lose · b) lost · c) lose · d) will lose
 7. *We can finish today as long as everyone ___.* — a) will help · b) helps · c) helped · d) helping

@@ -60,7 +60,7 @@ C1. a · C2. b · C3. c · C4. b · C5. a
 
 ## 7. Autoevaluación
 
-1. «I ___ for the shoes by card.» — a) paid · b) pay · c) paying · d) to pay
+1. «I ___ for the shoes by card yesterday.» — a) paid · b) pay · c) paying · d) to pay
 2. «The shop gave me a full ___ because the item was damaged.» — a) discount · b) receipt · c) refund · d) delivery
 3. «You can follow your parcel with the ___ number.» — a) receipt · b) warranty · c) basket · d) tracking
 4. «This size is ___ stock, but we can order it.» — a) in · b) on · c) out of · d) off

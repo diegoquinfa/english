@@ -65,7 +65,7 @@ C1. b · C2. c · C3. b · C4. a · C5. b
 3. *She has never ___ a horse.* — a) ride · b) rode · c) ridden · d) riding
 4. *___ they ever lived abroad?* — a) Have · b) Has · c) Did · d) Are
 5. *«Have you ever met her?» «Yes, I ___.»* — a) did · b) have · c) am · d) do
-6. ¿Cuál es correcta? — a) I haven't never won. · b) I've never won. · c) I never have won. · d) I've ever won.
+6. ¿Cuál es correcta? — a) I haven't never won. · b) I've never won. · c) I've never win. · d) I've ever won.
 7. *He has never ___ to London.* — a) go · b) went · c) been · d) be
 8. *We've been ___ Paris twice.* — a) in · b) at · c) to · d) on
 

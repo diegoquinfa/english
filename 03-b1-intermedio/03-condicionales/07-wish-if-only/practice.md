@@ -67,7 +67,7 @@ C1. b · C2. c · C3. b · C4. c · C5. b
 5. *If only I ___ earlier!* — a) knew · b) would know · c) know · d) had known
 6. *I hope you ___ the exam.* — a) would pass · b) pass · c) passed · d) had passed
 7. *She wishes she ___ speak French.* — a) could · b) can · c) would can · d) will
-8. *I wish you ___ to me.* — a) listen · b) listened · c) would listen · d) will listen
+8. *I wish you ___ to me.* — a) listen · b) listening · c) would listen · d) will listen
 
 <details><summary>Respuestas y por qué</summary>
 

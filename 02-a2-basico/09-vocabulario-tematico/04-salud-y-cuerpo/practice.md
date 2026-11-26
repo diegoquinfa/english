@@ -63,7 +63,7 @@ C1. a · C2. a · C3. b · C4. c · C5. a
 1. «I have a ___ nose and I keep sneezing.» — a) runny · b) running · c) rainy · d) liquid
 2. «You should ___ down on salt.» — a) go · b) take · c) make · d) cut
 3. «He got a ___ at the beach; his skin is red.» — a) cold · b) sunburn · c) cough · d) sprain
-4. «I ___ out three times a week.» — a) make · b) take · c) work · d) go
+4. «I ___ out at the gym three times a week.» — a) make · b) take · c) work · d) go
 5. «A balanced ___ includes fruit and vegetables.» — a) diet · b) food · c) meal · d) plate
 6. «You ___ lift heavy things with a bad back.» — a) should · b) must · c) can · d) shouldn't
 7. «She ___ up smoking last year.» — a) put · b) gave · c) took · d) made

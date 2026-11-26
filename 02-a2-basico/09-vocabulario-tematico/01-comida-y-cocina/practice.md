@@ -64,7 +64,7 @@ C1. a · C2. b · C3. c · C4. c · C5. b
 2. «___ the cake at 180 degrees for thirty minutes.» — a) Boil · b) Fry · c) Bake · d) Stir
 3. «I ___ the dishes after dinner.» — a) make · b) take · c) do · d) cook
 4. «We ___ breakfast at eight.» — a) do · b) make · c) take · d) have
-5. «Add a ___ of salt to the sauce.» — a) slice · b) pinch · c) handful · d) spoonful
+5. «Add a ___ of salt to the sauce.» — a) slice · b) pinch · c) handful · d) bottle
 6. «___ the pasta in hot water for eight minutes.» — a) Fry · b) Bake · c) Roast · d) Boil
 7. «We rarely ___ out; we cook at home.» — a) eat · b) make · c) do · d) take
 8. «Fry the eggs in a frying ___.» — a) pan · b) board · c) oven · d) bowl

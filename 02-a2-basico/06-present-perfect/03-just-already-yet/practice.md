@@ -61,7 +61,7 @@ C1. c · C2. b · C3. b · C4. c · C5. c
 ## 7. Autoevaluación
 
 1. *I've ___ finished my homework.* (hace un momento) — a) yet · b) just · c) ever · d) never
-2. *We've ___ eaten, thanks.* — a) yet · b) just · c) already · d) ever
+2. *We've ___ eaten, thanks.* — a) yet · b) yesterday · c) already · d) ever
 3. *I haven't tidied my room ___.* — a) already · b) just · c) yet · d) ever
 4. *Have you booked the tickets ___?* — a) already · b) just · c) yet · d) never
 5. *She has ___ arrived.* (hace un momento) — a) yet · b) just · c) already · d) ever
@@ -72,7 +72,7 @@ C1. c · C2. b · C3. b · C4. c · C5. c
 <details><summary>Respuestas y por qué</summary>
 
 1. b) just — «hace un momento» se marca con *just*.
-2. c) already — *already* afirma que la acción está hecha.
+2. c) already — *already* afirma que la acción está hecha y va con el perfecto.
 3. c) yet — negativa: *not … yet*.
 4. c) yet — pregunta sobre algo pendiente.
 5. b) just — la acción acaba de ocurrir.

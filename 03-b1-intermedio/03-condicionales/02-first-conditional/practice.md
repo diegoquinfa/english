@@ -48,7 +48,7 @@
 2. «If you study, you ___ the exam tomorrow.» a) pass b) passed c) will pass d) passing
 3. «If you need help, ___ me.» a) call b) called c) will call d) calling
 4. «If you don't hurry now, you ___ the train.» a) miss b) missed c) missing d) will miss
-5. «We ___ go out if the weather is good.» a) can b) could c) will can d) can to
+5. «We ___ go out if the weather is good.» a) can b) could to c) will can d) can to
 
 <details><summary>Respuestas</summary>
 
@@ -64,7 +64,7 @@ C1. b · C2. c · C3. a · C4. d · C5. a
 2. *If you study, you ___ the exam tomorrow.* — a) pass · b) passed · c) will pass · d) passing
 3. *If you need help, ___ me.* — a) call · b) called · c) will call · d) calling
 4. *If you don't hurry now, you ___ the train.* — a) miss · b) missed · c) missing · d) will miss
-5. *We ___ go out if the weather is good.* — a) can · b) could · c) will can · d) can to
+5. *We ___ go out if the weather is good.* — a) can · b) could to · c) will can · d) can to
 6. *If she doesn't come, we ___ without her.* — a) leave · b) left · c) will probably leave · d) leaving
 7. *I'll text you if the train ___ late.* — a) will be · b) is · c) was · d) being
 8. *If you see Maria, ___ her the news.* — a) tell · b) told · c) will tell · d) telling

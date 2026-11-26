@@ -60,18 +60,18 @@ C1. b · C2. c · C3. d · C4. a · C5. b
 
 ## 7. Autoevaluación
 
-1. «For a job interview, you should wear something ___.» — a) formal · b) casual · c) plain · d) loose
+1. «The opposite of casual, for clothes, is ___.» — a) formal · b) casual · c) plain · d) loose
 2. «I don't like patterns; I prefer ___ colours.» — a) striped · b) checked · c) floral · d) plain
 3. «Your shoes ___ your bag perfectly.» — a) suit · b) match · c) fit · d) wear
 4. «This jacket ___ jeans; they look great together.» — a) matches with · b) dresses · c) goes with · d) puts on
 5. «She always ___ a denim jacket at the weekend.» — a) wears · b) puts · c) takes · d) dresses
 6. «We're going to ___ up for the party.» — a) put · b) take · c) wear · d) dress
 7. «This shirt is made of ___; it's cool in summer.» — a) leather · b) cotton · c) wool · d) denim
-8. «He looked very ___ in his new suit.» — a) old-fashioned · b) checked · c) smart · d) plain
+8. «He looked very ___ in his new suit.» — a) striped · b) checked · c) smart · d) floral
 
 <details><summary>Respuestas y por qué</summary>
 
-1. a) formal — una entrevista pide ropa formal.
+1. a) formal — *formal* es lo contrario de *casual*.
 2. d) plain — sin estampado es *plain*.
 3. b) match — mismo color o dibujo es *match*.
 4. c) goes with — quedar bien juntos es *go with*.

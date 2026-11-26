@@ -67,7 +67,7 @@ C1. b · C2. a · C3. b · C4. c · C5. a
 5. *They ___ for two hours when the bus finally arrived.* — a) waited · b) had been waiting · c) have waited · d) were waited
 6. *She ___ him for years before they finally met.* — a) had been knowing · b) had known · c) had been know · d) was knowing
 7. *He ___ three letters before lunch.* — a) had written · b) had been writing · c) has written · d) was writing
-8. *We ___ tennis, so we were hot and thirsty.* — a) had been playing · b) had played · c) played · d) were play
+8. *We ___ tennis, so we were hot and thirsty.* — a) had been playing · b) had play · c) played · d) were play
 
 <details><summary>Respuestas y por qué</summary>
 

@@ -44,7 +44,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «The cake was made ___ chocolate.» a) by b) with c) of d) for
+1. «The cake was made ___ my grandmother's recipe.» a) by b) with c) of d) for
 2. «Hamlet was written ___ Shakespeare.» a) by b) with c) of d) from
 3. «The window was broken ___ a stone.» a) by b) with c) of d) for
 4. «The room was filled ___ smoke.» a) by b) with c) of d) for
@@ -60,7 +60,7 @@ C1. b · C2. a · C3. b · C4. b · C5. b
 
 ## 7. Autoevaluación
 
-1. *The cake was made ___ chocolate.* — a) by · b) with · c) of · d) for
+1. *The cake was made ___ my grandmother's recipe.* — a) by · b) with · c) of · d) for
 2. *Hamlet was written ___ Shakespeare.* — a) by · b) with · c) of · d) from
 3. *The window was broken ___ a stone.* — a) by · b) with · c) of · d) for
 4. *The room was filled ___ smoke.* — a) by · b) with · c) of · d) for
@@ -71,7 +71,7 @@ C1. b · C2. a · C3. b · C4. b · C5. b
 
 <details><summary>Respuestas y por qué</summary>
 
-1. b) with — el chocolate es el ingrediente.
+1. b) with — la receta es el medio, no el agente.
 2. a) by — Shakespeare es el autor.
 3. b) with — la piedra es el medio.
 4. b) with — *filled* pide *with*.

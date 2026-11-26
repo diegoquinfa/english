@@ -65,7 +65,7 @@ El español también comprime: «el hombre sentado junto a la ventana», «el co
 
 ## 4. Errores típicos de hispanohablantes
 
-1. ✗ *The man who sitting by the window is my aunt.* · ✓ **The man sitting by the window is my uncle.** — o *who is sitting*, pero no las dos cosas.
+1. ✗ *The man who sitting by the window is my uncle.* · ✓ **The man sitting by the window is my uncle.** — o *who is sitting*, pero no las dos cosas.
 2. ✗ *The car parking outside is mine.* · ✓ **The car parked outside is mine.** — el coche recibe la acción: *-ed*.
 3. ✗ *The book writing by Orwell is famous.* · ✓ **The book written by Orwell is famous.** — pasiva: participio.
 4. ✗ *The woman sat by the window is my aunt.* · ✓ **The woman sitting by the window is my aunt.** — activa: *-ing*.

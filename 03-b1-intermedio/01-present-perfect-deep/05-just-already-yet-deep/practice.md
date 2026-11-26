@@ -44,7 +44,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «I ___ finished; give me a minute.» a) have just b) just have c) have just now d) am just
+1. «I ___ finished the report; here it is.» a) have just b) just have c) have just now d) am just
 2. «She hasn't arrived ___.» a) already b) still c) yet d) ever
 3. «He ___ hasn't answered.» a) yet b) still c) already d) ever
 4. «Have you ___ been to London?» a) already b) yet c) ever d) still
@@ -60,7 +60,7 @@ C1. a · C2. c · C3. b · C4. c · C5. c
 
 ## 7. Autoevaluación
 
-1. *I ___ finished; give me a minute.* — a) have just · b) just have · c) have just now · d) am just
+1. *I ___ finished the report; here it is.* — a) have just · b) just have · c) have just now · d) am just
 2. *She hasn't arrived ___.* — a) already · b) still · c) yet · d) ever
 3. *He ___ hasn't answered.* — a) yet · b) still · c) already · d) ever
 4. *Have you ___ been to London?* — a) already · b) yet · c) ever · d) still

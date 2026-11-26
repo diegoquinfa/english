@@ -66,7 +66,7 @@ C1. a · C2. d · C3. b · C4. c · C5. d
 4. «He ___ his exam and now he's happy.» — a) failed · b) lost · c) passed · d) approved
 5. «My ___ is paid at the end of the month.» — a) salary · b) cost · c) price · d) bill
 6. «I'm doing a ___ in engineering.» — a) career · b) study · c) grade · d) degree
-7. «She has a ___ -time job, three days a week.» — a) half · b) part · c) short · d) few
+7. «She has a ___ -time job, three days a week.» — a) full · b) part · c) short · d) few
 8. «We have to ___ a meeting every Monday.» — a) assist · b) go · c) attend · d) join
 
 <details><summary>Respuestas y por qué</summary>

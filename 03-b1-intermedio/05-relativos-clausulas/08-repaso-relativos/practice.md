@@ -65,7 +65,7 @@ C1. a · C2. b · C3. b · C4. b · C5. b
 3. «My brother, ___ lives in Rome, is a doctor.» — a) that · b) which · c) who · d) whose
 4. «The company ___ website crashed lost customers.» — a) who's · b) whose · c) which · d) that
 5. «The person ___ I spoke was helpful.» (formal) — a) to whom · b) to who · c) to that · d) to which
-6. «___ Maria who broke the window.» — a) It was · b) What was · c) There was · d) It is
+6. «___ Maria who broke the window.» — a) It was · b) What was · c) There was · d) It has
 7. «Walking home, ___ saw an accident.» — a) the accident · b) I · c) it · d) me
 8. ¿Qué evita repetir el sustantivo? — a) el relativo · b) el artículo · c) el adverbio · d) el adjetivo
 

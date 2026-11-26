@@ -66,7 +66,7 @@ C1. b · C2. c · C3. d · C4. b · C5. a
 4. «It's worth ___ this documentary.» — a) to watch · b) watch · c) watching · d) watched
 5. «The song has a ___ tune; I can't stop humming it.» — a) catchy · b) moving · c) gripping · d) predictable
 6. «The ending was so ___ that I cried.» — a) funny · b) catchy · c) boring · d) moving
-7. «We ___ the whole season in one weekend.» — a) saw · b) binge-watched · c) looked · d) viewed
+7. «We ___ the whole season in one weekend.» — a) listened · b) binge-watched · c) looked · d) read
 8. «The ___ includes some great songs.» — a) plot · b) cast · c) soundtrack · d) character
 
 <details><summary>Respuestas y por qué</summary>

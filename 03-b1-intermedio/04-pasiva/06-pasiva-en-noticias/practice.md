@@ -30,7 +30,7 @@
 
 1. Three men ___ (arrest) after the robbery.
 2. Two people ___ (injure) in the crash.
-3. The new law ___ (approve) yesterday.
+3. New law ___ (approve) by parliament yesterday.
 4. The match ___ (cancel) because of the rain.
 5. A missing child ___ (find) safe.
 

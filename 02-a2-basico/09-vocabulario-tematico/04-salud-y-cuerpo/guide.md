@@ -27,7 +27,7 @@ Las dolencias básicas ya las viste en A1: *a headache*, *a sore throat*, *a tem
 | ankle | /ˈæŋkl/ | tobillo |
 | wrist | /rɪst/ | muñeca |
 
-La *w* de *wrist* se pronuncia; la *k* de *knee* no. Para decir dónde duele: *in my back*, *on my shoulder*.
+Ni la *w* de *wrist* ni la *k* de *knee* se pronuncian. Para decir dónde duele: *in my back*, *on my shoulder*.
 
 ### 2.2 Dolencias nuevas
 

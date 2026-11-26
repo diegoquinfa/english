@@ -65,7 +65,7 @@ El español permite frases largas unidas por «y» y sujetos omitidos; el inglé
 4. **While I was looking for my passport, I heard my name over the loudspeaker.** — *Mientras buscaba mi pasaporte, oí mi nombre por el altavoz.* Nudo con interrupción.
 5. **A woman at the desk told me that the gate had changed.** — *Una mujer en el mostrador me dijo que la puerta había cambiado.* Discurso reportado.
 6. **I ran through the terminal, but the queue was enormous.** — *Corrí por la terminal, pero la cola era enorme.* Clímax con frases cortas.
-7. **By the time I reached the gate, the door had closed.** — *Cuando llegué a la puerta, la puerta se había cerrado.* Anterioridad.
+7. **By the time I reached the gate, the door had closed.** — *Cuando llegué a la puerta de embarque, la puerta se había cerrado.* Anterioridad.
 8. **I explained that my flight had been delayed, and she checked the screen.** — *Expliqué que mi vuelo se había retrasado y ella miró la pantalla.* Reacción y detalle.
 9. **In the end, she found me a seat on the next flight.** — *Al final, me encontró un asiento en el siguiente vuelo.* Desenlace.
 10. **I have never forgotten that lesson: read the screen twice.** — *Nunca he olvidado esa lección: mira la pantalla dos veces.* Coda con presente perfecto.

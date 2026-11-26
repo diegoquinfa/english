@@ -52,7 +52,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. started · A2. have been working · A3. have finished · A4. have just received · A5. have never worked
+A1. started · A2. have been working (o have worked) · A3. have finished · A4. have just received · A5. have never worked
 B1. I've been working here since 2020. · B2. I visited Japan in 2019. · B3. I've been learning Portuguese lately. · B4. The bridge has been repaired. · B5. I haven't finished the course yet.
 C1. b · C2. b · C3. c · C4. d · C5. b
 

@@ -44,7 +44,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «I'd like to ___ a flight to Rome.» a) book b) make c) do d) take
+1. «I'd like to ___ a flight to Rome.» a) book b) make c) do d) travel
 2. «We had to ___ trains in Lyon.» a) exchange b) change c) move d) get
 3. «She ___ the bus and walked home.» a) lost b) failed c) missed d) left
 4. «I only need a ___ ticket; I'm not coming back.» a) one-way b) return c) direct d) stopover
