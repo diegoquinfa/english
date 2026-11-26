@@ -1,24 +1,30 @@
 # Lecciones interactivas
 
-Clases en HTML con quiz de corrección inmediata. Son el complemento práctico del
-temario en Markdown: se hacen en el navegador y dan feedback al instante.
+Cada clase del temario tiene su propia lección HTML con quiz de corrección
+inmediata. No hay que buscarlas a mano: abre el índice.
 
-Cada lección es autocontenida, usa `../assets/lesson.css` y `../assets/quiz.js`,
-y enlaza a la clase de Markdown que la respalda.
+- [Índice navegable y filtrable de las 428 lecciones](index.html)
 
-| Lección | Clase que la respalda | Qué practicas |
-|---|---|---|
-| 0001 · To be sin dudar | A1-01 · El verbo to be | am/is/are, contracciones, preguntas |
-| 0002 · Preguntas con do y does | A1-02 · Preguntas do/does | auxiliares, orden, respuestas cortas |
-| 0003 · In, on, at | A1-09 · Preposiciones | tiempo y lugar |
-| 0004 · El pasado regular | A2-01 · Past simple | -ed, negativas, preguntas |
-| 0005 · Presente perfecto vs pasado | A2-06 · Present perfect | elección de tiempo |
-| 0006 · Comparativos | A2-03 · Comparaciones | -er, more, as...as |
-| 0007 · Condicionales | B1-03 · Condicionales | los cuatro tipos |
-| 0008 · Voz pasiva | B1-04 · Pasiva | transformación y uso |
-| 0009 · Phrasal verbs | B1-07 · Phrasal verbs | separable/inseparable |
-| 0010 · Sonidos /iː/ vs /ɪ/ | A1-07 · Vocales | pares mínimos |
+## Cómo funciona
 
-Para abrir una lección: `xdg-open lessons/0001-to-be.html`.
+- Cada `lesson.html` es autocontenido y usa `../assets/lesson.css` y
+  `../assets/quiz.js`.
+- El quiz se corrige al instante: marca la correcta, explica por qué y suma el
+  marcador. Sin JavaScript, la lección sigue siendo legible.
+- La lección se genera desde `guide.md` y `practice.md` con
+  `python3 tools/render_lesson.py <carpeta>`. No se edita a mano.
 
-Abre [index.html](index.html) para el índice navegable. Cada clase tiene su propia `lesson.html`.
+## Qué hay en una lección
+
+1. Objetivo de la clase.
+2. La idea en 60 segundos.
+3. La explicación (recortada a la sesión; el detalle vive en la guía).
+4. Cinco ejemplos.
+5. Ocho palabras de vocabulario.
+6. Ocho preguntas de autoevaluación.
+7. Fuente principal y enlace a la práctica completa.
+
+## Prueba
+
+`python3 tools/test_quiz.py` verifica en Chromium que un clic corrige y que el
+marcador avanza.
