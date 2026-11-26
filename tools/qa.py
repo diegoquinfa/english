@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Control de calidad del contenido de las clases.
+"""Control de calidad del contenido de las clases (estructura de 5 archivos).
 
     python3 tools/qa.py                  # resumen global
     python3 tools/qa.py --level 01       # un nivel
-    python3 tools/qa.py --errors         # solo problemas, clase por clase
+    python3 tools/qa.py --errors         # problemas clase por clase
     python3 tools/qa.py --batch 01-c01-b1
 """
 import json
@@ -12,20 +12,12 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SECTIONS = [
-    "## 0. Diagnóstico",
-    "## 1. La idea en 60 segundos",
-    "## 2. Explicación",
-    "## 3. Ejemplos",
-    "## 4. Errores típicos",
-    "## 5. Vocabulario",
-    "## 6. Práctica guiada",
-    "## 7. Autoevaluación",
-    "## 8. Producción libre",
-    "## 9. Preguntas para tu tutor",
-    "## 10. Repaso espaciado",
-    "## Fuentes",
-]
+
+GUIDE_SECTIONS = ["## 1. La idea", "## 2. Explicación", "## 3. Ejemplos",
+                  "## 4. Errores", "## 5. Vocabulario", "## Fuentes"]
+PRACTICE_SECTIONS = ["## 0. Diagnóstico", "## 6. Práctica guiada",
+                     "## 7. Autoevaluación", "## 8. Producción libre",
+                     "## 9. Preguntas para tu tutor", "## 10. Repaso espaciado"]
 
 
 def classes():
@@ -37,50 +29,82 @@ def classes():
                 yield level, course, c
 
 
-def check(path):
+def read(path):
     try:
-        text = open(path, encoding="utf-8").read()
+        return open(path, encoding="utf-8").read()
     except FileNotFoundError:
-        return ["sin archivo"], 0
+        return None
+
+
+def check(base):
     problems = []
-    for s in SECTIONS:
-        if s not in text:
-            problems.append(f"falta: {s}")
-    if "<details>" not in text:
-        problems.append("sin <details> (respuestas visibles)")
-    if text.count("<details>") < 2:
-        problems.append("menos de 2 bloques de respuestas")
-    if not re.search(r"/[^/\s]{1,20}/", text):
-        problems.append("sin transcripción IPA")
-    if "| Inglés |" not in text and "| Inglés" not in text:
-        problems.append("sin tabla de vocabulario")
-    if "README.md)" not in text:
-        problems.append("sin navegación")
-    if "Estado:** escrita" not in text and "Estado:** completada" not in text:
-        problems.append("estado no actualizado")
-    eng = len(re.findall(r"\b(the|to|of|and|is|are|you|I)\b", text))
-    if eng < 40:
-        problems.append("muy poco inglés en ejemplos")
-    lines = len(text.splitlines())
-    if lines < 90:
-        problems.append(f"corta ({lines} líneas)")
-    return problems, lines
+    readme = read(os.path.join(base, "README.md"))
+    guide = read(os.path.join(base, "guide.md"))
+    practice = read(os.path.join(base, "practice.md"))
+    lesson = read(os.path.join(base, "lesson.html"))
+    notes = read(os.path.join(base, "notes.md"))
+
+    for name, text in [("README.md", readme), ("guide.md", guide),
+                       ("practice.md", practice), ("lesson.html", lesson),
+                       ("notes.md", notes)]:
+        if text is None:
+            problems.append(f"falta {name}")
+
+    if readme:
+        if "Estado:** escrita" not in readme and "Estado:** completada" not in readme:
+            problems.append("README sin Estado: escrita")
+        for f in ("lesson.html", "guide.md", "practice.md", "notes.md"):
+            if f"]({f})" not in readme:
+                problems.append(f"README no enlaza {f}")
+        if "README.md)" not in readme:
+            problems.append("README sin navegación")
+
+    if guide:
+        for s in GUIDE_SECTIONS:
+            if s not in guide:
+                problems.append(f"guide falta: {s}")
+        rows = re.findall(r"^\|\s*[^|]+\|\s*/[^|]+/\s*\|", guide, re.M)
+        if len(rows) < 10:
+            problems.append(f"vocabulario con IPA insuficiente ({len(rows)})")
+        if len(re.findall(r"^\d+\.\s", guide, re.M)) < 10:
+            problems.append("menos de 10 ejemplos numerados")
+        if guide.count("✗") < 5 or guide.count("✓") < 5:
+            problems.append("menos de 5 pares ✗/✓")
+
+    if practice:
+        for s in PRACTICE_SECTIONS:
+            if s not in practice:
+                problems.append(f"practice falta: {s}")
+        if practice.count("<details>") < 2:
+            problems.append("practice con menos de 2 bloques de respuestas")
+        qs = re.findall(r"^\d+\.\s+.*a\).*b\).*c\).*d\)", practice, re.M)
+        if len(qs) < 8:
+            problems.append(f"autoevaluación incompleta ({len(qs)}/8)")
+
+    if lesson:
+        for needle in ('lang="es"', "assets/lesson.css", "assets/quiz.js",
+                       'class="quiz"', "data-correct", "lesson-nav"):
+            if needle not in lesson:
+                problems.append(f"lesson.html sin {needle}")
+        quizzes = lesson.count('class="quiz"')
+        correct = lesson.count("data-correct")
+        if quizzes < 8:
+            problems.append(f"lesson.html con {quizzes}/8 quizzes")
+        if correct != quizzes:
+            problems.append(f"lesson.html: {correct} data-correct para {quizzes} quizzes")
+
+    return problems, len(guide.splitlines()) if guide else 0
 
 
 def main():
     args = sys.argv[1:]
-    level_filter = None
-    batch_filter = None
-    if "--level" in args:
-        level_filter = args[args.index("--level") + 1]
-    if "--batch" in args:
-        batch_filter = args[args.index("--batch") + 1]
+    level_filter = args[args.index("--level") + 1] if "--level" in args else None
+    batch_filter = args[args.index("--batch") + 1] if "--batch" in args else None
     only_errors = "--errors" in args
 
     todo = list(classes())
     if level_filter:
         todo = [t for t in todo if t[0]["dir"].startswith(level_filter)]
-
     if batch_filter:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         from batch import batches
@@ -91,23 +115,21 @@ def main():
     total = ok = 0
     bad = []
     for level, course, c in todo:
-        path = os.path.join(ROOT, level["dir"], course["dir"], c["slug"], "README.md")
-        problems, lines = check(path)
+        base = os.path.join(ROOT, level["dir"], course["dir"], c["dir"])
+        problems, lines = check(base)
         total += 1
         if problems:
-            bad.append((level["dir"], course["dir"], c["slug"], problems, lines))
+            bad.append((level["dir"], course["dir"], c["dir"], problems, lines))
         else:
             ok += 1
-            if only_errors:
-                continue
 
     print(f"clases: {total} · completas: {ok} · con problemas: {len(bad)}")
     if only_errors:
         for lvl, crs, slug, problems, lines in bad:
-            print(f"\n{lvl}/{crs}/{slug} ({lines} líneas)")
+            print(f"\n{lvl}/{crs}/{slug} (guía {lines} líneas)")
             for p in problems:
                 print(f"  - {p}")
-    else:
+    elif bad:
         from collections import Counter
         counter = Counter(p.split(" (")[0] for *_, problems, _ in bad for p in problems)
         for k, v in counter.most_common():

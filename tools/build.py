@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Genera el arbol de carpetas del temario a partir de tools/curriculum.py.
+"""Genera indices y esqueletos del temario a partir de tools/curriculum.py.
 
-Uso:
-    python3 tools/build.py            # reconstruye toda la estructura
-    python3 tools/build.py --indexes  # solo regenera indices (README de nivel/curso/raiz)
+    python3 tools/build.py               # regenera indices (curso, nivel, raiz)
+    python3 tools/build.py --skeletons   # crea archivos faltantes de cada clase
+    python3 tools/build.py --reset       # BORRA los niveles y reconstruye todo
 
-Borra los directorios de nivel existentes antes de reconstruir.
+Nunca sobreescribe contenido existente salvo con --reset.
 """
 import json
 import os
@@ -17,7 +17,7 @@ from curriculum import LEVELS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-SKELETON = """# {title}
+README = """# {title}
 
 - **Nivel:** {level}
 - **Curso:** {course}
@@ -26,8 +26,108 @@ SKELETON = """# {title}
 
 > **Al terminar esta clase deberías poder:** {focus}.
 
-<!-- El contenido de esta clase se escribe en tools/CONTENT-SPEC.md -->
+## Qué hay en esta carpeta
+
+| Archivo | Para qué sirve |
+|---|---|
+| [lesson.html](lesson.html) | La lección: explicación visual y quiz con corrección inmediata. |
+| [guide.md](guide.md) | Referencia comprimida: reglas, ejemplos y vocabulario. |
+| [practice.md](practice.md) | Diagnóstico, ejercicios, autoevaluación y producción libre. |
+| [notes.md](notes.md) | Tus apuntes, dudas y errores de esta clase. |
+
+## Cómo estudiarla (35 min)
+
+1. Abre `lesson.html` y haz el quiz del final sin mirar la guía.
+2. Lee `guide.md` y subraya lo que te sorprenda.
+3. Haz `practice.md` completo y corrige con las respuestas.
+4. Anota en `notes.md` los errores y las dudas para tu tutor IA.
+
+## Navegación
+
+{nav}
 """
+
+GUIDE = """# {title} · guía
+
+- **Nivel:** {level}
+- **Curso:** {course}
+- **Clase:** {idx} de {total}
+
+> **Foco:** {focus}.
+
+<!-- Contenido pendiente: secciones 1–5 y fuentes según tools/CONTENT-SPEC.md -->
+"""
+
+PRACTICE = """# {title} · práctica
+
+- **Nivel:** {level}
+- **Curso:** {course}
+- **Clase:** {idx} de {total}
+
+<!-- Contenido pendiente: secciones 0 y 6–10 según tools/CONTENT-SPEC.md -->
+"""
+
+NOTES = """# Mis notas — {title}
+
+## Fecha de estudio
+
+## Lo que ya sabía
+
+## Dudas para mi tutor
+
+## Errores que cometí
+
+| Escribí | Correcto | Regla |
+|---|---|---|
+|  |  |  |
+
+## Frases propias
+
+## Repaso
+
+| Fecha | Qué repasé | Resultado |
+|---|---|---|
+|  |  |  |
+"""
+
+LESSON = """<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<link rel="stylesheet" href="../../../assets/lesson.css">
+</head>
+<body>
+<h1>{title}</h1>
+<p class="meta"><span class="badge">{level}</span> <span class="badge">{course}</span> <span class="badge">Clase {idx} de {total}</span></p>
+<div class="goal"><p><strong>Objetivo:</strong> {focus}.</p></div>
+<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<nav class="lesson-nav">
+<a href="README.md">← Índice de la clase</a>
+<a href="guide.md">Guía</a>
+<a href="practice.md">Práctica</a>
+</nav>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>
+"""
+
+
+def class_dir(level, course, idx, slug):
+    return os.path.join(ROOT, level["dir"], course["dir"], f"{idx:02d}-{slug}")
+
+
+def rel_nav(level, course, idx, total):
+    prev = course["classes"][idx - 2] if idx > 1 else None
+    nxt = course["classes"][idx] if idx < total else None
+    parts = []
+    if prev:
+        parts.append(f"[← {prev[1]}](../{idx - 1:02d}-{prev[0]}/README.md)")
+    parts.append(f"[Índice del curso](../README.md)")
+    if nxt:
+        parts.append(f"[{nxt[1]} →](../{idx + 1:02d}-{nxt[0]}/README.md)")
+    return " · ".join(parts)
 
 
 def validate():
@@ -43,43 +143,34 @@ def validate():
     return sum(len(c["classes"]) for l in LEVELS for c in l["courses"])
 
 
-def write(path, content):
+def write_if_missing(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(content)
+    if not os.path.exists(path):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+        return True
+    return False
 
 
-def build():
-    total_classes = validate()
-    # limpiar estructura anterior (niveles)
-    for level in LEVELS:
-        d = os.path.join(ROOT, level["dir"])
-        if os.path.isdir(d):
-            shutil.rmtree(d)
-
+def skeletons():
+    created = 0
     for level in LEVELS:
         for course in level["courses"]:
-            for i, (slug, title, focus) in enumerate(course["classes"], 1):
-                path = os.path.join(ROOT, level["dir"], course["dir"], slug, "README.md")
-                write(
-                    path,
-                    SKELETON.format(
-                        title=title,
-                        level=level["title"],
-                        course=course["title"],
-                        idx=i,
-                        total=len(course["classes"]),
-                        focus=focus,
-                    ),
-                )
-    write_indexes()
-    write_manifest()
-    print(f"OK: {len(LEVELS)} niveles, "
-          f"{sum(len(l['courses']) for l in LEVELS)} cursos, {total_classes} clases")
+            total = len(course["classes"])
+            for idx, (slug, title, focus) in enumerate(course["classes"], 1):
+                d = class_dir(level, course, idx, slug)
+                data = dict(title=title, level=level["title"], course=course["title"],
+                            idx=idx, total=total, focus=focus,
+                            nav=rel_nav(level, course, idx, total))
+                created += write_if_missing(os.path.join(d, "README.md"), README.format(**data))
+                created += write_if_missing(os.path.join(d, "guide.md"), GUIDE.format(**data))
+                created += write_if_missing(os.path.join(d, "practice.md"), PRACTICE.format(**data))
+                created += write_if_missing(os.path.join(d, "notes.md"), NOTES.format(**data))
+                created += write_if_missing(os.path.join(d, "lesson.html"), LESSON.format(**data))
+    return created
 
 
 def write_indexes():
-    # README de curso
     for level in LEVELS:
         for course in level["courses"]:
             lines = [
@@ -96,12 +187,12 @@ def write_indexes():
                 "|---:|---|---|",
             ]
             for i, (slug, title, focus) in enumerate(course["classes"], 1):
-                lines.append(f"| {i} | [{title}]({slug}/README.md) | {focus} |")
+                lines.append(f"| {i} | [{title}]({i:02d}-{slug}/README.md) | {focus} |")
             lines.append("")
-            write(os.path.join(ROOT, level["dir"], course["dir"], "README.md"),
-                  "\n".join(lines))
+            with open(os.path.join(ROOT, level["dir"], course["dir"], "README.md"),
+                      "w", encoding="utf-8") as f:
+                f.write("\n".join(lines))
 
-    # README de nivel
     for level in LEVELS:
         n = sum(len(c["classes"]) for c in level["courses"])
         lines = [
@@ -122,17 +213,17 @@ def write_indexes():
                 f"| {len(course['classes'])} | {course['goal']} |"
             )
         lines.append("")
-        write(os.path.join(ROOT, level["dir"], "README.md"), "\n".join(lines))
+        with open(os.path.join(ROOT, level["dir"], "README.md"), "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
 
-    # README raiz
     total_courses = sum(len(l["courses"]) for l in LEVELS)
     total_classes = sum(len(c["classes"]) for l in LEVELS for c in l["courses"])
     lines = [
         "# Guía de inglés · A1 a C1",
         "",
         "Un temario para aprender inglés desde las bases, con contenido real para",
-        "estudiar en cada clase: explicación, ejemplos, errores típicos, práctica con",
-        "respuestas y preguntas para tu tutor IA.",
+        "estudiar en cada clase: lección interactiva, guía de referencia, práctica con",
+        "respuestas y espacio para tus notas.",
         "",
         "## Empieza aquí",
         "",
@@ -141,16 +232,20 @@ def write_indexes():
         "- [GLOSSARY.md](GLOSSARY.md) — glosario de términos gramaticales.",
         "- [RESOURCES.md](RESOURCES.md) — fuentes de confianza y comunidades.",
         "- [reference/](reference/README.md) — hojas de referencia para imprimir.",
-        "- [lessons/](lessons/README.md) — lecciones interactivas en HTML.",
+        "- [learning-records/](learning-records/) — lo que ya sabes y lo que aprendiste.",
         "",
-        "## Estructura",
+        "## Estructura de una clase",
         "",
         "```",
         "01-a1-basico/",
         "└── 01-fundamentos/",
         "    ├── README.md                 índice del curso",
-        "    └── el-alfabeto-y-deletrear/",
-        "        └── README.md             la clase completa",
+        "    └── 01-el-alfabeto-y-deletrear/",
+        "        ├── README.md             índice y ruta de estudio de la clase",
+        "        ├── lesson.html           lección interactiva con quiz",
+        "        ├── guide.md              referencia: reglas, ejemplos, vocabulario",
+        "        ├── practice.md           ejercicios, autoevaluación, producción",
+        "        └── notes.md              tus apuntes y errores",
         "```",
         "",
         "## Mapa de progreso",
@@ -168,25 +263,25 @@ def write_indexes():
         "",
         "1. Lee `PLAN.md` y elige tu punto de partida. Si vuelves después de un tiempo,",
         "   empieza por el repaso del nivel anterior.",
-        "2. En cada clase: lee el objetivo, intenta el diagnóstico **antes** de la",
-        "   explicación, y escribe tus respuestas en un archivo aparte.",
-        "3. Haz la práctica y la autoevaluación sin mirar las respuestas.",
-        "4. Cierra con la tarea de producción y las preguntas para tu tutor IA.",
-        "5. Marca la clase como completada solo cuando puedas explicarla sin mirar.",
+        "2. En cada clase: abre `lesson.html`, haz el quiz, lee `guide.md` y completa",
+        "   `practice.md` sin mirar las respuestas.",
+        "3. Anota en `notes.md` lo que te costó y las dudas para tu tutor IA.",
+        "4. Marca la clase como completada solo cuando puedas explicarla sin mirar.",
         "",
         "## Estado del temario",
         "",
-        "Cada clase indica su estado en el encabezado: `pendiente`, `en progreso` o",
-        "`completada`. Los índices de curso y nivel se regeneran con",
-        "`python3 tools/build.py --indexes`.",
+        "Cada clase indica su estado: `pendiente`, `escrita` (contenido listo) o",
+        "`completada` (estudiada). Los índices se regeneran con",
+        "`python3 tools/build.py`.",
         "",
     ]
-    write(os.path.join(ROOT, "README.md"), "\n".join(lines))
+    with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
 
 
 def write_manifest():
     data = {
-        "version": 2,
+        "version": 3,
         "levels": [
             {
                 "dir": l["dir"],
@@ -198,8 +293,8 @@ def write_manifest():
                         "title": c["title"],
                         "goal": c["goal"],
                         "classes": [
-                            {"slug": s, "title": t, "focus": f}
-                            for s, t, f in c["classes"]
+                            {"slug": s, "title": t, "focus": f, "dir": f"{i:02d}-{s}"}
+                            for i, (s, t, f) in enumerate(c["classes"], 1)
                         ],
                     }
                     for c in l["courses"]
@@ -214,9 +309,15 @@ def write_manifest():
 
 
 if __name__ == "__main__":
-    if "--indexes" in sys.argv:
-        write_indexes()
-        write_manifest()
-        print("indices regenerados")
-    else:
-        build()
+    if "--reset" in sys.argv:
+        validate()
+        for level in LEVELS:
+            d = os.path.join(ROOT, level["dir"])
+            if os.path.isdir(d):
+                shutil.rmtree(d)
+        print("esqueletos creados:", skeletons())
+    if "--skeletons" in sys.argv:
+        print("esqueletos creados:", skeletons())
+    write_indexes()
+    write_manifest()
+    print("indices y manifiesto regenerados")

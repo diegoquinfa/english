@@ -1,147 +1,184 @@
 # Especificación de contenido de una clase
 
-Este documento es la norma que siguen todas las clases de la guía. Si algo no
-está aquí, se resuelve con `NOTES.md` y `RESOURCES.md`.
+Cada clase es una carpeta con **cinco archivos**. No se escribe un README
+monolítico: el estudiante necesita saber dónde está cada cosa.
+
+```text
+NN-slug/
+├── README.md      índice y ruta de estudio (generado; solo actualizas el estado)
+├── guide.md       conocimiento: reglas, ejemplos, errores, vocabulario, fuentes
+├── practice.md    habilidad: diagnóstico, ejercicios, autoevaluación, producción
+├── lesson.html    lección interactiva: lo esencial + quiz con feedback inmediato
+└── notes.md       apuntes del estudiante (no se toca)
+```
 
 ## Reglas duras
 
-1. **Idioma:** explicaciones, títulos de sección y consignas en español neutro.
-   Ejemplos, vocabulario, ejercicios y textos modelo en inglés natural.
-2. **Una clase = una cosa.** Si el tema necesita dos habilidades distintas, se
-   parte en dos clases. Si no alcanza para 30 minutos, se fusiona.
+1. **Idioma:** explicaciones, consignas y títulos en español neutro; ejemplos,
+   vocabulario, ejercicios y textos modelo en inglés natural.
+2. **Una clase = una cosa.** Si el tema necesita dos habilidades, se parte. Si no
+   alcanza para 30 minutos, se fusiona.
 3. **Contraste con el español obligatorio:** qué hace el español distinto y por
-   qué el error es predecible (his/her, do/does, in/on/at, ser/estar, plurales).
-4. **Nada inventado.** Reglas y excepciones estándar. Ante duda, simplificar a lo
-   que sea indiscutible antes que afirmar algo falso.
-5. **IPA:** transcripción entre barras, variedad británica por defecto; si el
-   americano difiere de forma relevante, añadir la nota.
-6. **Ejercicios resolubles con la clase.** Ningún ítem requiere vocabulario que
-   no aparezca en la clase.
-7. **Longitud:** 120–200 líneas. Ni un párrafo suelto ni un muro ilegible.
-8. **Respuestas ocultas** siempre en `<details><summary>Respuestas</summary>`.
-9. **Sin duplicar** otra clase: si el tema ya existe, enlázala y enseña solo el
-   ángulo nuevo.
+   qué el error es predecible (his/her, do/does, in/on/at, ser/estar).
+4. **Nada inventado.** Reglas y excepciones estándar; ante duda, simplificar a lo
+   indiscutible antes que afirmar algo falso.
+5. **IPA** entre barras, británico por defecto; nota si el americano difiere.
+6. **Ejercicios resolubles con la clase:** ningún ítem usa vocabulario ausente.
+7. **Sin duplicar** otra clase: enlázala y enseña solo el ángulo nuevo.
+8. **Respuestas ocultas** en `<details>` dentro de los `.md`.
+9. **Vocabulario en tabla** `| Inglés | IPA | Español | Nota |`, 10–15 entradas.
 
-## Plantilla obligatoria
+## `guide.md` — el conocimiento
+
+Encabezado (nivel, curso, clase) y estas secciones:
 
 ```md
-# {Título}
+## 1. La idea en 60 segundos
+Dos o tres frases: el modelo mental mínimo. Sin tablas.
 
-- **Nivel:** {Nivel}
-- **Curso:** {Curso}
-- **Clase:** {n} de {total}
-- **Estado:** escrita
-- **Prerrequisitos:** [Clase previa]({ruta}) · [Otra base]({ruta})
-- **Tiempo estimado:** 35 min
+## 2. Explicación
+Subsecciones numeradas (### 2.1, 2.2…), tablas cuando ayuden y un apartado
+**Contraste con el español**.
 
-> **Al terminar esta clase deberías poder:** {foco en segunda persona}.
+## 3. Ejemplos
+Diez ejemplos numerados, inglés + traducción + nota breve de por qué funciona.
+Varía persona, tiempo y contexto.
 
+## 4. Errores típicos de hispanohablantes
+Cinco pares ✗ / ✓ con una línea de explicación.
+
+## 5. Vocabulario y expresiones
+Tabla de 10–15 entradas, todas usadas en la clase.
+
+## Fuentes
+2–4 enlaces de RESOURCES.md con una línea de para qué sirven.
+```
+
+Extensión: 90–150 líneas.
+
+## `practice.md` — la habilidad
+
+```md
 ## 0. Diagnóstico: ¿ya lo sabes?
-
-Tres preguntas cortas para decidir si puedes saltar la clase.
-
-1. ...
-2. ...
-3. ...
-
+Tres preguntas para decidir si puedes saltar la clase.
 <details><summary>Respuestas del diagnóstico</summary>
 
 1. ...
-2. ...
-3. ...
-
 </details>
 
-## 1. La idea en 60 segundos
-
-Dos o tres frases. El modelo mental mínimo. Sin tablas todavía.
-
-## 2. Explicación
-
-Reglas numeradas, con tabla cuando ayude (forma, uso, marcadores).
-Incluye un apartado **Contraste con el español**.
-
-## 3. Ejemplos
-
-Diez ejemplos numerados, inglés + traducción, con una nota breve de por qué
-funciona cada uno. Varía persona, tiempo y contexto.
-
-## 4. Errores típicos de hispanohablantes
-
-Cinco pares ✗ / ✓ con una línea de explicación cada uno.
-
-## 5. Vocabulario y expresiones
-
-Tabla: | Inglés | IPA | Español | Nota |
-Entre 10 y 15 entradas, todas usadas en los ejemplos o ejercicios.
-
 ## 6. Práctica guiada
-
 - **A. Completa** (5 ítems)
 - **B. Transforma** (5 ítems)
 - **C. Elige la opción correcta** (5 ítems)
 
 <details><summary>Respuestas</summary>
-
-A1. ... A2. ... (una línea por bloque)
-
+A1. ... · A2. ... (una línea por bloque)
 </details>
 
 ## 7. Autoevaluación
-
-Ocho preguntas de opción múltiple. Cuatro opciones de longitud parecida, una
-sola correcta, la posición de la correcta varía.
-
-1. ...
-   - a) ...
-   - b) ...
-   - c) ...
-   - d) ...
+Ocho MCQ. Cuatro opciones de longitud parecida, una correcta, posición variable.
+Formato compacto de una línea por pregunta:
+1. Enunciado — a) opción · b) opción · c) opción · d) opción
 
 <details><summary>Respuestas y por qué</summary>
-
-1. b) ... — explicación de una línea.
-...
-
+1. b) opción — explicación de una línea.
 </details>
 
 ## 8. Producción libre
-
-- **Escritura:** consigna de 80–120 palabras.
-- **Oral:** consigna de 60 segundos grabándote.
-- **Checklist:** 4 puntos para autocorregirte.
+Escritura (80–120 palabras), oral (60 segundos) y checklist de autocorrección.
 
 ## 9. Preguntas para tu tutor IA
-
-Cinco prompts copiables, en inglés, para pegarle a cualquier agente:
-
-1. "Explain ..."
-2. "Correct this sentence and tell me the rule: ..."
-3. ...
-4. ...
-5. ...
+Cinco prompts en inglés, copiables.
 
 ## 10. Repaso espaciado
-
-- **Mañana:** ...
-- **En una semana:** ...
-- **En un mes:** ...
-
-## Fuentes
-
-- [Recurso](url) — para qué sirve en esta clase.
-- [Recurso](url) — ...
-
----
-[Navegación: anterior · índice del curso · siguiente]
+Mañana / en una semana / en un mes.
 ```
+
+Extensión: 80–130 líneas.
+
+## `lesson.html` — la lección interactiva
+
+HTML5 autocontenido, en español, con esta estructura:
+
+```html
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Título</title>
+<link rel="stylesheet" href="../../../assets/lesson.css">
+</head>
+<body>
+<h1>Título</h1>
+<p class="meta"><span class="badge">Nivel</span> <span class="badge">Curso</span>
+<span class="badge">Clase n de m</span></p>
+<div class="goal"><p><strong>Objetivo:</strong> …</p></div>
+<p class="lead">La idea en 60 segundos.</p>
+
+<h2>La explicación</h2>
+<p>…</p><table>…</table>
+<div class="pair">
+  <div class="bad">✗ …</div>
+  <div class="good">✓ …</div>
+</div>
+
+<h2>Ejemplos</h2>
+<ol><li>…</li></ol>
+
+<h2>Vocabulario</h2>
+<table>…</table>
+
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span>
+<span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="explicación breve">
+  <p class="q">1. Enunciado</p>
+  <div class="opts">
+    <button data-opt="a">opción</button>
+    <button data-opt="b" data-correct>opción</button>
+    <button data-opt="c">opción</button>
+    <button data-opt="d">opción</button>
+  </div>
+</div>
+<!-- 8 quizzes; exactamente un data-correct por quiz -->
+
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="…">…</a>.</p>
+
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Pregúntale a tu tutor IA…</p></div>
+
+<nav class="lesson-nav">
+<a href="README.md">← Índice de la clase</a>
+<a href="guide.md">Guía</a>
+<a href="practice.md">Práctica</a>
+</nav>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>
+```
+
+Reglas del quiz:
+- 8 preguntas; la correcta **varía de posición** (no siempre b).
+- Opciones de longitud parecida; sin pistas de formato.
+- `data-explain` con la razón en una frase.
+- El HTML debe verse bien sin JavaScript: sin `quiz.js`, las opciones siguen ahí.
+
+## `README.md`
+
+Conserva el encabezado y la tabla de archivos. Solo cambia
+`- **Estado:** pendiente` por `- **Estado:** escrita`. No dupliques contenido.
+
+## `notes.md`
+
+No se toca. Es del estudiante.
 
 ## Criterios de calidad (los revisa un QA distinto del autor)
 
 - ¿Se puede estudiar la clase sin conexión y sin otro material?
-- ¿El diagnóstico, la práctica y la autoevaluación miden lo que enseña la clase?
-- ¿Hay alguna afirmación gramatical dudosa o directamente falsa?
+- ¿Diagnóstico, práctica y autoevaluación miden lo que enseña la clase?
+- ¿Hay alguna afirmación gramatical dudosa o falsa?
 - ¿Hay ejemplos antinaturales o traducciones literales?
-- ¿El vocabulario tiene IPA correcta y acorde a la palabra?
+- ¿La IPA es correcta y corresponde a la palabra?
 - ¿La clase se distingue de sus vecinas o repite lo mismo?
-- ¿Un hispanohablante cometería los errores que la clase anticipa?
+- ¿El `lesson.html` funciona sin JS y tiene un solo `data-correct` por quiz?
