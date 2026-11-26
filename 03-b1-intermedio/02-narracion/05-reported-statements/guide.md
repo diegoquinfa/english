@@ -54,7 +54,7 @@ No traduzcas palabra por palabra: si reportas hoy algo dicho ayer, *tomorrow* ya
 
 ### 2.5 Cuándo no retrocedes
 
-Si el verbo introductor está en presente, no hay retroceso: *She says she is tired.* Si lo dicho sigue siendo verdad, el pasado simple también es posible: *He said he lives in Madrid.* Para esta clase, usa el retroceso como norma y estas dos excepciones como válvula.
+Si el verbo introductor está en presente, no hay retroceso: *She says she is tired.* Si lo dicho sigue siendo verdad, el tiempo original también es posible: *He said he lives in Madrid.* Para esta clase, usa el retroceso como norma y estas dos excepciones como válvula.
 
 ### Contraste con el español
 

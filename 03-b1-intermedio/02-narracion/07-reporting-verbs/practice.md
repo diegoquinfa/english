@@ -38,7 +38,7 @@
 
 1. "I'm sorry, I broke the window," he said. (admit)
 2. "I didn't take the money," she said. (deny)
-3. "Be careful, the road is icy," he told me. (warn)
+3. "Don't go out alone," he told me. (warn)
 4. "Don't forget to call your mother," she told me. (remind)
 5. "Shall I help you?" he said. (offer)
 
@@ -53,7 +53,7 @@
 <details><summary>Respuestas</summary>
 
 A1. forgetting · A2. taking · A3. not to copy · A4. to call · A5. to send
-B1. He admitted breaking the window. · B2. She denied taking the money. · B3. He warned me that the road was icy. · B4. She reminded me to call my mother. · B5. He offered to help me.
+B1. He admitted breaking the window. · B2. She denied taking the money. · B3. He warned me not to go out alone. · B4. She reminded me to call my mother. · B5. He offered to help me.
 C1. b · C2. a · C3. b · C4. d · C5. c
 
 </details>
