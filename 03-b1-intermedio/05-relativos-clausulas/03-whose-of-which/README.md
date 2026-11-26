@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Relativos y cláusulas complejas
 - **Clase:** 3 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** expresar posesión y pertenencia en relativas.
 
