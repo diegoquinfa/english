@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Ventas, marketing y atención al cliente
 - **Clase:** 4 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** definir y describir un público objetivo.
 
