@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 9 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 8: Respuestas cortas y conversación natural](../respuestas-cortas-conversacion/README.md) · [Clase 2: Tercera persona: -s, -es, -ies y excepciones](../tercera-persona-s-es-ies/README.md)
+- **Prerrequisitos:** [Clase 8: Respuestas cortas y conversación natural](../08-respuestas-cortas-conversacion/README.md) · [Clase 2: Tercera persona: -s, -es, -ies y excepciones](../02-tercera-persona-s-es-ies/README.md)
 - **Tiempo estimado:** 40 min
 > **Al terminar esta clase deberías poder:** producir un texto oral y escrito sobre dos rutinas distintas.
 

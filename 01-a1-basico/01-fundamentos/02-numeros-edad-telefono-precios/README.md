@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: El alfabeto](../el-alfabeto-y-deletrear/README.md) · [índice del curso](../README.md) · [siguiente: El verbo to be →](../verbo-to-be-afirmativo/README.md)
+[anterior: El alfabeto](../01-el-alfabeto-y-deletrear/README.md) · [índice del curso](../README.md) · [siguiente: El verbo to be →](../03-verbo-to-be-afirmativo/README.md)

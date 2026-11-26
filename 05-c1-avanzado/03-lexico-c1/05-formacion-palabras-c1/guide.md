@@ -84,6 +84,6 @@ El español también bloquea derivados («inposible» no existe; *imposible* ocu
 
 ## Fuentes
 
-- [Formación de palabras (B1)](../../../03-b1-intermedio/08-prefijos-sufijos/guide.md) — prefijos, sufijos y compuestos básicos.
+- [Formación de palabras (B1)](../../../03-b1-intermedio/08-prefijos-sufijos/README.md) — prefijos, sufijos y compuestos básicos.
 - [Cambridge Dictionary](https://dictionary.cambridge.org/) — indica la clase y el origen de cada palabra.
 - [Macmillan Dictionary Blog](https://www.macmillandictionaryblog.com/) — entradas sobre neologismos y palabras del año.

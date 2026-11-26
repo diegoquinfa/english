@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 3 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 2: Tercera persona: -s, -es, -ies y excepciones](../tercera-persona-s-es-ies/README.md)
+- **Prerrequisitos:** [Clase 2: Tercera persona: -s, -es, -ies y excepciones](../02-tercera-persona-s-es-ies/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** negar rutinas y hábitos con el auxiliar correcto.
 

@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[índice del curso](../README.md) · [siguiente: Tercera persona: -s, -es, -ies y excepciones →](../tercera-persona-s-es-ies/README.md)
+[índice del curso](../README.md) · [siguiente: Tercera persona: -s, -es, -ies y excepciones →](../02-tercera-persona-s-es-ies/README.md)

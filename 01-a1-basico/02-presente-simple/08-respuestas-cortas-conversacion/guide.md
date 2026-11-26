@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 8 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 7: Rutinas diarias: verbos y expresiones de tiempo](../rutinas-diarias/README.md) · [Clase 4: Preguntas de sí/no con do y does](../preguntas-do-does/README.md)
+- **Prerrequisitos:** [Clase 7: Rutinas diarias: verbos y expresiones de tiempo](../07-rutinas-diarias/README.md) · [Clase 4: Preguntas de sí/no con do y does](../04-preguntas-do-does/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** responder con el auxiliar correcto y mantener una conversación corta sobre rutinas.
 

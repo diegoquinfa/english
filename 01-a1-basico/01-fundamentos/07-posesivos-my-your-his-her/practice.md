@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 7 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 6: Países, nacionalidades y de dónde eres](../paises-nacionalidades-origen/README.md) · [Clase 5: A, an y the](../articulos-a-an-the/README.md)
+- **Prerrequisitos:** [Clase 6: Países, nacionalidades y de dónde eres](../06-paises-nacionalidades-origen/README.md) · [Clase 5: A, an y the](../05-articulos-a-an-the/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** atribuir objetos y personas a su dueño con el posesivo correcto, sin confundir *his* y *her*.
 

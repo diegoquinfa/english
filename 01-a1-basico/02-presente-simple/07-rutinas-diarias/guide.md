@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 7 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 6: Adverbios de frecuencia y su posición](../adverbios-de-frecuencia/README.md) · [La hora: o'clock, half past y quarter](../../01-fundamentos/la-hora/README.md)
+- **Prerrequisitos:** [Clase 6: Adverbios de frecuencia y su posición](../06-adverbios-de-frecuencia/README.md) · [La hora: o'clock, half past y quarter](../../01-fundamentos/11-la-hora/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** describir un día completo con verbos de rutina y marcadores temporales.
 
@@ -28,7 +28,7 @@ Dos parejas que no conviene mezclar: *wake up* (abrir los ojos) y *get up* (sali
 
 ### 2.2 Las expresiones de tiempo
 
-1. **at + hora exacta:** *at seven o'clock*, *at noon*, *at night*. (La hora se estudia en [La hora](../../01-fundamentos/la-hora/README.md).)
+1. **at + hora exacta:** *at seven o'clock*, *at noon*, *at night*. (La hora se estudia en [La hora](../../01-fundamentos/11-la-hora/README.md).)
 2. **in the + parte del día:** *in the morning*, *in the afternoon*, *in the evening*; pero **at night**, nunca *in the night*.
 3. **on + día:** *on Mondays*, *on Saturday morning*.
 4. **every + periodo:** *every day*, *every week*, *every summer*. *Every day* se escribe en dos palabras.
@@ -42,7 +42,7 @@ La expresión de tiempo va al final (*I have lunch at one*) o abre la frase para
 
 ### 2.4 El sujeto manda: forma base o -s
 
-Con *I/you/we/they*, verbo base: *I start work at nine.* Con *he/she/it*, verbo con **-s**: *She starts work at nine.* Irregulares frecuentes: *have → has*, *go → goes*, *watch → watches*, *brush → brushes*, *finish → finishes* (repaso en la [clase 2](../tercera-persona-s-es-ies/README.md)).
+Con *I/you/we/they*, verbo base: *I start work at nine.* Con *he/she/it*, verbo con **-s**: *She starts work at nine.* Irregulares frecuentes: *have → has*, *go → goes*, *watch → watches*, *brush → brushes*, *finish → finishes* (repaso en la [clase 2](../02-tercera-persona-s-es-ies/README.md)).
 
 ### Contraste con el español
 

@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Presente simple: forma y usos](../presente-simple-forma-usos/README.md) · [índice del curso](../README.md) · [siguiente: Negativas con don't y doesn't →](../negativas-dont-doesnt/README.md)
+[anterior: Presente simple: forma y usos](../01-presente-simple-forma-usos/README.md) · [índice del curso](../README.md) · [siguiente: Negativas con don't y doesn't →](../03-negativas-dont-doesnt/README.md)

@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Preguntas de sí/no con do y does](../preguntas-do-does/README.md) · [índice del curso](../README.md) · [siguiente: Adverbios de frecuencia y su posición →](../adverbios-de-frecuencia/README.md)
+[anterior: Preguntas de sí/no con do y does](../04-preguntas-do-does/README.md) · [índice del curso](../README.md) · [siguiente: Adverbios de frecuencia y su posición →](../06-adverbios-de-frecuencia/README.md)

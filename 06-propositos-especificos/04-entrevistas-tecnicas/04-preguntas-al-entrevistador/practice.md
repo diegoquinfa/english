@@ -4,7 +4,7 @@
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 4 de 6
 - **Estado:** escrita
-- **Prerrequisitos:** [Tell me about yourself](01-tell-me-about-yourself/README.md) · [Entrevista de trabajo básica (B1)](../../../03-b1-intermedio/10-conversacion/10-entrevista-basica/README.md)
+- **Prerrequisitos:** [Tell me about yourself](../01-tell-me-about-yourself/README.md) · [Entrevista de trabajo básica (B1)](../../../03-b1-intermedio/10-conversacion/10-entrevista-basica/README.md)
 - **Tiempo estimado:** 35 min
 
 > **Al terminar esta clase deberías poder:** evaluar el puesto con preguntas inteligentes.

@@ -4,7 +4,7 @@
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 2 de 6
 - **Estado:** escrita
-- **Prerrequisitos:** [Tell me about yourself](01-tell-me-about-yourself/README.md) · [Entrevista técnica (programadores)](../../01-programadores/06-entrevista-tecnica/README.md)
+- **Prerrequisitos:** [Tell me about yourself](../01-tell-me-about-yourself/README.md) · [Entrevista técnica (programadores)](../../01-programadores/06-entrevista-tecnica/README.md)
 - **Tiempo estimado:** 40 min
 
 > **Al terminar esta clase deberías poder:** responder con situación, tarea, acción y resultado.

@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[Navegación: [← Clase 5: A, an y the](../articulos-a-an-the/README.md) · [Índice del curso](../README.md) · [Clase 7: Posesivos: my, your, his, her, its, our, their →](../posesivos-my-your-his-her/README.md)]
+[Navegación: [← Clase 5: A, an y the](../05-articulos-a-an-the/README.md) · [Índice del curso](../README.md) · [Clase 7: Posesivos: my, your, his, her, its, our, their →](../07-posesivos-my-your-his-her/README.md)]

@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Wh-questions: what, where, when, who, why, how often](../wh-questions-presente-simple/README.md) · [índice del curso](../README.md) · [siguiente: Rutinas diarias: verbos y expresiones de tiempo →](../rutinas-diarias/README.md)
+[anterior: Wh-questions: what, where, when, who, why, how often](../05-wh-questions-presente-simple/README.md) · [índice del curso](../README.md) · [siguiente: Rutinas diarias: verbos y expresiones de tiempo →](../07-rutinas-diarias/README.md)

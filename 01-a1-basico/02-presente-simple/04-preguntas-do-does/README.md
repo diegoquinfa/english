@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Negativas con don't y doesn't](../negativas-dont-doesnt/README.md) · [índice del curso](../README.md) · [siguiente: Wh-questions: what, where, when, who, why, how often →](../wh-questions-presente-simple/README.md)
+[anterior: Negativas con don't y doesn't](../03-negativas-dont-doesnt/README.md) · [índice del curso](../README.md) · [siguiente: Wh-questions: what, where, when, who, why, how often →](../05-wh-questions-presente-simple/README.md)

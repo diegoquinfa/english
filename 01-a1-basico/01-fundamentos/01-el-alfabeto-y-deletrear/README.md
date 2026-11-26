@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[índice del curso](../README.md) · [siguiente: Números, edad, teléfonos y precios →](../numeros-edad-telefono-precios/README.md)
+[índice del curso](../README.md) · [siguiente: Números, edad, teléfonos y precios →](../02-numeros-edad-telefono-precios/README.md)

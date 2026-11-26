@@ -35,4 +35,4 @@
 
 ---
 
-[Navegación: [← Clase 10: Días, meses, estaciones y fechas](../dias-meses-estaciones/README.md) · [Índice del curso](../README.md) · [Clase 12: Repaso: preséntate en 90 segundos →](../repaso-presentarte/README.md)]
+[Navegación: [← Clase 10: Días, meses, estaciones y fechas](../10-dias-meses-estaciones/README.md) · [Índice del curso](../README.md) · [Clase 12: Repaso: preséntate en 90 segundos →](../12-repaso-presentarte/README.md)]

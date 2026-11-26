@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 12 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 11: La hora: o'clock, half past y quarter](../la-hora/README.md) · [Clase 1: El alfabeto inglés y cómo deletrear tu nombre](../el-alfabeto-y-deletrear/README.md)
+- **Prerrequisitos:** [Clase 11: La hora: o'clock, half past y quarter](../11-la-hora/README.md) · [Clase 1: El alfabeto inglés y cómo deletrear tu nombre](../01-el-alfabeto-y-deletrear/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** integrar alfabeto, números, *to be*, artículos, posesivos, fechas y horas en una presentación oral de 90 segundos.
 

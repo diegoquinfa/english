@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 6 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 5: Wh-questions: what, where, when, who, why, how often](../wh-questions-presente-simple/README.md) · [Clase 1: Presente simple: forma y usos](../presente-simple-forma-usos/README.md)
+- **Prerrequisitos:** [Clase 5: Wh-questions: what, where, when, who, why, how often](../05-wh-questions-presente-simple/README.md) · [Clase 1: Presente simple: forma y usos](../01-presente-simple-forma-usos/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** colocar always, usually, sometimes y never en el lugar correcto dentro de la frase.
 

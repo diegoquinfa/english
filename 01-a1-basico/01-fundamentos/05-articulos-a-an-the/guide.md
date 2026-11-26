@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 5 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 4: To be en negativo, preguntas y respuestas cortas](../verbo-to-be-negativo-preguntas/README.md) · [Índice del curso](../README.md)
+- **Prerrequisitos:** [Clase 4: To be en negativo, preguntas y respuestas cortas](../04-verbo-to-be-negativo-preguntas/README.md) · [Índice del curso](../README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** elegir entre a, an y the según el sonido y el contexto, y detectar dónde el español pone artículo y el inglés no.
 

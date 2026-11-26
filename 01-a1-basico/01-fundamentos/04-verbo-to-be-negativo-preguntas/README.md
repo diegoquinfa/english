@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: El verbo to be: afirmativo](../verbo-to-be-afirmativo/README.md) · [índice del curso](../README.md) · [siguiente: A, an y the →](../articulos-a-an-the/README.md)
+[anterior: El verbo to be: afirmativo](../03-verbo-to-be-afirmativo/README.md) · [índice del curso](../README.md) · [siguiente: A, an y the →](../05-articulos-a-an-the/README.md)

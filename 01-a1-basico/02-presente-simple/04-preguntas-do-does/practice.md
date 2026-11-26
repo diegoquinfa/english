@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 4 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 3: Negativas con don't y doesn't](../negativas-dont-doesnt/README.md)
+- **Prerrequisitos:** [Clase 3: Negativas con don't y doesn't](../03-negativas-dont-doesnt/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** preguntar y responder corto sobre rutinas.
 

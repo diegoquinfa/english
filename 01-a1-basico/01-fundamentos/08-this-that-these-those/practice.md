@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 8 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 7: Posesivos: my, your, his, her, its, our, their](../posesivos-my-your-his-her/README.md) · [Clase 3: El verbo to be: afirmativo y contracciones](../verbo-to-be-afirmativo/README.md)
+- **Prerrequisitos:** [Clase 7: Posesivos: my, your, his, her, its, our, their](../07-posesivos-my-your-his-her/README.md) · [Clase 3: El verbo to be: afirmativo y contracciones](../03-verbo-to-be-afirmativo/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** señalar objetos cercanos y lejanos en singular y plural, y presentar a personas con el demostrativo correcto.
 

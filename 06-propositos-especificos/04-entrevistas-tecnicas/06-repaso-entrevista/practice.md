@@ -4,7 +4,7 @@
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 6 de 6
 - **Estado:** escrita
-- **Prerrequisitos:** [Salary expectations](05-salary-expectations/README.md) · [Hablar de system design](03-system-design-talk/README.md)
+- **Prerrequisitos:** [Salary expectations](../05-salary-expectations/README.md) · [Hablar de system design](../03-system-design-talk/README.md)
 - **Tiempo estimado:** 45 min
 
 > **Al terminar esta clase deberías poder:** completar una entrevista de 20 minutos.

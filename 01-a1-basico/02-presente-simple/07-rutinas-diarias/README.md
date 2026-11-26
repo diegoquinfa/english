@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Adverbios de frecuencia y su posición](../adverbios-de-frecuencia/README.md) · [índice del curso](../README.md) · [siguiente: Respuestas cortas y conversación natural →](../respuestas-cortas-conversacion/README.md)
+[anterior: Adverbios de frecuencia y su posición](../06-adverbios-de-frecuencia/README.md) · [índice del curso](../README.md) · [siguiente: Respuestas cortas y conversación natural →](../08-respuestas-cortas-conversacion/README.md)

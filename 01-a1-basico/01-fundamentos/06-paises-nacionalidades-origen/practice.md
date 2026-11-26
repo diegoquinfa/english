@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 6 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 5: A, an y the](../articulos-a-an-the/README.md) · [Clase 3: El verbo to be: afirmativo y contracciones](../verbo-to-be-afirmativo/README.md)
+- **Prerrequisitos:** [Clase 5: A, an y the](../05-articulos-a-an-the/README.md) · [Clase 3: El verbo to be: afirmativo y contracciones](../03-verbo-to-be-afirmativo/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** decir de dónde eres, cuál es tu nacionalidad y qué idiomas hablas, y preguntárselo a otra persona con *to be*.
 

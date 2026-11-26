@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 10 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 9: Preguntas sobre personas: who, what, where](../preguntas-personas-who-what/README.md) · [Clase 2: Números, edad, teléfonos y precios](../numeros-edad-telefono-precios/README.md)
+- **Prerrequisitos:** [Clase 9: Preguntas sobre personas: who, what, where](../09-preguntas-personas-who-what/README.md) · [Clase 2: Números, edad, teléfonos y precios](../02-numeros-edad-telefono-precios/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** decir la fecha completa con el ordinal correcto y situar cualquier evento en el calendario con *in* y *on*.
 

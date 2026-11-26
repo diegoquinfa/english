@@ -35,4 +35,4 @@
 
 ---
 
-[Navegación: [← Clase 8: This, that, these, those](../this-that-these-those/README.md) · [Índice del curso](../README.md) · [Clase 10: Días, meses, estaciones y fechas →](../dias-meses-estaciones/README.md)]
+[Navegación: [← Clase 8: This, that, these, those](../08-this-that-these-those/README.md) · [Índice del curso](../README.md) · [Clase 10: Días, meses, estaciones y fechas →](../10-dias-meses-estaciones/README.md)]

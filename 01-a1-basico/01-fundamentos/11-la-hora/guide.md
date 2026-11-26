@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 11 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 10: Días, meses, estaciones y fechas](../dias-meses-estaciones/README.md) · [Clase 2: Números, edad, teléfonos y precios](../numeros-edad-telefono-precios/README.md)
+- **Prerrequisitos:** [Clase 10: Días, meses, estaciones y fechas](../10-dias-meses-estaciones/README.md) · [Clase 2: Números, edad, teléfonos y precios](../02-numeros-edad-telefono-precios/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** preguntar y decir la hora en formato analógico y digital, y situar una cita con *at*.
 

@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 4 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [El verbo to be: afirmativo y contracciones](../verbo-to-be-afirmativo/README.md)
+- **Prerrequisitos:** [El verbo to be: afirmativo y contracciones](../03-verbo-to-be-afirmativo/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** negar, preguntar y responder corto con to be sin dudar.
 

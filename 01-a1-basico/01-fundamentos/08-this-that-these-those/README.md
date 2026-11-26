@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[Navegación: [← Clase 7: Posesivos: my, your, his, her, its, our, their](../posesivos-my-your-his-her/README.md) · [Índice del curso](../README.md) · [Clase 9: Preguntas sobre personas: who, what, where →](../preguntas-personas-who-what/README.md)]
+[Navegación: [← Clase 7: Posesivos: my, your, his, her, its, our, their](../07-posesivos-my-your-his-her/README.md) · [Índice del curso](../README.md) · [Clase 9: Preguntas sobre personas: who, what, where →](../09-preguntas-personas-who-what/README.md)]

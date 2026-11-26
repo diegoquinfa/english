@@ -35,4 +35,4 @@
 
 ---
 
-[Navegación: [← Clase 11: La hora: o'clock, half past y quarter](../la-hora/README.md) · [Índice del curso](../README.md) · [Fin del curso: nivel A1](../../README.md)]
+[Navegación: [← Clase 11: La hora: o'clock, half past y quarter](../11-la-hora/README.md) · [Índice del curso](../README.md) · [Fin del curso: nivel A1](../../README.md)]

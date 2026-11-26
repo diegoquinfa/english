@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 2 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 1: Presente simple: forma y usos](../presente-simple-forma-usos/README.md)
+- **Prerrequisitos:** [Clase 1: Presente simple: forma y usos](../01-presente-simple-forma-usos/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** conjugar he/she/it sin olvidar la -s ni equivocar la terminación.
 

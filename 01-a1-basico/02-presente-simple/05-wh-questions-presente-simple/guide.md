@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 5 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 4: Preguntas de sí/no con do y does](../preguntas-do-does/README.md)
+- **Prerrequisitos:** [Clase 4: Preguntas de sí/no con do y does](../04-preguntas-do-does/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** formar preguntas abiertas y ordenar bien el auxiliar y el sujeto.
 

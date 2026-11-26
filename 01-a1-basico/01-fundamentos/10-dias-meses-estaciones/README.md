@@ -35,4 +35,4 @@
 
 ---
 
-[Navegación: [← Clase 9: Preguntas sobre personas: who, what, where](../preguntas-personas-who-what/README.md) · [Índice del curso](../README.md) · [Clase 11: La hora: o'clock, half past y quarter →](../la-hora/README.md)]
+[Navegación: [← Clase 9: Preguntas sobre personas: who, what, where](../09-preguntas-personas-who-what/README.md) · [Índice del curso](../README.md) · [Clase 11: La hora: o'clock, half past y quarter →](../11-la-hora/README.md)]

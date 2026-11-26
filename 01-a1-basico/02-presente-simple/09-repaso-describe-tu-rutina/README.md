@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Respuestas cortas y conversación natural](../respuestas-cortas-conversacion/README.md) · [índice del curso](../README.md)
+[anterior: Respuestas cortas y conversación natural](../08-respuestas-cortas-conversacion/README.md) · [índice del curso](../README.md)

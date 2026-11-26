@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Tercera persona: -s, -es, -ies y excepciones](../tercera-persona-s-es-ies/README.md) · [índice del curso](../README.md) · [siguiente: Preguntas de sí/no con do y does →](../preguntas-do-does/README.md)
+[anterior: Tercera persona: -s, -es, -ies y excepciones](../02-tercera-persona-s-es-ies/README.md) · [índice del curso](../README.md) · [siguiente: Preguntas de sí/no con do y does →](../04-preguntas-do-does/README.md)

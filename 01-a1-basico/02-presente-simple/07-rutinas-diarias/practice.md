@@ -4,7 +4,7 @@
 - **Curso:** Presente simple: rutinas y hábitos
 - **Clase:** 7 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 6: Adverbios de frecuencia y su posición](../adverbios-de-frecuencia/README.md) · [La hora: o'clock, half past y quarter](../../01-fundamentos/la-hora/README.md)
+- **Prerrequisitos:** [Clase 6: Adverbios de frecuencia y su posición](../06-adverbios-de-frecuencia/README.md) · [La hora: o'clock, half past y quarter](../../01-fundamentos/11-la-hora/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** describir un día completo con verbos de rutina y marcadores temporales.
 

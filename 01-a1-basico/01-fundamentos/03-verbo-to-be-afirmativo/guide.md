@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 3 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Números, edad, teléfonos y precios](../numeros-edad-telefono-precios/README.md)
+- **Prerrequisitos:** [Números, edad, teléfonos y precios](../02-numeros-edad-telefono-precios/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** usar am/is/are con pronombres sujeto y contracciones en frases propias.
 

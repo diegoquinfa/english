@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Rutinas diarias: verbos y expresiones de tiempo](../rutinas-diarias/README.md) · [índice del curso](../README.md) · [siguiente: Repaso: describe tu rutina y la de otra persona →](../repaso-describe-tu-rutina/README.md)
+[anterior: Rutinas diarias: verbos y expresiones de tiempo](../07-rutinas-diarias/README.md) · [índice del curso](../README.md) · [siguiente: Repaso: describe tu rutina y la de otra persona →](../09-repaso-describe-tu-rutina/README.md)

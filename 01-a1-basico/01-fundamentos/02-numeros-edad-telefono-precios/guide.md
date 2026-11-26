@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 2 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [El alfabeto inglés y cómo deletrear tu nombre](../el-alfabeto-y-deletrear/README.md)
+- **Prerrequisitos:** [El alfabeto inglés y cómo deletrear tu nombre](../01-el-alfabeto-y-deletrear/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** decir y entender números del 0 al 1000 en edad, teléfono, direcciones y precios.
 

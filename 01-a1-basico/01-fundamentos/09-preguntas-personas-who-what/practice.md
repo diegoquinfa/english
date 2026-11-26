@@ -4,7 +4,7 @@
 - **Curso:** Fundamentos: to be, alfabeto y datos personales
 - **Clase:** 9 de 12
 - **Estado:** escrita
-- **Prerrequisitos:** [Clase 8: This, that, these, those](../this-that-these-those/README.md) · [Clase 4: To be en negativo, preguntas y respuestas cortas](../verbo-to-be-negativo-preguntas/README.md)
+- **Prerrequisitos:** [Clase 8: This, that, these, those](../08-this-that-these-those/README.md) · [Clase 4: To be en negativo, preguntas y respuestas cortas](../04-verbo-to-be-negativo-preguntas/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** preguntar y responder por la identidad, la ocupación y la ubicación de una persona sin traducir del español.
 

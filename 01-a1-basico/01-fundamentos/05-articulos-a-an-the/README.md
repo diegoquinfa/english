@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[Navegación: [← Clase 4: To be en negativo, preguntas y respuestas cortas](../verbo-to-be-negativo-preguntas/README.md) · [Índice del curso](../README.md) · [Clase 6: Países, nacionalidades y de dónde eres →](../paises-nacionalidades-origen/README.md)]
+[Navegación: [← Clase 4: To be en negativo, preguntas y respuestas cortas](../04-verbo-to-be-negativo-preguntas/README.md) · [Índice del curso](../README.md) · [Clase 6: Países, nacionalidades y de dónde eres →](../06-paises-nacionalidades-origen/README.md)]

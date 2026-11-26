@@ -4,7 +4,7 @@
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 5 de 6
 - **Estado:** escrita
-- **Prerrequisitos:** [Preguntas para el entrevistador](04-preguntas-al-entrevistador/README.md) · [Sugerir, proponer y negociar (B1)](../../../03-b1-intermedio/10-conversacion/07-hacer-sugerencias/README.md)
+- **Prerrequisitos:** [Preguntas para el entrevistador](../04-preguntas-al-entrevistador/README.md) · [Sugerir, proponer y negociar (B1)](../../../03-b1-intermedio/10-conversacion/07-hacer-sugerencias/README.md)
 - **Tiempo estimado:** 40 min
 
 > **Al terminar esta clase deberías poder:** negociar sin comprometerte.

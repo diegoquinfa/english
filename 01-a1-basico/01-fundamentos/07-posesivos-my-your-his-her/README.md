@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[Navegación: [← Clase 6: Países, nacionalidades y de dónde eres](../paises-nacionalidades-origen/README.md) · [Índice del curso](../README.md) · [Clase 8: This, that, these, those: señalar y presentar →](../this-that-these-those/README.md)]
+[Navegación: [← Clase 6: Países, nacionalidades y de dónde eres](../06-paises-nacionalidades-origen/README.md) · [Índice del curso](../README.md) · [Clase 8: This, that, these, those: señalar y presentar →](../08-this-that-these-those/README.md)]

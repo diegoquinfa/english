@@ -4,7 +4,7 @@
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 3 de 6
 - **Estado:** escrita
-- **Prerrequisitos:** [Método STAR](02-metodo-star/README.md) · [Entrevista técnica (programadores)](../../01-programadores/06-entrevista-tecnica/README.md)
+- **Prerrequisitos:** [Método STAR](../02-metodo-star/README.md) · [Entrevista técnica (programadores)](../../01-programadores/06-entrevista-tecnica/README.md)
 - **Tiempo estimado:** 45 min
 
 > **Al terminar esta clase deberías poder:** estructurar una respuesta técnica.

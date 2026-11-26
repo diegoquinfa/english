@@ -34,4 +34,4 @@
 ## Navegación
 
 ---
-[anterior: Números, edad, teléfonos y precios](../numeros-edad-telefono-precios/README.md) · [índice del curso](../README.md) · [siguiente: To be en negativo y preguntas →](../verbo-to-be-negativo-preguntas/README.md)
+[anterior: Números, edad, teléfonos y precios](../02-numeros-edad-telefono-precios/README.md) · [índice del curso](../README.md) · [siguiente: To be en negativo y preguntas →](../04-verbo-to-be-negativo-preguntas/README.md)
