@@ -10,7 +10,133 @@
 <h1>Code review: pedir y recibir feedback</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 4 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> escribir comentarios claros y amables.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un buen comentario de revisión tiene tres partes: qué ves, por qué importa y qué propones. La cortesía va en la forma (preguntas y modales), no en esconder el problema. Etiqueta la severidad para que el autor sepa qué es obligatorio y qué es un detalle.</p>
+<h2>La explicación</h2>
+<h3>2.1 Observación, razón y acción</h3>
+<p>Un comentario útil no dice "this is wrong". Dice qué pasa, qué consecuencia tiene y qué hacer.</p>
+<blockquote><p>This could throw a null pointer if <code>user</code> is undefined. Should we add a guard?</p></blockquote>
+<p>La observación es el fallo, la razón es el null pointer y la acción es la pregunta final. Si falta una de las tres, el autor tiene que adivinar.</p>
+<h3>2.2 Etiquetas de severidad</h3>
+<p>Los equipos usan prefijos para ordenar la revisión. <em>Nit</em> es un detalle de estilo. <em>Suggestion</em> es una mejora opcional. <em>Question</em> pide información. <em>Blocking</em> debe resolverse antes del merge. <em>Praise</em> reconoce algo bien hecho.</p>
+<table>
+<thead><tr>
+<th>Etiqueta</th>
+<th>Uso</th>
+</tr></thead><tbody>
+<tr><td>nit</td><td>estilo menor, no bloquea.</td></tr>
+<tr><td>suggestion</td><td>mejora posible.</td></tr>
+<tr><td>question</td><td>falta contexto.</td></tr>
+<tr><td>blocking</td><td>obligatorio antes del merge.</td></tr>
+<tr><td>praise</td><td>refuerzo positivo.</td></tr>
+</tbody></table>
+<h3>2.3 Cortesía sin ambigüedad</h3>
+<p>Suaviza con modales y preguntas: <em>could</em>, <em>would</em>, <em>should we</em>, <em>what do you think</em>. Pero no difumines el problema: <em>This query runs inside a loop, so it may be slow</em> es cortés y concreto. <em>Maybe it is bad</em> no ayuda a nadie.</p>
+<p>Evita acusar a la persona. Habla del código o del equipo: <em>this duplicates the logic</em>, no <em>you duplicated the logic</em>.</p>
+<h3>2.4 Pedir y recibir</h3>
+<p>Para pedir revisión: <em>Could you review my PR when you have a moment?</em> Para agradecer: <em>Good catch, fixed.</em> Para discutir: <em>I see your point, but this changes the public API. Can we discuss it offline?</em> Y para cerrar: <em>Approved, thanks for the quick fix.</em></p>
+<h3>Contraste con el español</h3>
+<p>El español técnico tiende al imperativo directo: "cambia esto", "está mal". El inglés de revisión usa pregunta y modal: <em>Could we change this?</em> También el español dice "subir el cambio"; el inglés dice <em>push the change</em>. "Aprobar el PR" es <em>approve the PR</em>, y "pedir cambios" es <em>request changes</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>nit: we can rename <code>data</code> to <code>userData</code> for clarity.</strong> — <em>nit: podemos renombrar <code>data</code> a <code>userData</code> por claridad.</em> — detalle de estilo.</li><li><strong>This could throw a null pointer if <code>user</code> is undefined. Should we add a guard?</strong> — <em>Esto podría lanzar un null pointer si <code>user</code> no está definido. ¿Añadimos una comprobación?</em> — observación, razón y acción.</li><li><strong>Question: is this endpoint public or behind auth?</strong> — <em>Pregunta: ¿este endpoint es público o requiere autenticación?</em> — pide contexto.</li><li><strong>Blocking: this query runs inside a loop, so it is O(n²). Can we batch it?</strong> — <em>Bloqueante: esta consulta corre dentro de un bucle, así que es O(n²). ¿Podemos agruparla?</em> — obligatorio.</li><li><strong>Nice catch on the edge case — the test covers it well.</strong> — <em>Buen hallazgo con el caso límite; la prueba lo cubre bien.</em> — elogio concreto.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>review</td><td>/rɪˈvjuː/</td><td>revisión</td><td>leer código de otro.</td></tr>
+<tr><td>comment</td><td>/ˈkɒment/</td><td>comentario</td><td>observación en el PR.</td></tr>
+<tr><td>approve</td><td>/əˈpruːv/</td><td>aprobar</td><td>dar el visto bueno.</td></tr>
+<tr><td>request changes</td><td>/rɪˈkwest ˈtʃeɪndʒɪz/</td><td>pedir cambios</td><td>bloquea el merge.</td></tr>
+<tr><td>nit</td><td>/nɪt/</td><td>detalle menor</td><td>estilo, no bloquea.</td></tr>
+<tr><td>suggestion</td><td>/səˈdʒestʃən/</td><td>sugerencia</td><td>mejora opcional.</td></tr>
+<tr><td>blocking</td><td>/ˈblɒkɪŋ/</td><td>bloqueante</td><td>obligatorio antes del merge.</td></tr>
+<tr><td>praise</td><td>/preɪz/</td><td>elogio</td><td>reconoce lo bien hecho.</td></tr>
+</tbody></table>
+<p><small>5 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="sin las tres, el autor adivina.">
+<p class="q">1. ¿Qué tres partes tiene un buen comentario?</p>
+<div class="opts">
+<button data-opt="a">saludo, opinión, despedida</button>
+<button data-opt="b" data-correct>observación, razón, acción</button>
+<button data-opt="c">bug, fix, test</button>
+<button data-opt="d">autor, fecha, línea</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="debe resolverse antes del merge.">
+<p class="q">2. ¿Qué etiqueta marca algo obligatorio antes del merge?</p>
+<div class="opts">
+<button data-opt="a">nit</button>
+<button data-opt="b">suggestion</button>
+<button data-opt="c" data-correct>blocking</button>
+<button data-opt="d">praise</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="es un detalle de estilo.">
+<p class="q">3. "___: rename <code>x</code> to <code>index</code>."</p>
+<div class="opts">
+<button data-opt="a" data-correct>Nit</button>
+<button data-opt="b">Blocking</button>
+<button data-opt="c">Question</button>
+<button data-opt="d">Praise</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*could*, *should we*.">
+<p class="q">4. ¿Cómo se suaviza una petición?</p>
+<div class="opts">
+<button data-opt="a">con un imperativo seco</button>
+<button data-opt="b" data-correct>con una pregunta o un modal</button>
+<button data-opt="c">con mayúsculas</button>
+<button data-opt="d">con "you"</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="modal de posibilidad.">
+<p class="q">5. "This ___ throw a null pointer."</p>
+<div class="opts">
+<button data-opt="a" data-correct>could</button>
+<button data-opt="b">can to</button>
+<button data-opt="c">maybe to</button>
+<button data-opt="d">will can</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="contrasta dos ideas.">
+<p class="q">6. "I see your point, ___ this changes the API."</p>
+<div class="opts">
+<button data-opt="a">and</button>
+<button data-opt="b">so</button>
+<button data-opt="c">because</button>
+<button data-opt="d" data-correct>but</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="no bloquea la fusión.">
+<p class="q">7. ¿Qué significa <em>nit</em>?</p>
+<div class="opts">
+<button data-opt="a">error grave</button>
+<button data-opt="b" data-correct>detalle menor</button>
+<button data-opt="c">prueba</button>
+<button data-opt="d">aprobación</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="agradece y responde.">
+<p class="q">8. ¿Cómo respondes a un buen comentario?</p>
+<div class="opts">
+<button data-opt="a">You are wrong.</button>
+<button data-opt="b">No comment.</button>
+<button data-opt="c" data-correct>Good catch, fixed.</button>
+<button data-opt="d">I ignore it.</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) observación, razón, acción — sin las tres, el autor adivina.</li>
+<li>c) blocking — debe resolverse antes del merge.</li>
+<li>a) Nit — es un detalle de estilo.</li>
+<li>b) con una pregunta o un modal — <em>could</em>, <em>should we</em>.</li>
+<li>a) could — modal de posibilidad.</li>
+<li>d) but — contrasta dos ideas.</li>
+<li>b) detalle menor — no bloquea la fusión.</li>
+<li>c) Good catch, fixed. — agradece y responde.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

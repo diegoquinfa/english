@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Inglés para programadores
 - **Clase:** 1 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** nombrar conceptos de software con precisión.
 

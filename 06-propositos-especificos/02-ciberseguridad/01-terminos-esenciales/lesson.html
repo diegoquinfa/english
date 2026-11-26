@@ -9,8 +9,132 @@
 <body>
 <h1>Términos esenciales de ciberseguridad</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para ciberseguridad</span> <span class="badge">Clase 1 de 6</span></p>
-<div class="goal"><p><strong>Objetivo:</strong> dominar el vocabulario base.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<div class="goal"><p><strong>Objetivo:</strong> separar amenaza, vulnerabilidad, exploit y riesgo al describir un caso.</p></div>
+<p class="lead">Una <strong>threat</strong> es quien puede hacer daño; una <strong>vulnerability</strong> es la debilidad que lo permite; un <strong>exploit</strong> es la técnica que la aprovecha; y el <strong>risk</strong> es la probabilidad de daño por su impacto. Quien mezcla estas cuatro palabras escribe informes que nadie puede priorizar.</p>
+<h2>La explicación</h2>
+<h3>2.1 Cuatro palabras que no son sinónimos</h3>
+<p>Una <strong>threat</strong> es la persona, el grupo o el evento que puede causar daño. Una <strong>vulnerability</strong> es la debilidad concreta del sistema. Un <strong>exploit</strong> es la técnica o el código que aprovecha esa debilidad. El <strong>risk</strong> combina la probabilidad de que ocurra con el impacto que tendría.</p>
+<table>
+<thead><tr>
+<th>Término</th>
+<th>Qué es</th>
+<th>Ejemplo</th>
+</tr></thead><tbody>
+<tr><td>threat</td><td>quien o qué puede hacer daño</td><td>a phishing campaign</td></tr>
+<tr><td>vulnerability</td><td>la debilidad que lo permite</td><td>an unpatched plugin</td></tr>
+<tr><td>exploit</td><td>la técnica que la aprovecha</td><td>a public proof of concept</td></tr>
+<tr><td>risk</td><td>probabilidad por impacto</td><td>high risk of data loss</td></tr>
+</tbody></table>
+<h3>2.2 Del activo al control</h3>
+<p>Un asset es lo que merece protección: datos, servidores, cuentas. Un control es la medida que reduce el riesgo: MFA, copias de seguridad, un cortafuegos. Los controles se interponen entre la amenaza y el activo. Si no puedes nombrar el activo, no puedes justificar el control.</p>
+<h3>2.3 Incidente, brecha y superficie</h3>
+<p>Un <strong>incident</strong> es cualquier evento que rompe una política de seguridad, aunque no haya daño. Una <strong>breach</strong> es la exposición confirmada de datos. Toda brecha es un incidente, pero no todo incidente es una brecha. La attack surface es el conjunto de puntos de entrada del sistema.</p>
+<h3>2.4 Cómo suena en un ticket</h3>
+<blockquote><p>Alert: repeated failed logins on the VPN gateway. Analyst note: no evidence of a breach; the account had MFA enabled.</p></blockquote>
+<p>El ticket describe el hecho y separa la conclusión. <em>No evidence of a breach</em> es más honesto que <em>no breach</em>, porque afirma lo que se comprobó, no lo que se supone.</p>
+<h3>Contraste con el español</h3>
+<p>El español usa «riesgo» para la amenaza, el peligro y la probabilidad; el inglés los separa. «Amenaza» es <em>threat</em>, y «explotar» como sustantivo es <em>exploit</em>, con acento en la primera sílaba. <em>Malware</em> es incontable: <em>a piece of malware</em>, nunca <em>a malware</em>. «Brecha» también es un hueco físico en español; en inglés <em>breach</em> vale para datos, contratos o confianza.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>The threat is a phishing campaign aimed at the finance team.</strong> — <em>La amenaza es una campaña de phishing dirigida al equipo financiero.</em> — threat es el actor o la campaña.</li><li><strong>The vulnerability is an unpatched plugin on the public site.</strong> — <em>La vulnerabilidad es un plugin sin parchear en el sitio público.</em> — debilidad concreta.</li><li><strong>Attackers used a public exploit two days after the patch.</strong> — <em>Los atacantes usaron un exploit público dos días después del parche.</em> — exploit como técnica.</li><li><strong>The risk is high because the server holds customer records.</strong> — <em>El riesgo es alto porque el servidor guarda datos de clientes.</em> — probabilidad más impacto.</li><li><strong>This asset needs a stronger control than a password.</strong> — <em>Este activo necesita un control más fuerte que una contraseña.</em> — asset y control.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>threat</td><td>/θret/</td><td>amenaza</td><td>quien o qué puede dañar.</td></tr>
+<tr><td>vulnerability</td><td>/ˌvʌlnərəˈbɪləti/</td><td>vulnerabilidad</td><td>la debilidad concreta.</td></tr>
+<tr><td>exploit</td><td>/ˈeksplɔɪt/</td><td>exploit</td><td>sustantivo; el verbo suena /ɪkˈsplɔɪt/.</td></tr>
+<tr><td>risk</td><td>/rɪsk/</td><td>riesgo</td><td>probabilidad por impacto.</td></tr>
+<tr><td>asset</td><td>/ˈæset/</td><td>activo</td><td>lo que se protege.</td></tr>
+<tr><td>control</td><td>/kənˈtrəʊl/</td><td>control</td><td>medida que reduce el riesgo.</td></tr>
+<tr><td>exposure</td><td>/ɪkˈspəʊʒə/</td><td>exposición</td><td>lo alcanzable desde fuera.</td></tr>
+<tr><td>breach</td><td>/briːtʃ/</td><td>brecha</td><td>exposición confirmada de datos.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="Es la debilidad del sistema, no el atacante.">
+<p class="q">1. «The ___ is the weakness that an attacker can use.»</p>
+<div class="opts">
+<button data-opt="a">threat</button>
+<button data-opt="b" data-correct>vulnerability</button>
+<button data-opt="c">risk</button>
+<button data-opt="d">asset</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="El actor es la persona o el grupo.">
+<p class="q">2. «The ___ is the person or group that may cause harm.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>threat actor</button>
+<button data-opt="b">control</button>
+<button data-opt="c">exploit</button>
+<button data-opt="d">breach</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Combina probabilidad e impacto.">
+<p class="q">3. «___ is the chance of damage multiplied by its impact.»</p>
+<div class="opts">
+<button data-opt="a">Exposure</button>
+<button data-opt="b">A patch</button>
+<button data-opt="c" data-correct>Risk</button>
+<button data-opt="d">An incident</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Es masa: no lleva plural ni artículo indefinido.">
+<p class="q">4. ¿Qué palabra es incontable?</p>
+<div class="opts">
+<button data-opt="a">threat</button>
+<button data-opt="b">exploit</button>
+<button data-opt="c">breach</button>
+<button data-opt="d" data-correct>malware</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Risk of* + sustantivo o gerundio.">
+<p class="q">5. «There is a high risk ___ data loss.»</p>
+<div class="opts">
+<button data-opt="a">to</button>
+<button data-opt="b" data-correct>of</button>
+<button data-opt="c">for</button>
+<button data-opt="d">in</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="La brecha es la exposición confirmada.">
+<p class="q">6. Un incidente con exposición confirmada de datos es…</p>
+<div class="opts">
+<button data-opt="a">un control</button>
+<button data-opt="b">una vulnerabilidad</button>
+<button data-opt="c" data-correct>una brecha</button>
+<button data-opt="d">un parche</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Attack surface* es el conjunto de puntos de entrada.">
+<p class="q">7. «The attack ___ grows with every new API.»</p>
+<div class="opts">
+<button data-opt="a">risk</button>
+<button data-opt="b" data-correct>surface</button>
+<button data-opt="c">actor</button>
+<button data-opt="d">exploit</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Menos puertos abiertos, menos exposición.">
+<p class="q">8. «We closed the port to reduce the ___.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>exposure</button>
+<button data-opt="b">breach</button>
+<button data-opt="c">patch</button>
+<button data-opt="d">threat</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) vulnerability — Es la debilidad del sistema, no el atacante.</li>
+<li>a) threat actor — El actor es la persona o el grupo.</li>
+<li>c) Risk — Combina probabilidad e impacto.</li>
+<li>d) malware — Es masa: no lleva plural ni artículo indefinido.</li>
+<li>b) of — <em>Risk of</em> + sustantivo o gerundio.</li>
+<li>c) una brecha — La brecha es la exposición confirmada.</li>
+<li>b) surface — <em>Attack surface</em> es el conjunto de puntos de entrada.</li>
+<li>a) exposure — Menos puertos abiertos, menos exposición.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://csrc.nist.gov/glossary">NIST Glossary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

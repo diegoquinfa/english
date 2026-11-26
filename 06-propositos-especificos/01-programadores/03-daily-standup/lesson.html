@@ -10,7 +10,132 @@
 <h1>Daily standup en inglés</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 3 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> dar tu update en 60 segundos.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un standup no es un informe: son sesenta segundos con tres bloques. Qué terminaste ayer, qué empiezas hoy y qué te bloquea. El orden es fijo y el vocabulario es técnico: <em>finished</em>, <em>working on</em>, <em>blocked on</em>. Si no tienes bloqueos, lo dices en una frase y callas.</p>
+<h2>La explicación</h2>
+<h3>2.1 Los tres bloques</h3>
+<p>La estructura estándar es <em>yesterday / today / blockers</em>. Empieza por lo hecho, sigue con lo próximo y termina con el obstáculo.</p>
+<blockquote><p>Yesterday I finished the login ticket. Today I'm working on the payment API. I'm blocked on the staging deploy.</p></blockquote>
+<p>Si no hay bloqueo, di <em>No blockers from my side</em> y para. No añadas detalles que nadie preguntó.</p>
+<h3>2.2 Verbos de estado</h3>
+<p>Cada tarea tiene un estado y un verbo. <em>Finished</em> y <em>done</em> cierran el trabajo. <em>Working on</em> y <em>in progress</em> lo describen. <em>In review</em> espera aprobación. <em>Blocked on</em> espera a otra persona. <em>Picked up</em> significa que empezaste el ticket.</p>
+<table>
+<thead><tr>
+<th>Estado</th>
+<th>Frase típica</th>
+</tr></thead><tbody>
+<tr><td>terminado</td><td>I finished the ticket.</td></tr>
+<tr><td>en curso</td><td>I'm working on the API.</td></tr>
+<tr><td>en revisión</td><td>The PR is in review.</td></tr>
+<tr><td>bloqueado</td><td>I'm blocked on the migration.</td></tr>
+<tr><td>esperando</td><td>I'm waiting for a review.</td></tr>
+</tbody></table>
+<h3>2.3 El tiempo correcto</h3>
+<p>Para lo terminado con un tiempo cerrado, usa pasado simple: <em>Yesterday I fixed the bug</em>. No uses presente perfecto: <em>Yesterday I have fixed</em> es incorrecto. Para lo de hoy, presente continuo: <em>Today I'm working on the API</em>. Para el plan, <em>I'll</em> o <em>I'm going to</em>.</p>
+<h3>2.4 Bloqueos con causa y ayuda</h3>
+<p>Un bloqueo útil dice qué falla y qué necesitas. <em>I'm blocked on the staging database because the migration failed. I need a review from the DBA.</em> Sin la causa, el equipo no puede ayudarte. Sin la petición, tampoco.</p>
+<h3>Contraste con el español</h3>
+<p>El español dice "avancé con el ticket" y "estoy trabado". El inglés prefiere <em>I made progress on the ticket</em> y <em>I'm blocked on</em>. También usamos pasado simple donde el español usaría "he terminado": <em>I finished</em>, no <em>I have finished</em>, cuando dices <em>yesterday</em>. Y "quedé pendiente" es <em>I'm waiting for</em>, no <em>I stayed pending</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>Yesterday I finished the login ticket and opened a pull request.</strong> — <em>Ayer terminé el ticket de login y abrí un pull request.</em> — cierre con evidencia.</li><li><strong>Today I'm working on the payment API.</strong> — <em>Hoy trabajo en la API de pagos.</em> — presente continuo.</li><li><strong>I'm blocked on the staging deploy because the migration failed.</strong> — <em>Estoy bloqueado con el despliegue a staging porque falló la migración.</em> — bloqueo con causa.</li><li><strong>No blockers from my side.</strong> — <em>Sin bloqueos por mi parte.</em> — cierre limpio.</li><li><strong>I'm waiting for a code review from Ana.</strong> — <em>Espero una revisión de código de Ana.</em> — espera concreta.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>standup</td><td>/ˈstændʌp/</td><td>reunión diaria</td><td>quince minutos de pie.</td></tr>
+<tr><td>blocker</td><td>/ˈblɒkə/</td><td>bloqueo</td><td>impide avanzar.</td></tr>
+<tr><td>ticket</td><td>/ˈtɪkɪt/</td><td>ticket</td><td>unidad de trabajo.</td></tr>
+<tr><td>sprint</td><td>/sprɪnt/</td><td>sprint</td><td>ciclo corto de trabajo.</td></tr>
+<tr><td>backlog</td><td>/ˈbæklɒɡ/</td><td>lista de pendientes</td><td>trabajo priorizado.</td></tr>
+<tr><td>code review</td><td>/ˌkəʊd rɪˈvjuː/</td><td>revisión de código</td><td>feedback antes del merge.</td></tr>
+<tr><td>pull request</td><td>/ˌpʊl rɪˈkwest/</td><td>solicitud de fusión</td><td>propuesta de cambio.</td></tr>
+<tr><td>pair programming</td><td>/ˌpeə ˈprəʊɡræmɪŋ/</td><td>programación en pareja</td><td>dos personas, una pantalla.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="es la estructura fija.">
+<p class="q">1. ¿Qué tres partes tiene un standup?</p>
+<div class="opts">
+<button data-opt="a">pasado, presente, futuro</button>
+<button data-opt="b" data-correct>ayer, hoy, bloqueos</button>
+<button data-opt="c">bug, feature, release</button>
+<button data-opt="d">plan, code, test</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="pasado simple con *yesterday*.">
+<p class="q">2. "Yesterday I ___ the ticket."</p>
+<div class="opts">
+<button data-opt="a">have finished</button>
+<button data-opt="b" data-correct>finished</button>
+<button data-opt="c">finish</button>
+<button data-opt="d">finishing</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*work on* un proyecto.">
+<p class="q">3. "I'm working ___ the API."</p>
+<div class="opts">
+<button data-opt="a">in</button>
+<button data-opt="b">at</button>
+<button data-opt="c">for</button>
+<button data-opt="d" data-correct>on</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*blocked on* un obstáculo.">
+<p class="q">4. "I'm blocked ___ the migration."</p>
+<div class="opts">
+<button data-opt="a" data-correct>on</button>
+<button data-opt="b">in</button>
+<button data-opt="c">at</button>
+<button data-opt="d">for</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*wait for* algo o alguien.">
+<p class="q">5. "I'm ___ for a review."</p>
+<div class="opts">
+<button data-opt="a" data-correct>waiting</button>
+<button data-opt="b">wait</button>
+<button data-opt="c">waited</button>
+<button data-opt="d">waits</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*pick up* es tomar la tarea.">
+<p class="q">6. ¿Qué significa <em>pick up a ticket</em>?</p>
+<div class="opts">
+<button data-opt="a">cerrarlo</button>
+<button data-opt="b" data-correct>empezarlo</button>
+<button data-opt="c">borrarlo</button>
+<button data-opt="d">revisarlo</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="fórmula estándar.">
+<p class="q">7. ¿Cómo dices "no tengo bloqueos"?</p>
+<div class="opts">
+<button data-opt="a">No blocks from me.</button>
+<button data-opt="b">I have not blocks.</button>
+<button data-opt="c" data-correct>No blockers from my side.</button>
+<button data-opt="d">Without blockers.</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="colocación natural.">
+<p class="q">8. ¿Qué frase es más natural en un standup?</p>
+<div class="opts">
+<button data-opt="a">I advanced with the work.</button>
+<button data-opt="b" data-correct>I made progress on the work.</button>
+<button data-opt="c">I did progress in the work.</button>
+<button data-opt="d">I progressed the work.</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) ayer, hoy, bloqueos — es la estructura fija.</li>
+<li>b) finished — pasado simple con <em>yesterday</em>.</li>
+<li>d) on — <em>work on</em> un proyecto.</li>
+<li>a) on — <em>blocked on</em> un obstáculo.</li>
+<li>a) waiting — <em>wait for</em> algo o alguien.</li>
+<li>b) empezarlo — <em>pick up</em> es tomar la tarea.</li>
+<li>c) No blockers from my side — fórmula estándar.</li>
+<li>b) I made progress on the work — colocación natural.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

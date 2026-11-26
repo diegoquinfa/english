@@ -10,7 +10,131 @@
 <h1>Vocabulario técnico esencial para developers</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 1 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> nombrar conceptos de software con precisión.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">En una reunión técnica no basta con decir "the thing" o "the problem". Cada artefacto tiene su nombre y su estado: un <em>bug</em> no es un <em>issue</em>, y un <em>deploy</em> no es un <em>release</em>. Además, <em>software</em>, <em>code</em> y <em>feedback</em> son incontables: nunca llevan plural.</p>
+<h2>La explicación</h2>
+<h3>2.1 Los artefactos del trabajo diario</h3>
+<p>Cada pieza de trabajo tiene su nombre. Guardas el <em>code</em> en un <em>repository</em>, trabajas en una <em>branch</em> y guardas tus cambios en un <em>commit</em>. Cuando terminas, abres un <em>pull request</em> para que otro revise el <em>code</em>. Si dos ramas cambian lo mismo, haces un <em>merge</em>.</p>
+<table>
+<thead><tr>
+<th>Palabra</th>
+<th>Qué es</th>
+</tr></thead><tbody>
+<tr><td>repository</td><td>la carpeta del proyecto con su historial.</td></tr>
+<tr><td>branch</td><td>una línea de trabajo paralela.</td></tr>
+<tr><td>commit</td><td>un cambio guardado con mensaje.</td></tr>
+<tr><td>merge</td><td>unir dos ramas.</td></tr>
+</tbody></table>
+<h3>2.2 El camino hasta producción</h3>
+<p>El <em>code</em> pasa por etapas con nombres distintos. Un <em>build</em> compila el código en un ejecutable. Un <em>deploy</em> lo instala en un servidor. Un <em>release</em> lo publica para los usuarios. Muchos equipos tienen varios <em>environments</em>: <em>development</em>, <em>staging</em> y <em>production</em>.</p>
+<blockquote><p>The build passed, but the deploy failed in staging. We will not release today.</p></blockquote>
+<h3>2.3 Bug, issue, feature y ticket</h3>
+<p>Un <em>bug</em> es un defecto: el software hace algo incorrecto. Un <em>feature</em> es una capacidad nueva. Un <em>issue</em> es cualquier trabajo registrado, sea bug o feature. Un <em>ticket</em> es la entrada concreta en el sistema de seguimiento. Un <em>bug</em> puede ser un <em>issue</em>, y un <em>feature</em> también.</p>
+<h3>2.4 Incontables y falsos amigos</h3>
+<p><em>Software</em>, <em>code</em>, <em>feedback</em>, <em>information</em> y <em>documentation</em> son incontables. No digas <em>softwares</em> ni <em>codes</em>. Si necesitas contar, usa <em>a piece of code</em> o <em>two items of feedback</em>.</p>
+<p>Cuidado con los falsos amigos: <em>library</em> es una biblioteca de código, no una librería; <em>actual</em> significa real o vigente, no actual; <em>support</em> es dar soporte, no aguantar.</p>
+<h3>Contraste con el español</h3>
+<p>El español pluraliza lo que el inglés no: "códigos", "softwares", "informaciones". En inglés esas palabras son masa. También el español dice "subir a producción"; el inglés separa <em>deploy</em> (instalar) de <em>release</em> (publicar). Y "arreglar un bug" es <em>fix a bug</em>, no <em>repair</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>The build is green; the deploy to staging is pending.</strong> — <em>La compilación pasa; el despliegue a staging está pendiente.</em> — build frente a deploy.</li><li><strong>I opened a pull request on the feature branch.</strong> — <em>Abrí un pull request en la rama de la funcionalidad.</em> — branch y pull request.</li><li><strong>This ticket is a bug, not a feature request.</strong> — <em>Este ticket es un bug, no una petición de funcionalidad.</em> — bug frente a feature.</li><li><strong>We merged develop into main and released version 2.1.</strong> — <em>Fusionamos develop en main y publicamos la versión 2.1.</em> — merge y release.</li><li><strong>Can you review my code before I commit?</strong> — <em>¿Puedes revisar mi código antes de que haga commit?</em> — review y commit.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>repository</td><td>/rɪˈpɒzətri/</td><td>repositorio</td><td>el proyecto y su historial.</td></tr>
+<tr><td>branch</td><td>/brɑːntʃ/</td><td>rama</td><td>línea de trabajo paralela.</td></tr>
+<tr><td>commit</td><td>/kəˈmɪt/</td><td>commit</td><td>cambio guardado.</td></tr>
+<tr><td>merge</td><td>/mɜːdʒ/</td><td>fusión</td><td>unir dos ramas.</td></tr>
+<tr><td>deploy</td><td>/dɪˈplɔɪ/</td><td>desplegar</td><td>instalar en un servidor.</td></tr>
+<tr><td>release</td><td>/rɪˈliːs/</td><td>publicación</td><td>versión para usuarios.</td></tr>
+<tr><td>build</td><td>/bɪld/</td><td>compilación</td><td>código convertido en ejecutable.</td></tr>
+<tr><td>issue</td><td>/ˈɪʃuː/</td><td>incidencia</td><td>trabajo registrado.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="guarda el cambio con su mensaje.">
+<p class="q">1. ¿Qué palabra significa un cambio guardado con mensaje?</p>
+<div class="opts">
+<button data-opt="a">branch</button>
+<button data-opt="b" data-correct>commit</button>
+<button data-opt="c">build</button>
+<button data-opt="d">release</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="es masa, no se cuenta.">
+<p class="q">2. ¿Qué palabra es incontable?</p>
+<div class="opts">
+<button data-opt="a">bug</button>
+<button data-opt="b">branch</button>
+<button data-opt="c" data-correct>feedback</button>
+<button data-opt="d">ticket</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="capacidad nueva del producto.">
+<p class="q">3. Una capacidad nueva es una ___.</p>
+<div class="opts">
+<button data-opt="a">bug</button>
+<button data-opt="b">issue</button>
+<button data-opt="c" data-correct>feature</button>
+<button data-opt="d">merge</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="instala el código en un entorno.">
+<p class="q">4. Instalas el código en un servidor. Es un ___.</p>
+<div class="opts">
+<button data-opt="a">release</button>
+<button data-opt="b" data-correct>deploy</button>
+<button data-opt="c">commit</button>
+<button data-opt="d">branch</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*code* es incontable; se cuenta con *a piece of*.">
+<p class="q">5. ¿Qué frase es correcta?</p>
+<div class="opts">
+<button data-opt="a">two softwares</button>
+<button data-opt="b">many codes</button>
+<button data-opt="c">an information</button>
+<button data-opt="d" data-correct>a piece of code</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="convierte el código en ejecutable.">
+<p class="q">6. El ___ compila tu código.</p>
+<div class="opts">
+<button data-opt="a" data-correct>build</button>
+<button data-opt="b">merge</button>
+<button data-opt="c">branch</button>
+<button data-opt="d">issue</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="defecto concreto del software.">
+<p class="q">7. Un defecto del software es un ___.</p>
+<div class="opts">
+<button data-opt="a">feature</button>
+<button data-opt="b">ticket</button>
+<button data-opt="c">release</button>
+<button data-opt="d" data-correct>bug</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="versión publicada para usuarios.">
+<p class="q">8. La versión que descargan los usuarios es el ___.</p>
+<div class="opts">
+<button data-opt="a">branch</button>
+<button data-opt="b" data-correct>release</button>
+<button data-opt="c">commit</button>
+<button data-opt="d">build</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) commit — guarda el cambio con su mensaje.</li>
+<li>c) feedback — es masa, no se cuenta.</li>
+<li>c) feature — capacidad nueva del producto.</li>
+<li>b) deploy — instala el código en un entorno.</li>
+<li>d) a piece of code — <em>code</em> es incontable; se cuenta con <em>a piece of</em>.</li>
+<li>a) build — convierte el código en ejecutable.</li>
+<li>d) bug — defecto concreto del software.</li>
+<li>b) release — versión publicada para usuarios.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

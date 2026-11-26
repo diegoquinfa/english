@@ -9,8 +9,122 @@
 <body>
 <h1>Cifrado: conceptos y aplicaciones</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para ciberseguridad</span> <span class="badge">Clase 3 de 6</span></p>
-<div class="goal"><p><strong>Objetivo:</strong> explicar cifrado simétrico y asimétrico.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<div class="goal"><p><strong>Objetivo:</strong> explicar cifrado simétrico y asimétrico sin confundirlos.</p></div>
+<p class="lead">Cifrar es convertir <strong>plaintext</strong> en <strong>ciphertext</strong> con una <strong>key</strong>. En el cifrado simétrico hay una sola clave compartida; en el asimétrico hay dos, una pública y una privada. El primero es rápido; el segundo resuelve el problema de compartir la clave.</p>
+<h2>La explicación</h2>
+<h3>2.1 Las tres palabras del proceso</h3>
+<p><em>Plaintext</em> es el mensaje legible; <em>ciphertext</em>, el resultado ilegible; la <em>key</em> es el dato que permite cifrar y descifrar. El verbo es <em>encrypt</em> (<em>encrypt data with a key</em>) y su opuesto, <em>decrypt</em>. Sin clave no hay descifrado: eso separa el cifrado de la ocultación.</p>
+<h3>2.2 Simétrico: una sola clave</h3>
+<p>En el cifrado <strong>symmetric</strong>, emisor y receptor usan la misma clave. Es rápido y sirve para volúmenes grandes: discos, backups, bases de datos. Su punto débil es el reparto: si la clave viaja por el mismo canal que los datos, cualquiera que escuche la obtiene.</p>
+<h3>2.3 Asimétrico: dos claves</h3>
+<p>En el cifrado <strong>asymmetric</strong> hay un par de claves. La pública se reparte sin miedo y cifra; la privada se guarda y descifra. Es más lento, así que se usa para intercambiar una clave de sesión y luego trabajar en simétrico. Un <strong>certificate</strong> demuestra que una clave pública pertenece a un dominio.</p>
+<h3>2.4 En tránsito y en reposo</h3>
+<p><em>In transit</em> es lo que viaja por la red; <em>at rest</em>, lo que está guardado. TLS protege lo primero, el cifrado de disco protege lo segundo. En inglés técnico domina la pasiva: <em>data is encrypted at rest</em>, <em>traffic is encrypted in transit</em>.</p>
+<h3>2.5 Un hash no es cifrado</h3>
+<p>Un <strong>hash</strong> transforma datos en una huella de longitud fija y no se puede revertir: no se descifra, se compara. Por eso las contraseñas se guardan como hash y nunca como ciphertext. Si alguien te pide «descifrar el hash», está mezclando dos herramientas.</p>
+<h3>Contraste con el español</h3>
+<p>«Encriptar» es un calco frecuente; el verbo inglés estándar es <em>encrypt</em>, y el sustantivo es <em>encryption</em>, nunca <em>ciphering</em>. «Clave» cubre <em>key</em> y <em>password</em>: en un informe distingue <em>encryption key</em> de <em>password</em>. Y «en claro» es <em>in plaintext</em> o <em>in the clear</em>, no <em>in clear</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>The file is encrypted at rest with AES-256.</strong> — <em>El archivo está cifrado en reposo con AES-256.</em> — cifrado de disco.</li><li><strong>TLS encrypts traffic in transit between the browser and the server.</strong> — <em>TLS cifra el tráfico en tránsito entre el navegador y el servidor.</em> — red.</li><li><strong>Symmetric encryption is fast because both sides share one key.</strong> — <em>El cifrado simétrico es rápido porque ambos lados comparten una clave.</em> — ventaja.</li><li><strong>In asymmetric encryption, the public key encrypts and the private key decrypts.</strong> — <em>En el cifrado asimétrico, la clave pública cifra y la privada descifra.</em> — regla del par.</li><li><strong>The certificate proves that the public key belongs to the server.</strong> — <em>El certificado demuestra que la clave pública pertenece al servidor.</em> — confianza.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>encryption</td><td>/ɪnˈkrɪpʃn/</td><td>cifrado</td><td>el proceso.</td></tr>
+<tr><td>encrypt</td><td>/ɪnˈkrɪpt/</td><td>cifrar</td><td>verbo estándar.</td></tr>
+<tr><td>decrypt</td><td>/diːˈkrɪpt/</td><td>descifrar</td><td>con la clave correcta.</td></tr>
+<tr><td>plaintext</td><td>/ˈpleɪntekst/</td><td>texto claro</td><td>legible.</td></tr>
+<tr><td>ciphertext</td><td>/ˈsaɪfətekst/</td><td>texto cifrado</td><td>ilegible sin clave.</td></tr>
+<tr><td>key</td><td>/kiː/</td><td>clave</td><td><em>encryption key</em>, no <em>password</em>.</td></tr>
+<tr><td>symmetric</td><td>/sɪˈmetrɪk/</td><td>simétrico</td><td>una clave compartida.</td></tr>
+<tr><td>asymmetric</td><td>/ˌeɪsɪˈmetrɪk/</td><td>asimétrico</td><td>par público/privado.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="Sin clave, el texto cifrado no se genera ni se revierte.">
+<p class="q">1. ¿Qué convierte texto claro en texto cifrado?</p>
+<div class="opts">
+<button data-opt="a" data-correct>la clave</button>
+<button data-opt="b">el hash</button>
+<button data-opt="c">el certificado</button>
+<button data-opt="d">el log</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Emisor y receptor usan la misma.">
+<p class="q">2. El cifrado simétrico usa…</p>
+<div class="opts">
+<button data-opt="a">dos claves públicas</button>
+<button data-opt="b" data-correct>una sola clave compartida</button>
+<button data-opt="c">un hash</button>
+<button data-opt="d">un certificado</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="El par funciona en ese orden.">
+<p class="q">3. En el cifrado asimétrico, la clave privada…</p>
+<div class="opts">
+<button data-opt="a">cifra el tráfico web</button>
+<button data-opt="b">se publica</button>
+<button data-opt="c" data-correct>descifra lo que cifró la pública</button>
+<button data-opt="d">se comparte con el cliente</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="El hash se compara, no se descifra.">
+<p class="q">4. «The password is stored as a ___ , not as ciphertext.»</p>
+<div class="opts">
+<button data-opt="a">key</button>
+<button data-opt="b">certificate</button>
+<button data-opt="c">plaintext</button>
+<button data-opt="d" data-correct>hash</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="La expresión fija es *in transit*.">
+<p class="q">5. «TLS protects data ___ transit.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>in</button>
+<button data-opt="b">on</button>
+<button data-opt="c">at</button>
+<button data-opt="d">by</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="La clave permite revertir el cifrado.">
+<p class="q">6. «An attacker with the key can ___ the backup.»</p>
+<div class="opts">
+<button data-opt="a">hash</button>
+<button data-opt="b" data-correct>decrypt</button>
+<button data-opt="c">certify</button>
+<button data-opt="d">patch</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Es una huella irreversible.">
+<p class="q">7. ¿Qué NO se puede descifrar?</p>
+<div class="opts">
+<button data-opt="a">el texto cifrado</button>
+<button data-opt="b">el tráfico TLS</button>
+<button data-opt="c" data-correct>un hash</button>
+<button data-opt="d">un backup cifrado</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="La privada nunca se reparte.">
+<p class="q">8. ¿Qué clave se comparte abiertamente?</p>
+<div class="opts">
+<button data-opt="a">la simétrica</button>
+<button data-opt="b">la privada</button>
+<button data-opt="c">la de sesión</button>
+<button data-opt="d" data-correct>la pública</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>a) la clave — Sin clave, el texto cifrado no se genera ni se revierte.</li>
+<li>b) una sola clave compartida — Emisor y receptor usan la misma.</li>
+<li>c) descifra lo que cifró la pública — El par funciona en ese orden.</li>
+<li>d) hash — El hash se compara, no se descifra.</li>
+<li>a) in — La expresión fija es <em>in transit</em>.</li>
+<li>b) decrypt — La clave permite revertir el cifrado.</li>
+<li>c) un hash — Es una huella irreversible.</li>
+<li>d) la pública — La privada nunca se reparte.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://csrc.nist.gov/glossary">NIST Glossary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

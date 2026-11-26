@@ -10,7 +10,132 @@
 <h1>Documentación técnica: leer y escribir</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 5 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> entender READMEs y escribir los tuyos.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un README responde cinco preguntas en orden: qué es, cómo se instala, cómo se usa, cómo se configura y cómo se contribuye. Las instrucciones van en imperativo: <em>Run the command</em>, no <em>you should run</em>. Si sabes leer esas cinco secciones, puedes usar cualquier librería; si sabes escribirlas, tu proyecto se entiende solo.</p>
+<h2>La explicación</h2>
+<h3>2.1 Las cinco preguntas</h3>
+<p>Un buen README sigue un orden predecible. Primero <em>overview</em>: qué hace el proyecto. Después <em>installation</em>: qué instalar. Luego <em>usage</em>: cómo se usa. Sigue <em>configuration</em>: qué variables necesita. Y cierra con <em>contributing</em>: cómo se colabora.</p>
+<table>
+<thead><tr>
+<th>Sección</th>
+<th>Pregunta que responde</th>
+</tr></thead><tbody>
+<tr><td>Overview</td><td>¿Qué es?</td></tr>
+<tr><td>Installation</td><td>¿Cómo lo instalo?</td></tr>
+<tr><td>Usage</td><td>¿Cómo lo uso?</td></tr>
+<tr><td>Configuration</td><td>¿Qué configuro?</td></tr>
+<tr><td>Contributing</td><td>¿Cómo colaboro?</td></tr>
+</tbody></table>
+<h3>2.2 Instrucciones en imperativo</h3>
+<p>Las instrucciones se escriben con el verbo base al inicio: <em>Run the tests</em>, <em>Set the variable</em>, <em>Copy the file</em>. No uses <em>you should</em> ni el impersonal español "se ejecuta". El imperativo es más corto y más claro.</p>
+<blockquote><p>Install the dependencies with <code>npm install</code>.</p></blockquote>
+<p>Si necesitas explicar el propósito, usa <em>To install, run…</em>.</p>
+<h3>2.3 Leer un README con preguntas</h3>
+<p>Antes de leer todo, busca los encabezados. Pregúntate: <em>What does it do? How do I install it? Which version do I need?</em> Los bloques de código y las palabras <em>Note</em> y <em>Warning</em> contienen lo importante. Si el README no responde una de las cinco preguntas, el proyecto está mal documentado.</p>
+<h3>2.4 Palabras de aviso</h3>
+<p><em>Note</em> añade información. <em>Tip</em> da un consejo. <em>Warning</em> avisa de un riesgo. <em>Prerequisite</em> es lo que necesitas antes de empezar. <em>Deprecated</em> significa obsoleto: sigue funcionando, pero se eliminará. Ignorar un <em>Warning</em> o un <em>Deprecated</em> cuesta horas de depuración.</p>
+<h3>Contraste con el español</h3>
+<p>El español técnico abusa del impersonal: "se ejecuta", "se debe configurar". El inglés prefiere el imperativo: <em>Run</em>, <em>Configure</em>. También "requisitos" se traduce como <em>requirements</em> o <em>prerequisites</em>, no <em>requisites</em>. Y "fichero" es <em>file</em>; "carpeta" es <em>folder</em> o <em>directory</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>## Installation</strong> — <em>## Instalación</em> — <em>encabezado estándar de un README.</em></li><li><strong>Run <code>npm install</code> to install the dependencies.</strong> — <em>Ejecuta <code>npm install</code> para instalar las dependencias.</em> — <em>imperativo.</em></li><li><strong>You need Node.js 18 or later.</strong> — <em>Necesitas Node.js 18 o posterior.</em> — <em>prerequisite.</em></li><li><strong>Note: this package is deprecated; use <code>new-client</code> instead.</strong> — <em>Nota: este paquete está obsoleto; usa <code>new-client</code> en su lugar.</em> — <em>aviso.</em></li><li><strong>Set the <code>API_KEY</code> environment variable before you start.</strong> — <em>Configura la variable de entorno <code>API_KEY</code> antes de empezar.</em> — <em>configuración.</em></li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>install</td><td>/ɪnˈstɔːl/</td><td>instalar</td><td>poner en marcha.</td></tr>
+<tr><td>dependency</td><td>/dɪˈpendənsi/</td><td>dependencia</td><td>librería que necesitas.</td></tr>
+<tr><td>configure</td><td>/kənˈfɪɡə/</td><td>configurar</td><td>ajustar variables.</td></tr>
+<tr><td>usage</td><td>/ˈjuːsɪdʒ/</td><td>uso</td><td>cómo se emplea.</td></tr>
+<tr><td>requirement</td><td>/rɪˈkwaɪəmənt/</td><td>requisito</td><td>condición necesaria.</td></tr>
+<tr><td>prerequisite</td><td>/ˌpriːˈrekwəzɪt/</td><td>prerrequisito</td><td>antes de empezar.</td></tr>
+<tr><td>example</td><td>/ɪɡˈzɑːmpl/</td><td>ejemplo</td><td>caso de uso.</td></tr>
+<tr><td>warning</td><td>/ˈwɔːnɪŋ/</td><td>advertencia</td><td>riesgo o peligro.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="el orden estándar.">
+<p class="q">1. ¿Qué cinco preguntas responde un README?</p>
+<div class="opts">
+<button data-opt="a">quién, cuándo, dónde, por qué, cómo</button>
+<button data-opt="b" data-correct>qué es, instalar, usar, configurar, contribuir</button>
+<button data-opt="c">bug, fix, test, deploy, release</button>
+<button data-opt="d">intro, body, conclusion, sources, index</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="verbo base al inicio.">
+<p class="q">2. Las instrucciones de un README usan…</p>
+<div class="opts">
+<button data-opt="a" data-correct>imperativo</button>
+<button data-opt="b">pasado</button>
+<button data-opt="c">futuro</button>
+<button data-opt="d">gerundio</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="imperativo directo.">
+<p class="q">3. "___ <code>npm install</code>."</p>
+<div class="opts">
+<button data-opt="a">You should run</button>
+<button data-opt="b" data-correct>Run</button>
+<button data-opt="c">Running</button>
+<button data-opt="d">To run</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*18 or later* es la fórmula.">
+<p class="q">4. "You need Node.js 18 or ___."</p>
+<div class="opts">
+<button data-opt="a" data-correct>later</button>
+<button data-opt="b">after</button>
+<button data-opt="c">more</button>
+<button data-opt="d">next</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="señala un riesgo.">
+<p class="q">5. ¿Qué palabra avisa de un riesgo?</p>
+<div class="opts">
+<button data-opt="a">Tip</button>
+<button data-opt="b">Note</button>
+<button data-opt="c" data-correct>Warning</button>
+<button data-opt="d">Example</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="se eliminará pronto.">
+<p class="q">6. <em>deprecated</em> significa…</p>
+<div class="opts">
+<button data-opt="a" data-correct>obsoleto</button>
+<button data-opt="b">nuevo</button>
+<button data-opt="c">rápido</button>
+<button data-opt="d">privado</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*explain* no lleva *about*.">
+<p class="q">7. "The documentation ___ the API."</p>
+<div class="opts">
+<button data-opt="a" data-correct>explains</button>
+<button data-opt="b">explains about</button>
+<button data-opt="c">explains of</button>
+<button data-opt="d">explains on</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="explica cómo aportar.">
+<p class="q">8. ¿Qué sección dice cómo colaborar?</p>
+<div class="opts">
+<button data-opt="a">Usage</button>
+<button data-opt="b">Install</button>
+<button data-opt="c">Overview</button>
+<button data-opt="d" data-correct>Contributing</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) qué es, instalar, usar, configurar, contribuir — el orden estándar.</li>
+<li>a) imperativo — verbo base al inicio.</li>
+<li>b) Run — imperativo directo.</li>
+<li>a) later — <em>18 or later</em> es la fórmula.</li>
+<li>c) Warning — señala un riesgo.</li>
+<li>a) obsoleto — se eliminará pronto.</li>
+<li>a) explains — <em>explain</em> no lleva <em>about</em>.</li>
+<li>d) Contributing — explica cómo aportar.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

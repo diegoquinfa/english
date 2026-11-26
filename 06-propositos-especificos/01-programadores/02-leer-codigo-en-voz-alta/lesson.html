@@ -10,7 +10,136 @@
 <h1>Leer código en voz alta</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 2 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> describir código con precisión.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Leer código en voz alta es traducir símbolos a palabras y una línea a una frase. Para eso necesitas dos cosas: el nombre exacto de cada signo (dot, slash, underscore) y la estructura "this function takes X and returns Y". Con esas dos piezas describes cualquier fragmento en una reunión.</p>
+<h2>La explicación</h2>
+<h3>2.1 Del símbolo a la palabra</h3>
+<p>Cada signo tiene un nombre fijo. Memoriza estos ocho y podrás leer casi cualquier línea.</p>
+<table>
+<thead><tr>
+<th>Símbolo</th>
+<th>Se dice</th>
+<th>Ejemplo</th>
+</tr></thead><tbody>
+<tr><td><code>.</code></td><td>dot</td><td><code>user.name</code> → user dot name</td></tr>
+<tr><td><code>/</code></td><td>slash</td><td><code>src/utils</code> → src slash utils</td></tr>
+<tr><td><code>_</code></td><td>underscore</td><td><code>user_id</code> → user underscore id</td></tr>
+<tr><td><code>-</code></td><td>hyphen</td><td><code>read-only</code> → read hyphen only</td></tr>
+<tr><td><code>-&gt;</code></td><td>arrow</td><td><code>user -&gt; name</code> → user arrow name</td></tr>
+<tr><td><code>()</code></td><td>parentheses</td><td><code>login()</code> → login parentheses</td></tr>
+<tr><td><code>[]</code></td><td>brackets</td><td><code>items[0]</code> → items bracket zero bracket</td></tr>
+<tr><td><code>{}</code></td><td>braces</td><td><code>{ id }</code> → braces id braces</td></tr>
+</tbody></table>
+<h3>2.2 Leer identificadores</h3>
+<p>No deletrees un identificador normal. Separa por mayúsculas o guiones y di cada parte como palabra. <code>getUserById</code> se lee "get user by id". <code>is_valid_email</code> se lee "is valid email". La excepción son las siglas: <code>HTTPResponse</code> se lee "H-T-T-P response".</p>
+<p>Los dos estilos tienen nombre: <em>camelCase</em> y <em>snake_case</em>. Saberlos te permite hablar del estilo en una revisión.</p>
+<h3>2.3 La frase de una función</h3>
+<p>La fórmula mínima es: <strong>subject + takes + object + and returns + result</strong>. <em>This function takes two parameters and returns a boolean.</em> No digas <em>receives</em> ni <em>gives back</em>: en código se usa <em>takes</em> y <em>returns</em>.</p>
+<p>Distingue <em>parameter</em> de <em>argument</em>. El <em>parameter</em> es el nombre en la definición; el <em>argument</em> es el valor que pasas al llamar. <em>The first parameter is a string; we pass the user id as the first argument.</em></p>
+<h3>2.4 El flujo en voz alta</h3>
+<p>Para describir varias líneas, usa marcadores de orden: <em>first</em>, <em>then</em>, <em>next</em>, <em>finally</em>. <em>First, it checks if the user is null. Then it loops over the orders. Finally, it returns the total.</em> Una frase por paso; no leas toda la función de golpe.</p>
+<h3>Contraste con el español</h3>
+<p>El español dice "la función recibe y devuelve"; el inglés técnico prefiere <em>takes</em> y <em>returns</em>. También nombramos los signos distinto: "guion bajo" es <em>underscore</em>, "corchetes" son <em>brackets</em>, "llaves" son <em>braces</em> y "paréntesis" son <em>parentheses</em>. Y el orden cambia: <em>the first argument</em>, no <em>the argument first</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><code>const userName = user.name;</code> → <strong>"const user name equals user dot name"</strong> — <em>declaración con dot.</em></li><li><code>if (items.length === 0) return null;</code> → <strong>"if items dot length triple equals zero, return null"</strong> — <em>condición y retorno.</em></li><li><code>array.map(item =&gt; item.id)</code> → <strong>"array dot map, item arrow item dot id"</strong> — <em>arrow function.</em></li><li><code>def get_user(user_id):</code> → <strong>"def get user, user underscore id"</strong> — <em>snake_case en Python.</em></li><li><code>// TODO: handle the error</code> → <strong>"comment, TODO, handle the error"</strong> — <em>comentario.</em></li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>dot</td><td>/dɒt/</td><td>punto</td><td>separa propiedades.</td></tr>
+<tr><td>slash</td><td>/slæʃ/</td><td>barra</td><td>rutas y divisiones.</td></tr>
+<tr><td>underscore</td><td>/ˈʌndəskɔː/</td><td>guion bajo</td><td>snake_case.</td></tr>
+<tr><td>hyphen</td><td>/ˈhaɪfn/</td><td>guion</td><td>palabras compuestas y flags.</td></tr>
+<tr><td>arrow</td><td>/ˈærəʊ/</td><td>flecha</td><td><code>-&gt;</code> y <code>=&gt;</code>.</td></tr>
+<tr><td>bracket</td><td>/ˈbrækɪt/</td><td>corchete</td><td>índices de listas.</td></tr>
+<tr><td>brace</td><td>/breɪs/</td><td>llave</td><td>bloques y objetos.</td></tr>
+<tr><td>function</td><td>/ˈfʌŋkʃn/</td><td>función</td><td>unidad de código.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="es el nombre del guion bajo.">
+<p class="q">1. ¿Cómo se lee <code>_</code>?</p>
+<div class="opts">
+<button data-opt="a">hyphen</button>
+<button data-opt="b" data-correct>underscore</button>
+<button data-opt="c">slash</button>
+<button data-opt="d">dot</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="los corchetes son *brackets*.">
+<p class="q">2. ¿Cómo se lee <code>()</code>?</p>
+<div class="opts">
+<button data-opt="a">braces</button>
+<button data-opt="b">brackets</button>
+<button data-opt="c" data-correct>parentheses</button>
+<button data-opt="d">arrows</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="camelCase se separa por mayúsculas.">
+<p class="q">3. <code>getUserName</code> se lee…</p>
+<div class="opts">
+<button data-opt="a">letra a letra</button>
+<button data-opt="b" data-correct>por palabras</button>
+<button data-opt="c">por sílabas</button>
+<button data-opt="d">en español</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*takes* es el verbo técnico de parámetros.">
+<p class="q">4. "This function ___ two parameters."</p>
+<div class="opts">
+<button data-opt="a">receives</button>
+<button data-opt="b">gives</button>
+<button data-opt="c">does</button>
+<button data-opt="d" data-correct>takes</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el valor de salida se *returns*.">
+<p class="q">5. "It ___ a boolean."</p>
+<div class="opts">
+<button data-opt="a" data-correct>returns</button>
+<button data-opt="b">gives back</button>
+<button data-opt="c">receives</button>
+<button data-opt="d">takes</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el valor que pasas es el *argument*.">
+<p class="q">6. El nombre en la definición es el ___.</p>
+<div class="opts">
+<button data-opt="a">argument</button>
+<button data-opt="b">return</button>
+<button data-opt="c">loop</button>
+<button data-opt="d" data-correct>parameter</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="`-&gt;` es una flecha.">
+<p class="q">7. <code>-&gt;</code> se lee…</p>
+<div class="opts">
+<button data-opt="a">dash</button>
+<button data-opt="b" data-correct>arrow</button>
+<button data-opt="c">dot</button>
+<button data-opt="d">pipe</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="repite sobre una colección.">
+<p class="q">8. ¿Qué palabra describe repetir sobre una lista?</p>
+<div class="opts">
+<button data-opt="a" data-correct>loop</button>
+<button data-opt="b">dot</button>
+<button data-opt="c">brace</button>
+<button data-opt="d">slash</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) underscore — es el nombre del guion bajo.</li>
+<li>c) parentheses — los corchetes son <em>brackets</em>.</li>
+<li>b) por palabras — camelCase se separa por mayúsculas.</li>
+<li>d) takes — <em>takes</em> es el verbo técnico de parámetros.</li>
+<li>a) returns — el valor de salida se <em>returns</em>.</li>
+<li>d) parameter — el valor que pasas es el <em>argument</em>.</li>
+<li>b) arrow — <code>-&gt;</code> es una flecha.</li>
+<li>a) loop — repite sobre una colección.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

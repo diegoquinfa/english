@@ -10,7 +10,122 @@
 <h1>Entrevista técnica en inglés</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para programadores</span> <span class="badge">Clase 6 de 8</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> explicar tu experiencia y resolver en voz alta.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">En una entrevista técnica no evalúan solo tu solución: evalúan cómo piensas. Resuelve en voz alta con cuatro movimientos: reformula, propón, implementa y comprueba. Y cuando expliques tu experiencia, usa un caso concreto con números y una decisión técnica.</p>
+<h2>La explicación</h2>
+<h3>2.1 Los cuatro movimientos</h3>
+<p>Un live coding tiene un orden que puedes ensayar. Primero <em>restate</em> el problema con tus palabras. Después propón un <em>approach</em>. Luego <em>implement</em> mientras narras. Al final <em>test</em> y di la <em>complexity</em>.</p>
+<blockquote><p>Let me restate the problem. One approach would be a hash map. Let me walk you through the code. The runtime is O(n).</p></blockquote>
+<p>Si te quedas en silencio, el entrevistador no sabe si estás pensando o perdido. Habla.</p>
+<h3>2.2 Clarificar antes de codificar</h3>
+<p>No empieces a escribir sin preguntar. Reformula y pide los límites: <em>Are there duplicate values? How large can the input be? Should I handle an empty list?</em> Una pregunta buena demuestra criterio; una suposición silenciosa demuestra prisa.</p>
+<h3>2.3 Complejidad y trade-offs</h3>
+<p>Nombra el coste con la notación estándar: <em>The time complexity is O(n²)</em>, <em>This uses O(1) extra space</em>. Y explica la decisión: <em>The trade-off is extra memory for a faster lookup.</em> No digas <em>the complexity is very big</em>: di el orden exacto.</p>
+<h3>2.4 Experiencia con evidencia</h3>
+<p>Para describir tu experiencia, usa un proyecto, una cifra y una razón. <em>In my last project, I built a REST API that handled ten thousand requests per day. I chose Postgres because the data was relational and we needed transactions.</em> Eso es más fuerte que <em>I am good at backend</em>.</p>
+<p>Para el <em>tell me about yourself</em> y el método STAR, usa el curso <a href="../../04-entrevistas-tecnicas/README.md">Entrevistas técnicas</a>; aquí el foco es resolver en voz alta.</p>
+<h3>Contraste con el español</h3>
+<p>El español dice "yo haría" y "más o menos funciona". El inglés técnico pide <em>I would</em> y un resultado concreto. "Soy bueno en" es <em>I'm good at</em> más sustantivo o verbo en <em>-ing</em>, nunca <em>good in</em>. Y "te explico" se dice <em>let me walk you through</em>, no <em>I explain you</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>Let me restate the problem: given a list of numbers, return the two that add up to the target.</strong> — <em>Déjame reformular el problema: dada una lista de números, devuelve los dos que suman el objetivo.</em> — reformular.</li><li><strong>Are there duplicate values in the input?</strong> — <em>¿Hay valores duplicados en la entrada?</em> — clarificar.</li><li><strong>One approach would be a brute-force search with two loops.</strong> — <em>Un enfoque sería una búsqueda de fuerza bruta con dos bucles.</em> — proponer.</li><li><strong>That gives O(n²) time; can we do better?</strong> — <em>Eso da tiempo O(n²); ¿podemos mejorarlo?</em> — complejidad.</li><li><strong>We can use a hash map to store seen values, so the runtime is O(n).</strong> — <em>Podemos usar un mapa hash para guardar los valores vistos, así el tiempo de ejecución es O(n).</em> — optimizar.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>approach</td><td>/əˈprəʊtʃ/</td><td>enfoque</td><td>plan para resolver.</td></tr>
+<tr><td>brute force</td><td>/ˌbruːt ˈfɔːs/</td><td>fuerza bruta</td><td>probar todo.</td></tr>
+<tr><td>optimize</td><td>/ˈɒptɪmaɪz/</td><td>optimizar</td><td>mejorar el coste.</td></tr>
+<tr><td>complexity</td><td>/kəmˈpleksəti/</td><td>complejidad</td><td>orden del coste.</td></tr>
+<tr><td>edge case</td><td>/ˈedʒ keɪs/</td><td>caso límite</td><td>entrada extrema.</td></tr>
+<tr><td>trade-off</td><td>/ˈtreɪdɒf/</td><td>compensación</td><td>ganar algo perdiendo otro.</td></tr>
+<tr><td>implement</td><td>/ˈɪmplɪment/</td><td>implementar</td><td>escribir la solución.</td></tr>
+<tr><td>traverse</td><td>/trəˈvɜːs/</td><td>recorrer</td><td>pasar por cada elemento.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="primero entiendes, luego escribes.">
+<p class="q">1. ¿Cuál es el primer paso en un live coding?</p>
+<div class="opts">
+<button data-opt="a">escribir código</button>
+<button data-opt="b" data-correct>reformular el problema</button>
+<button data-opt="c">pedir el salario</button>
+<button data-opt="d">optimizar</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*restate* es reformular.">
+<p class="q">2. "Let me ___ the problem."</p>
+<div class="opts">
+<button data-opt="a">repeat again</button>
+<button data-opt="b">say again</button>
+<button data-opt="c">tell</button>
+<button data-opt="d" data-correct>restate</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el plan de solución.">
+<p class="q">3. "One ___ would be a hash map."</p>
+<div class="opts">
+<button data-opt="a">form</button>
+<button data-opt="b">mode</button>
+<button data-opt="c" data-correct>approach</button>
+<button data-opt="d">style</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el orden del coste.">
+<p class="q">4. "The time ___ is O(n)."</p>
+<div class="opts">
+<button data-opt="a">complex</button>
+<button data-opt="b">complicated</button>
+<button data-opt="c">complication</button>
+<button data-opt="d" data-correct>complexity</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="una entrada extrema.">
+<p class="q">5. ¿Qué significa <em>edge case</em>?</p>
+<div class="opts">
+<button data-opt="a" data-correct>caso límite</button>
+<button data-opt="b">caso normal</button>
+<button data-opt="c">error grave</button>
+<button data-opt="d">prueba final</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*good at* más sustantivo.">
+<p class="q">6. "I'm good ___ backend."</p>
+<div class="opts">
+<button data-opt="a">in</button>
+<button data-opt="b">on</button>
+<button data-opt="c">for</button>
+<button data-opt="d" data-correct>at</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="ganar algo perdiendo otro.">
+<p class="q">7. ¿Qué expresa <em>trade-off</em>?</p>
+<div class="opts">
+<button data-opt="a">un error</button>
+<button data-opt="b" data-correct>una compensación</button>
+<button data-opt="c">una mejora</button>
+<button data-opt="d">una prueba</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="cifra y hecho concreto.">
+<p class="q">8. ¿Cómo describes tu experiencia con evidencia?</p>
+<div class="opts">
+<button data-opt="a">I am good at code.</button>
+<button data-opt="b" data-correct>I built an API that handled 10k requests per day.</button>
+<button data-opt="c">I know many things.</button>
+<button data-opt="d">I worked in a company.</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) reformular el problema — primero entiendes, luego escribes.</li>
+<li>d) restate — <em>restate</em> es reformular.</li>
+<li>c) approach — el plan de solución.</li>
+<li>d) complexity — el orden del coste.</li>
+<li>a) caso límite — una entrada extrema.</li>
+<li>d) at — <em>good at</em> más sustantivo.</li>
+<li>b) una compensación — ganar algo perdiendo otro.</li>
+<li>b) I built an API that handled 10k requests per day — cifra y hecho concreto.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

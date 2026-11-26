@@ -9,8 +9,122 @@
 <body>
 <h1>Mitigación y protección de datos</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para ciberseguridad</span> <span class="badge">Clase 6 de 6</span></p>
-<div class="goal"><p><strong>Objetivo:</strong> proponer medidas con vocabulario técnico.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<div class="goal"><p><strong>Objetivo:</strong> proponer medidas de seguridad con verbos y estructuras correctas.</p></div>
+<p class="lead"><strong>Mitigate</strong> es reducir la probabilidad o el impacto; <strong>remediate</strong> es corregir la falla. Una propuesta técnica usa <em>recommend</em> o <em>suggest</em> + gerundio, nombra la medida, el riesgo que baja y el <strong>residual risk</strong> que queda.</p>
+<h2>La explicación</h2>
+<h3>2.1 Mitigar, remediar, contener</h3>
+<p><strong>Mitigate</strong> baja el riesgo: más control, menos probabilidad o menos daño. <strong>Remediate</strong> corrige la causa: aplicas el parche, cambias la configuración. Contain limita la extensión mientras investigas. Una medida puede mitigar sin remediar: el cortafuegos frena el ataque, pero la vulnerabilidad sigue ahí.</p>
+<h3>2.2 Cómo se propone</h3>
+<p><em>Recommend</em> y <em>suggest</em> van seguidos de gerundio: <em>we recommend enforcing MFA</em>, <em>we suggest rotating the keys</em>. Nunca <em>recommend to enforce</em>. Para una propuesta directa, <em>we should</em> + infinitivo: <em>we should segment the network</em>. <em>Consider</em> también pide gerundio: <em>consider disabling the legacy portal</em>. En un informe, cada propuesta empieza por el verbo y sigue con el objeto: <em>restrict outbound traffic</em>, no <em>it would be good to restrict</em>.</p>
+<h3>2.3 Prevenir, detectar, responder</h3>
+<p>Las medidas se agrupan en tres capas. Prevenir: MFA, parches, <strong>least privilege</strong>. Detectar: IDS, registros, monitoring. Responder: copias de seguridad y playbooks. Una capa sola no basta: el IDS avisa, pero sin un playbook nadie responde. La <strong>defense in depth</strong> combina capas para que una falla no abra todo.</p>
+<h3>2.4 Menos privilegio, más segmentación</h3>
+<p><strong>Least privilege</strong> da el acceso mínimo: un becario lee, no escribe. La <strong>segmentation</strong> separa redes para que un equipo comprometido no llegue a la base de datos. Ambas reducen el impacto sin tocar la aplicación. La clasificación de datos decide qué controles aplican: los datos sensibles exigen cifrado y acceso restringido; los públicos, no.</p>
+<h3>2.5 Priorizar y cerrar</h3>
+<p>Cada propuesta lleva dueño, plazo y coste. Empieza por el quick win, la medida barata que baja mucho riesgo, y deja para después la que exige rediseño. Al final, di el <strong>residual risk</strong>: lo que queda tras aplicar los controles. Sin esa frase, la propuesta parece una promesa.</p>
+<h3>Contraste con el español</h3>
+<p>«Recomendamos implementar» se traduce con gerundio: <em>we recommend implementing</em>, no <em>to implement</em>. «Datos sensibles» es <em>sensitive data</em>; <em>sensible</em> significa sensato. «A nivel de red» es <em>at network level</em>, no <em>at level of network</em>. Y «parchear» un sistema es <em>patch a system</em>, nunca <em>repair</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>We recommend enforcing MFA on every remote session.</strong> — <em>Recomendamos aplicar MFA en cada sesión remota.</em> — recommend + gerundio.</li><li><strong>The quickest win is to disable the legacy portal.</strong> — <em>La victoria más rápida es desactivar el portal antiguo.</em> — prioridad.</li><li><strong>Segment the network so one host cannot reach the database.</strong> — <em>Segmenta la red para que un equipo no llegue a la base de datos.</em> — segmentación.</li><li><strong>Apply least privilege: interns get read-only access.</strong> — <em>Aplica mínimo privilegio: los becarios tienen acceso de solo lectura.</em> — permisos.</li><li><strong>Patch management reduced the exposure window to seven days.</strong> — <em>La gestión de parches redujo la ventana de exposición a siete días.</em> — proceso.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>mitigate</td><td>/ˈmɪtɪɡeɪt/</td><td>mitigar</td><td>bajar probabilidad o impacto.</td></tr>
+<tr><td>remediate</td><td>/rɪˈmiːdieɪt/</td><td>remediar</td><td>corregir la causa.</td></tr>
+<tr><td>harden</td><td>/ˈhɑːdn/</td><td>endurecer</td><td>reducir superficie de ataque.</td></tr>
+<tr><td>least privilege</td><td>/ˌliːst ˈprɪvəlɪdʒ/</td><td>mínimo privilegio</td><td>acceso justo.</td></tr>
+<tr><td>segmentation</td><td>/ˌseɡmenˈteɪʃn/</td><td>segmentación</td><td>separar redes.</td></tr>
+<tr><td>defense in depth</td><td>/dɪˈfens ɪn ˈdepθ/</td><td>defensa en profundidad</td><td>capas de control.</td></tr>
+<tr><td>residual risk</td><td>/rɪˈzɪdjuəl rɪsk/</td><td>riesgo residual</td><td>lo que queda.</td></tr>
+<tr><td>patch management</td><td>/ˈpætʃ ˈmænɪdʒmənt/</td><td>gestión de parches</td><td>ciclo de actualización.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="*Recommend* pide gerundio.">
+<p class="q">1. «We recommend ___ MFA on every session.»</p>
+<div class="opts">
+<button data-opt="a">to enforce</button>
+<button data-opt="b" data-correct>enforcing</button>
+<button data-opt="c">enforce</button>
+<button data-opt="d">enforced</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Remediar es corregir la causa.">
+<p class="q">2. Mitigar significa…</p>
+<div class="opts">
+<button data-opt="a" data-correct>reducir probabilidad o impacto</button>
+<button data-opt="b">eliminar la causa</button>
+<button data-opt="c">detectar el ataque</button>
+<button data-opt="d">documentar el incidente</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="El acceso mínimo es la definición.">
+<p class="q">3. «Apply ___ : interns get read-only access.»</p>
+<div class="opts">
+<button data-opt="a">defense in depth</button>
+<button data-opt="b">patch management</button>
+<button data-opt="c" data-correct>least privilege</button>
+<button data-opt="d">residual risk</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Sensible* significa sensato.">
+<p class="q">4. «___ data must be encrypted.»</p>
+<div class="opts">
+<button data-opt="a">Sensible</button>
+<button data-opt="b">Sensational</button>
+<button data-opt="c">Sensed</button>
+<button data-opt="d" data-correct>Sensitive</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Suggest* + gerundio.">
+<p class="q">5. «We suggest ___ the keys monthly.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>rotating</button>
+<button data-opt="b">to rotate</button>
+<button data-opt="c">rotate</button>
+<button data-opt="d">rotated</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Detecta tráfico sospechoso; los demás previenen o recuperan.">
+<p class="q">6. ¿Qué control detecta?</p>
+<div class="opts">
+<button data-opt="a">MFA</button>
+<button data-opt="b">backups</button>
+<button data-opt="c" data-correct>IDS</button>
+<button data-opt="d">least privilege</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Es lo que queda tras los controles.">
+<p class="q">7. «___ risk is what remains after the controls.»</p>
+<div class="opts">
+<button data-opt="a">Sensitive</button>
+<button data-opt="b">Segmented</button>
+<button data-opt="c">Hardened</button>
+<button data-opt="d" data-correct>Residual</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Should* + infinitivo sin *to*.">
+<p class="q">8. «We should ___ the network.»</p>
+<div class="opts">
+<button data-opt="a">to segment</button>
+<button data-opt="b" data-correct>segment</button>
+<button data-opt="c">segmenting</button>
+<button data-opt="d">segmented</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>b) enforcing — <em>Recommend</em> pide gerundio.</li>
+<li>a) reducir probabilidad o impacto — Remediar es corregir la causa.</li>
+<li>c) least privilege — El acceso mínimo es la definición.</li>
+<li>d) Sensitive — <em>Sensible</em> significa sensato.</li>
+<li>a) rotating — <em>Suggest</em> + gerundio.</li>
+<li>c) IDS — Detecta tráfico sospechoso; los demás previenen o recuperan.</li>
+<li>d) Residual — Es lo que queda tras los controles.</li>
+<li>b) segment — <em>Should</em> + infinitivo sin <em>to</em>.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://www.nist.gov/cyberframework">NIST Cybersecurity Framework</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

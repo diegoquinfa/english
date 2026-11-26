@@ -9,8 +9,122 @@
 <body>
 <h1>Reporte de incidente</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para ciberseguridad</span> <span class="badge">Clase 5 de 6</span></p>
-<div class="goal"><p><strong>Objetivo:</strong> escribir un informe claro y cronológico.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<div class="goal"><p><strong>Objetivo:</strong> escribir una línea de tiempo de incidente clara y ordenada.</p></div>
+<p class="lead">Un informe de incidente se lee de arriba abajo: <strong>summary</strong>, <strong>timeline</strong>, <strong>root cause</strong>, acciones. La línea de tiempo usa pasado simple en orden, pasado perfecto para lo anterior y pasiva cuando no sabes quién actuó. Cada línea lleva hora, hecho y evidencia.</p>
+<h2>La explicación</h2>
+<h3>2.1 El orden del documento</h3>
+<p>El <strong>summary</strong> responde en tres frases a qué pasó, cuándo y con qué impacto. La <strong>timeline</strong> ordena los hechos. Después vienen la <strong>root cause</strong> y las acciones. Quien lee busca primero el impacto; si lo esconde al final, el informe falla.</p>
+<h3>2.2 La línea de tiempo</h3>
+<p>Cada entrada empieza por la hora y sigue con sujeto y verbo en pasado simple: <em>09:14 — The IDS flagged a login from an unusual location.</em> Los hechos van en orden cronológico, sin saltos. Si dos ocurren a la vez, dilo: <em>At 09:30 the account was locked and the session was terminated.</em></p>
+<h3>2.3 El pasado perfecto para lo anterior</h3>
+<p>Cuando un hecho previo explica lo que estás contando, usa pasado perfecto: <em>The account had been compromised two days earlier.</em> Marca la causa antes de la detección. No lo uses para toda la secuencia: solo para lo que ocurrió antes del punto que narras.</p>
+<h3>2.4 La pasiva cuando no hay actor</h3>
+<p>Si desconoces quién actuó, la pasiva evita inventar: <em>The credentials were used from an unknown IP.</em> Si lo sabes, nombra al actor: <em>The attacker reused a leaked password.</em> La pasiva también fija el foco en el sistema dañado: <em>The mailbox was accessed at 09:22.</em></p>
+<h3>2.5 Precisión y huecos</h3>
+<p>Distingue <em>detected</em>, <em>contained</em>, <em>eradicated</em> y <em>recovered</em>: son cuatro momentos, no uno. Escribe <em>no evidence of</em> cuando no encontraste pruebas, y <em>approximately</em> cuando la hora es estimada. Un informe honesto dice también lo que no se sabe.</p>
+<h3>Contraste con el español</h3>
+<p>El español usa «se detectó» para ocultar el agente; el inglés prefiere <em>was detected</em> o un sujeto claro. Las fechas inglesas no llevan artículo: <em>on 14 March</em>, no <em>the 14th of March</em> en registro técnico. «Dos días antes» exige <em>two days earlier</em> con pasado perfecto, no <em>before</em> suelto. Y <em>evidence</em> es incontable: <em>no evidence</em>, nunca <em>no evidences</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>09:14 — The IDS flagged a login from an unusual location.</strong> — <em>09:14 — El IDS marcó un inicio de sesión desde una ubicación inusual.</em> — primera línea.</li><li><strong>09:18 — The SOC analyst confirmed the alert and opened INC-2291.</strong> — <em>09:18 — El analista del SOC confirmó la alerta y abrió INC-2291.</em> — ticket.</li><li><strong>09:30 — The account was locked and the session was terminated.</strong> — <em>09:30 — Se bloqueó la cuenta y se terminó la sesión.</em> — contención.</li><li><strong>The account had been compromised two days earlier.</strong> — <em>La cuenta había sido comprometida dos días antes.</em> — pasado perfecto.</li><li><strong>No evidence of data exfiltration was found.</strong> — <em>No se encontraron pruebas de exfiltración de datos.</em> — límite honesto.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>incident report</td><td>/ˈɪnsɪdənt rɪˈpɔːt/</td><td>informe de incidente</td><td>documento completo.</td></tr>
+<tr><td>timeline</td><td>/ˈtaɪmlaɪn/</td><td>línea de tiempo</td><td>hechos en orden.</td></tr>
+<tr><td>detection</td><td>/dɪˈtekʃn/</td><td>detección</td><td>primer aviso.</td></tr>
+<tr><td>containment</td><td>/kənˈteɪnmənt/</td><td>contención</td><td>limitar el daño.</td></tr>
+<tr><td>root cause</td><td>/ˌruːt ˈkɔːz/</td><td>causa raíz</td><td>origen técnico.</td></tr>
+<tr><td>impact</td><td>/ˈɪmpækt/</td><td>impacto</td><td>qué se vio afectado.</td></tr>
+<tr><td>evidence</td><td>/ˈevɪdəns/</td><td>pruebas</td><td>incontable.</td></tr>
+<tr><td>exfiltration</td><td>/ˌeksfɪlˈtreɪʃn/</td><td>exfiltración</td><td>salida de datos.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="El lector necesita impacto y alcance antes del detalle.">
+<p class="q">1. ¿Qué va primero en un informe de incidente?</p>
+<div class="opts">
+<button data-opt="a">la causa raíz</button>
+<button data-opt="b">la línea de tiempo</button>
+<button data-opt="c">las acciones</button>
+<button data-opt="d" data-correct>el resumen</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="El hecho es anterior a la detección.">
+<p class="q">2. «The account ___ compromised two days earlier.»</p>
+<div class="opts">
+<button data-opt="a">was</button>
+<button data-opt="b" data-correct>had been</button>
+<button data-opt="c">has been</button>
+<button data-opt="d">is</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Fecha con *on*, hora con *at*.">
+<p class="q">3. «The incident was detected ___ 14 March ___ 09:14.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>on / at</button>
+<button data-opt="b">in / on</button>
+<button data-opt="c">at / in</button>
+<button data-opt="d">on / on</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Ordena los hechos de la línea de tiempo.">
+<p class="q">4. ¿Qué tiempo usas para la secuencia principal?</p>
+<div class="opts">
+<button data-opt="a">presente</button>
+<button data-opt="b">futuro</button>
+<button data-opt="c" data-correct>pasado simple</button>
+<button data-opt="d">condicional</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Evidence* es incontable y el sujeto es singular.">
+<p class="q">5. «No evidence of exfiltration ___ found.»</p>
+<div class="opts">
+<button data-opt="a">were</button>
+<button data-opt="b">are</button>
+<button data-opt="c">have</button>
+<button data-opt="d" data-correct>was</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Pasiva: no sabemos quién las usó.">
+<p class="q">6. «The credentials ___ from an unknown IP.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>were used</button>
+<button data-opt="b">used</button>
+<button data-opt="c">were using</button>
+<button data-opt="d">use</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Access* es transitivo, sin *to*.">
+<p class="q">7. «The attacker ___ the mailbox.»</p>
+<div class="opts">
+<button data-opt="a">accessed to</button>
+<button data-opt="b" data-correct>accessed</button>
+<button data-opt="c">accessed at</button>
+<button data-opt="d">accessed in</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="No lleva plural ni artículo indefinido.">
+<p class="q">8. ¿Qué palabra es incontable?</p>
+<div class="opts">
+<button data-opt="a">credential</button>
+<button data-opt="b">timeline</button>
+<button data-opt="c" data-correct>evidence</button>
+<button data-opt="d">report</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>d) el resumen — El lector necesita impacto y alcance antes del detalle.</li>
+<li>b) had been — El hecho es anterior a la detección.</li>
+<li>a) on / at — Fecha con <em>on</em>, hora con <em>at</em>.</li>
+<li>c) pasado simple — Ordena los hechos de la línea de tiempo.</li>
+<li>d) was — <em>Evidence</em> es incontable y el sujeto es singular.</li>
+<li>a) were used — Pasiva: no sabemos quién las usó.</li>
+<li>b) accessed — <em>Access</em> es transitivo, sin <em>to</em>.</li>
+<li>c) evidence — No lleva plural ni artículo indefinido.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final">NIST SP 800-61</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

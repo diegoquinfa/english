@@ -9,8 +9,133 @@
 <body>
 <h1>Políticas y procedimientos de seguridad</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para ciberseguridad</span> <span class="badge">Clase 4 de 6</span></p>
-<div class="goal"><p><strong>Objetivo:</strong> leer y redactar políticas.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<div class="goal"><p><strong>Objetivo:</strong> leer una regla de seguridad y escribirla sin ambigüedad.</p></div>
+<p class="lead">Una <strong>policy</strong> dice qué se exige y quién responde; un <strong>procedure</strong> dice cómo se hace, paso a paso. La política se escribe con modales: <em>must</em> para obligar, <em>must not</em> para prohibir, <em>should</em> para recomendar y <em>may</em> para permitir. El sujeto es siempre un rol, nunca una persona.</p>
+<h2>La explicación</h2>
+<h3>2.1 Política frente a procedimiento</h3>
+<p>La política responde a <em>what</em> y <em>who</em>: qué está permitido y quién es responsable. El procedimiento responde a <em>how</em>: los pasos, en orden, con su responsable. Una política de acceso remoto dice que se exige VPN y MFA; el procedimiento dice cómo se solicita el alta y quién la aprueba.</p>
+<h3>2.2 La escala de obligación</h3>
+<table>
+<thead><tr>
+<th>Modal</th>
+<th>Fuerza</th>
+<th>Ejemplo</th>
+</tr></thead><tbody>
+<tr><td>must</td><td>obligación sin excepción</td><td>Staff must report incidents.</td></tr>
+<tr><td>must not</td><td>prohibición</td><td>Contractors must not share credentials.</td></tr>
+<tr><td>should</td><td>recomendación</td><td>Managers should review access quarterly.</td></tr>
+<tr><td>may</td><td>permiso</td><td>Only the owner may approve access.</td></tr>
+</tbody></table>
+<p><em>Shall</em> aparece en contratos y normas formales; en una política interna suena rígido y se sustituye por <em>must</em>. <em>Can</em> habla de capacidad, no de permiso: <em>you can reset it</em> no autoriza a nadie.</p>
+<h3>2.3 El sujeto es un rol</h3>
+<p>Una regla útil nombra el rol que actúa: <em>the asset owner</em>, <em>the CISO</em>, <em>all staff</em>, <em>the service desk</em>. Nunca <em>John from IT</em>. Si el rol no existe en el organigrama, la política no se puede aplicar.</p>
+<h3>2.4 Anatomía de una política</h3>
+<p>Un documento estándar abre con <em>purpose</em> y <em>scope</em>, sigue con las reglas y los roles, y cierra con <em>enforcement</em> y fecha de revisión. Cada regla ocupa una frase: sujeto, modal, acción y condición. <em>All staff must report a suspected incident within one hour.</em></p>
+<h3>2.5 Leer sin equivocarse</h3>
+<p>Antes de obedecer una política, busca dos cosas: el alcance (<em>applies to all employees, contractors and interns</em>) y las excepciones (<em>except where the data owner approves</em>). Sin esas dos frases, la regla se lee como absoluta cuando no lo es.</p>
+<h3>Contraste con el español</h3>
+<p>El español usa el futuro para obligar: «todo el personal deberá notificar». El inglés no: <em>will</em> anuncia un hecho futuro, así que la obligación se escribe con <em>must</em>. «Podrá» cubre permiso y posibilidad; en inglés se separan <em>may</em> (permiso) y <em>might</em> (posibilidad). Y cuidado con el falso amigo: <em>policy</em> es norma, <em>politics</em> es la política como actividad.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>All staff must report a suspected incident within one hour.</strong> — <em>Todo el personal debe notificar un incidente sospechoso en una hora.</em> — obligación general.</li><li><strong>Contractors must not store customer data on personal devices.</strong> — <em>Los contratistas no deben guardar datos de clientes en dispositivos personales.</em> — prohibición.</li><li><strong>Only the asset owner may approve access to the finance share.</strong> — <em>Solo el propietario del activo puede aprobar el acceso al recurso financiero.</em> — permiso limitado.</li><li><strong>Managers should review permissions every quarter.</strong> — <em>Los responsables deberían revisar los permisos cada trimestre.</em> — recomendación.</li><li><strong>This policy applies to all employees, contractors and interns.</strong> — <em>Esta política se aplica a todo el personal, contratistas y becarios.</em> — alcance.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>policy</td><td>/ˈpɒləsi/</td><td>política, norma</td><td>qué se exige.</td></tr>
+<tr><td>procedure</td><td>/prəˈsiːdʒə/</td><td>procedimiento</td><td>cómo se hace.</td></tr>
+<tr><td>scope</td><td>/skəʊp/</td><td>alcance</td><td>a quién y a qué aplica.</td></tr>
+<tr><td>requirement</td><td>/rɪˈkwaɪəmənt/</td><td>requisito</td><td>obligación concreta.</td></tr>
+<tr><td>compliance</td><td>/kəmˈplaɪəns/</td><td>cumplimiento</td><td>seguir la norma.</td></tr>
+<tr><td>enforcement</td><td>/ɪnˈfɔːsmənt/</td><td>aplicación forzosa</td><td>qué pasa si se incumple.</td></tr>
+<tr><td>exception</td><td>/ɪkˈsepʃn/</td><td>excepción</td><td>salida autorizada.</td></tr>
+<tr><td>approval</td><td>/əˈpruːvl/</td><td>aprobación</td><td>permiso formal.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="Es una obligación sin excepción.">
+<p class="q">1. «All staff ___ report a suspected incident within one hour.»</p>
+<div class="opts">
+<button data-opt="a">will</button>
+<button data-opt="b">should</button>
+<button data-opt="c" data-correct>must</button>
+<button data-opt="d">may</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Eso es la política; el procedimiento da los pasos.">
+<p class="q">2. Una política dice…</p>
+<div class="opts">
+<button data-opt="a" data-correct>qué reglas y responsabilidades hay</button>
+<button data-opt="b">los pasos ordenados</button>
+<button data-opt="c">el historial de cambios</button>
+<button data-opt="d">los logs del servidor</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Prohibición clara.">
+<p class="q">3. «Contractors ___ store customer data on personal devices.»</p>
+<div class="opts">
+<button data-opt="a">must</button>
+<button data-opt="b">may</button>
+<button data-opt="c">should</button>
+<button data-opt="d" data-correct>must not</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Permiso limitado a un rol.">
+<p class="q">4. «Only the asset owner ___ approve access.»</p>
+<div class="opts">
+<button data-opt="a">must</button>
+<button data-opt="b" data-correct>may</button>
+<button data-opt="c">should</button>
+<button data-opt="d">will</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="Recomienda, no obliga.">
+<p class="q">5. ¿Qué modal recomienda sin obligar?</p>
+<div class="opts">
+<button data-opt="a">must</button>
+<button data-opt="b">may</button>
+<button data-opt="c" data-correct>should</button>
+<button data-opt="d">will</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Apply to* algo o alguien.">
+<p class="q">6. «The policy applies ___ all employees.»</p>
+<div class="opts">
+<button data-opt="a" data-correct>to</button>
+<button data-opt="b">for</button>
+<button data-opt="c">on</button>
+<button data-opt="d">with</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Responsible for* + sustantivo o gerundio.">
+<p class="q">7. «The CISO is responsible ___ the annual review.»</p>
+<div class="opts">
+<button data-opt="a">of</button>
+<button data-opt="b">to</button>
+<button data-opt="c">at</button>
+<button data-opt="d" data-correct>for</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*Politics* es la actividad política.">
+<p class="q">8. «The company ___ requires MFA.»</p>
+<div class="opts">
+<button data-opt="a">politics</button>
+<button data-opt="b" data-correct>policy</button>
+<button data-opt="c">police</button>
+<button data-opt="d">political</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>c) must — Es una obligación sin excepción.</li>
+<li>a) qué reglas y responsabilidades hay — Eso es la política; el procedimiento da los pasos.</li>
+<li>d) must not — Prohibición clara.</li>
+<li>b) may — Permiso limitado a un rol.</li>
+<li>c) should — Recomienda, no obliga.</li>
+<li>a) to — <em>Apply to</em> algo o alguien.</li>
+<li>d) for — <em>Responsible for</em> + sustantivo o gerundio.</li>
+<li>b) policy — <em>Politics</em> es la actividad política.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://www.nist.gov/cyberframework">NIST Cybersecurity Framework</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>
