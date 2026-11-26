@@ -32,14 +32,15 @@ estilo: son consecuencias de cómo aprende una persona.
 | Palabras de la lección (`lesson.html`) | 900 (aviso) / 1150 (bloqueante) | 900 palabras de prosa son ~7–9 minutos de lectura atenta; con el quiz, la sesión queda en 30–45 min. Más es un capítulo, no una lección. |
 | Palabras de la guía (`guide.md`) | 1400 / 1750 | Es referencia, no lectura lineal. Si crece, el detalle pertenece a `reference/`. |
 | Palabras de la explicación (sección 2) | 700 | Una explicación de más de 700 palabras introduce varias ideas y rompe el chunking. |
-| Vocabulario activo | 12 (aviso) / 15 (bloqueante) | Memoria de trabajo: 10–12 ítems nuevos es el máximo razonable por sesión. El resto va a la hoja de referencia. |
+| Vocabulario en la **lección** | 8–10 (aviso >10) / 12 (bloqueante) | La lección es la sesión: la memoria de trabajo no sostiene más de 8–10 ítems nuevos. |
+| Vocabulario en la **guía** | hasta 20 | La guía es referencia: puede listar más, pero solo 8–10 son de la sesión; el resto es reconocimiento. |
 | Ejemplos | 8–12 | Menos de 8 no cubre variación; más de 12 diluye la atención y desplaza la práctica. |
 | Ítems de práctica A/B/C | 5 cada bloque | 15 recuperaciones es suficiente para una sesión; más cansa sin añadir retención. |
 | Frase media | 26 palabras | Por encima, la sintaxis consume memoria que debería ir al contenido. |
 | Densidad de negritas | 1 por 45 palabras | Si todo está destacado, nada lo está. |
 | Práctica / teoría | ≥ 0.45 | Menos práctica que la mitad de la teoría indica una clase expositiva, no una clase de idioma. |
 | Posición de la respuesta correcta | ≤ 4 de 8 en la misma letra | Si el patrón se repite, el estudiante acierta sin saber. |
-| Longitud de opciones | ≤ 3x entre la más corta y la más larga | La opción más larga suele ser la correcta: es una pista involuntaria. |
+| Longitud de opciones | ≤ 3x **dentro de cada pregunta** | La opción más larga suele ser la correcta: es una pista involuntaria. Comparar preguntas distintas no mide nada. |
 
 ## Cuándo dividir una clase (y cuándo no)
 

@@ -16,6 +16,7 @@ Los umbrales no son estéticos: salen del método (una sesión de 30–45 min, m
 de trabajo limitada, recuperación antes de exposición). Están documentados en
 tools/PEDAGOGY.md.
 """
+import html as htmlmod
 import json
 import os
 import re
@@ -38,9 +39,11 @@ LIMITS = {
     "guide_words_hard": 1750,
     "practice_words_max": 1000,
     "explanation_words_max": 700,
-    "vocab_max": 12,
+    "vocab_max": 13,
     "vocab_hard": 15,
     "vocab_min": 8,
+    "lesson_vocab_max": 10,
+    "lesson_vocab_hard": 12,
     "examples_min": 8,
     "examples_max": 12,
     "sentence_words_max": 26,
@@ -74,7 +77,7 @@ def strip_html(text):
 
 
 def words(text):
-    return len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’/-]+", text))
+    return len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’/-]+", htmlmod.unescape(text)))
 
 
 def prose_words(text):
@@ -137,11 +140,16 @@ def metrics(base):
                     positions.append("abcd"[i] if i < 4 else "?")
         m["answer_positions"] = positions
         m["lesson_contrast_es"] = "contraste con el español" in strip_html(lesson).lower()
-        opt_lengths = []
-        for block in re.findall(r"<button[^>]*>(.*?)</button>", lesson, re.S):
-            opt_lengths.append(words(block))
-        if opt_lengths:
-            m["option_len_ratio"] = round(max(opt_lengths) / max(1, min(opt_lengths)), 1)
+        # vocabulario de la lección (la sesión), no de la guía (referencia)
+        vsec = re.search(r"<h2>Vocabulario</h2>(.*?)</table>", lesson, re.S)
+        m["lesson_vocab"] = len(re.findall(r"<tr>", vsec.group(1))) - 1 if vsec else 0
+        # ratio por pregunta: comparar opciones de quizzes distintos no significa nada
+        ratios = []
+        for block in re.findall(r'<div class="quiz"[^>]*>(.*?)</div>\s*</div>', lesson, re.S):
+            lengths = [words(b) for b in re.findall(r"<button[^>]*>(.*?)</button>", block, re.S)]
+            if len(lengths) > 1 and min(lengths) > 0:
+                ratios.append(max(lengths) / min(lengths))
+        m["option_len_ratio"] = round(max(ratios), 1) if ratios else 1
     return m
 
 
@@ -209,11 +217,16 @@ def pedagogical(m):
         p.append(("!", f"explicación densa ({m['explanation_words']} palabras): "
                        "trocea en subsecciones o divide la clase"))
 
-    if m.get("vocab_rows", 0) > LIMITS["vocab_hard"]:
-        p.append(("!!", f"{m['vocab_rows']} palabras nuevas: excede la memoria de trabajo; "
-                        "deja 10–12 activas y mueve el resto a reference/"))
-    elif m.get("vocab_rows", 0) > LIMITS["vocab_max"]:
-        p.append(("!", f"{m['vocab_rows']} palabras nuevas: roza el límite de una sesión"))
+    if m.get("lesson_vocab", 0) > LIMITS["lesson_vocab_hard"]:
+        p.append(("!!", f"{m['lesson_vocab']} palabras en la lección: excede la memoria "
+                        "de trabajo; deja 8–10 y mueve el resto a guide.md"))
+    elif m.get("lesson_vocab", 0) > LIMITS["lesson_vocab_max"]:
+        p.append(("!", f"{m['lesson_vocab']} palabras en la lección: roza el límite de "
+                       "una sesión (ideal 8–10)"))
+
+    if m.get("vocab_rows", 0) > 20:
+        p.append(("!", f"{m['vocab_rows']} entradas en la guía: es referencia, pero "
+                       "revisa que sean de consulta y no todas nuevas"))
 
     if m.get("examples", 0) > LIMITS["examples_max"]:
         p.append(("!", f"{m['examples']} ejemplos: más de 12 diluye la atención"))
@@ -283,9 +296,16 @@ def main():
         todo = [t for t in todo if (t[1]["dir"], t[2]["slug"]) in keys]
 
     rows = []
+    pending = 0
     for level, course, c in todo:
         base = os.path.join(ROOT, level["dir"], course["dir"], c["dir"])
         m = metrics(base)
+        if m["guide"] is not None and "## 2. Explicación" not in m["guide"]:
+            pending += 1
+            if "--include-pending" in args:
+                rows.append((f"{level['dir']}/{course['dir']}/{c['dir']}", m,
+                             [("!!", "pendiente de contenido")]))
+            continue
         problems = structural(m) if only_pedagogy else structural(m) + pedagogical(m)
         rows.append((f"{level['dir']}/{course['dir']}/{c['dir']}", m, problems))
 
@@ -293,7 +313,8 @@ def main():
     blockers = sum(1 for _, _, p in rows if any(s == "!!" for s, _ in p))
     warnings = sum(1 for _, _, p in rows if p and not any(s == "!!" for s, _ in p))
 
-    print(f"clases: {len(rows)} · ok: {ok} · con avisos: {warnings} · bloqueantes: {blockers}")
+    print(f"clases escritas: {len(rows)} · ok: {ok} · con avisos: {warnings} · "
+          f"bloqueantes: {blockers} · pendientes: {pending}")
 
     if show_metrics:
         print("clase,guia_palabras,explicacion_palabras,leccion_palabras,"
@@ -311,7 +332,8 @@ def main():
                 continue
             print(f"\n{name} — {verdict(problems)}")
             print(f"  guía {m['guide_words']}w · lección {m['lesson_words']}w · "
-                  f"práctica {m['practice_words']}w · vocab {m.get('vocab_rows', 0)} · "
+                  f"práctica {m['practice_words']}w · vocab lección "
+                  f"{m.get('lesson_vocab', 0)}/guía {m.get('vocab_rows', 0)} · "
                   f"ejemplos {m.get('examples', 0)}")
             for sev, text in problems:
                 print(f"  {sev} {text}")

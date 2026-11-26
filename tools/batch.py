@@ -13,7 +13,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SIZE = {"01-a1-basico": 4, "02-a2-basico": 5}
+SIZE = {"01-a1-basico": 3, "02-a2-basico": 3}
 FILES = ["README.md", "guide.md", "practice.md", "lesson.html", "notes.md"]
 
 
@@ -27,7 +27,7 @@ def batches():
     out = []
     for level in data["levels"]:
         for ci, course in enumerate(level["courses"], 1):
-            size = SIZE.get(level["dir"], 8)
+            size = SIZE.get(level["dir"], 4)
             classes = course["classes"]
             k = max(1, len(classes) // size)
             each = -(-len(classes) // k)
