@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-El inglés conserva un subjuntivo propio: la **forma base** del verbo, sin *-s* y sin tiempo, en una cláusula con *that*. Aparece tras verbos de exigencia y adjetivos como *essential*: *insisted that the report be rewritten*. En registro informal vale *should*; en escritura formal, la forma base.
+El inglés conserva un subjuntivo propio: la **forma base** del verbo, sin *-s* y sin tiempo, en una cláusula con *that*. Aparece tras verbos de exigencia y adjetivos como *essential*: *insist that he be*. En registro informal vale *should*; en escritura formal, la forma base.
 
 ## 2. Explicación
 
@@ -23,7 +23,7 @@ Solo ciertos elementos abren el molde; fuera de ellos no hay subjuntivo.
 
 | Disparador | Ejemplos | Molde |
 |---|---|---|
-| verbo de exigencia o propuesta | *demand, insist, require, request, propose, recommend, suggest, urge, stipulate* | *insist that he be* |
+| verbo de exigencia o propuesta | *ask, demand, insist, require, request, propose, recommend, suggest, urge, stipulate* | *insist that he be* |
 | adjetivo impersonal | *essential, vital, crucial, imperative, necessary, important, advisable, desirable* | *it is essential that he be* |
 | sustantivo de exigencia | *the request, the demand, the requirement, the proposal, the condition* | *the requirement that he be* |
 

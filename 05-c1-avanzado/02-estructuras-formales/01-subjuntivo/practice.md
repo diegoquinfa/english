@@ -30,7 +30,7 @@
 **A. Completa con la forma correcta del verbo entre paréntesis.**
 
 1. It is vital that the courier (confirm) ___ the delivery in person.
-2. The board insisted that she (not chairs) ___ the meeting alone.
+2. The board insisted that she (not chair) ___ the meeting alone.
 3. We request that all visitors (sign) ___ the register at reception.
 4. It is imperative that the sample (remain) ___ at room temperature.
 5. The contract stipulates that the supplier (deliver) ___ by the first of May.
