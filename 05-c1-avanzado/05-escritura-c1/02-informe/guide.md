@@ -29,7 +29,7 @@ Un informe responde una pregunta con datos y termina en una decisión. Hechos, i
 
 ### 2.2 Texto modelo
 
-> Absence at the Leeds warehouse rose from 4.1% to 6.8% between January and June, against a company average of 4.5%. Exit interviews point to shift patterns rather than pay: 14 of the 18 leavers cited the 6 a.m. start. Two changes would address this at modest cost. First, we recommend moving the early shift to 7 a.m. from September; transport estimates this would retain six staff a year. Second, line managers should review rotas monthly. The evidence covers one site and six months, so the results should be checked before the policy is extended.
+> Absence at the Leeds warehouse rose from 4.1% to 6.8% between January and June, against a company average of 4.5%. Exit interviews point to shift patterns rather than pay: 14 of the 18 leavers cited the 6 a.m. start. Two changes would address this at modest cost. First, we recommend moving the early shift to 7 a.m. from September; the transport team estimates this would retain six staff a year. Second, line managers should review rotas monthly. The evidence covers one site and six months, so the results should be checked before the policy is extended.
 
 | Frase | Capa | Señal |
 |---|---|---|
@@ -63,7 +63,7 @@ El informe español suele abrir con un preámbulo largo y «el presente informe 
 4. **Exit interviews point to shift patterns rather than pay.** — *Las entrevistas de salida apuntan a los turnos, no al salario.* — interpretación.
 5. **The data suggest that the rota, not the salary, drives turnover.** — *Los datos sugieren que es el horario, no el salario, lo que impulsa la rotación.* — sugerencia, no prueba.
 6. **We recommend moving the early shift to 7 a.m.** — *Recomendamos adelantar el turno a las 7.* — recomendación.
-7. **Transport estimates a gain of six staff a year.** — *Transporte estima una retención de seis empleados al año.* — beneficio estimado.
+7. **The transport team estimates that the change would retain six staff a year.** — *El equipo de transporte estima que el cambio retendría seis empleados al año.* — beneficio estimado.
 8. **Line managers should review rotas monthly.** — *Los responsables de línea deben revisar los turnos cada mes.* — responsable y frecuencia.
 9. **The evidence covers one site and six months.** — *La evidencia cubre un centro y seis meses.* — alcance declarado.
 10. **A second review in March will test the change.** — *Una segunda revisión en marzo probará el cambio.* — condición de extensión.

@@ -55,7 +55,7 @@
 
 A1. argues · A2. below · A3. By · A4. rests · A5. throughout
 B1. This report argues that night buses are the better investment.
-B2. The metro costs eight times more; night buses can start within a year.
+B2. The metro is expensive; night buses cost a fraction of new track.
 B3. Demand peaks after midnight, when the metro is closed.
 B4. The scheme is called the night bus network throughout.
 B5. The conclusion returns to the cost comparison.

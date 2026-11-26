@@ -21,7 +21,7 @@ La puntuación no marca pausas del habla: marca relaciones entre cláusulas. El 
 
 | Signo | Trabajo | Ejemplo |
 |---|---|---|
-| coma | delimita estructura: cláusula inicial, relativa explicativa, lista | *After the review, the team revised it.* |
+| coma | delimita estructura: cláusula inicial, relativa explicativa, lista | *After the review, the team revised the plan.* |
 | punto y coma | une dos cláusulas independientes sin conjunción | *It was cheap; it was slow.* |
 | dos puntos | anuncia explicación, lista o cita tras cláusula completa | *Two things matter: cost and time.* |
 | raya | inciso o énfasis, con moderación | *A pilot — not a rollout — was approved.* |
@@ -70,7 +70,7 @@ El español usa dos puntos tras el saludo y en los encabezados («Estimado Sr. P
 1. ✗ *The plan was cheap, it was also risky.* · ✓ **The plan was cheap; it was also risky.** — *comma splice*: dos oraciones piden punto y coma.
 2. ✗ *We need three things, time, money and staff.* · ✓ **We need three things: time, money and staff.** — la lista se anuncia con dos puntos.
 3. ✗ *The report covers several areas, including: costs and staffing.* · ✓ **The report covers several areas, including costs and staffing.** — tras *including* no hay dos puntos.
-4. ✗ *The team, that I joined last year, has grown.* · ✓ **The team that I joined last year has grown.** — *that* introduce especificativa sin comas.
+4. ✗ *The team, that I joined last year, has grown.* · ✓ **The team that I joined last year has grown.** — *that* introduce una especificativa sin comas.
 5. ✗ *She approved the budget, however she had doubts.* · ✓ **She approved the budget; however, she had doubts.** — *however* no une oraciones con coma.
 
 ## 5. Vocabulario y expresiones
@@ -81,7 +81,7 @@ El español usa dos puntos tras el saludo y en los encabezados («Estimado Sr. P
 | colon | /ˈkəʊlɒn/ | dos puntos | anuncia explicación. |
 | dash | /dæʃ/ | raya | énfasis o inciso. |
 | comma splice | /ˈkɒmə splaɪs/ | coma entre oraciones | error de frontera. |
-| independent clause | /ˌɪndɪˈpendent klɔːz/ | oración independiente | podría ir sola. |
+| independent clause | /ˌɪndɪˈpendənt klɔːz/ | oración independiente | podría ir sola. |
 | appositive | /əˈpɒzətɪv/ | aposición | explica un sustantivo. |
 | non-defining | /ˌnɒn dɪˈfaɪnɪŋ/ | explicativa | relativa con comas. |
 | serial comma | /ˈsɪəriəl ˈkɒmə/ | coma de serie | antes de *and* final. |

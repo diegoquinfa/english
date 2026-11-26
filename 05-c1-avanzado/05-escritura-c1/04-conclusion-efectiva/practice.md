@@ -40,7 +40,7 @@
 1. In conclusion, I have talked about the advantages and disadvantages.
 2. To sum up, remote work is good and bad.
 3. In conclusion, as I said before, cost matters.
-4. In conclusion, another important point is time.
+4. In conclusion, another important point is the time saved.
 5. To sum up, everything depends on many factors.
 
 **C. Elige la opción correcta.**
@@ -57,7 +57,7 @@ A1. therefore · A2. On · A3. holds · A4. not · A5. In
 B1. Remote work redistributed output rather than reducing it.
 B2. The evidence supports hybrid arrangements, not full remoteness.
 B3. The cost to watch is mentorship rather than pay.
-B4. For knowledge work the case is strong; for site-based roles, it is untested.
+B4. The time saved on commuting went into focused work, not longer hours.
 B5. The balance of evidence favours hybrid work.
 C1. c · C2. b · C3. d · C4. b · C5. c
 

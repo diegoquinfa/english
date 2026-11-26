@@ -4,7 +4,7 @@
 - **Curso:** Escritura C1: informes, propuestas y crítica
 - **Clase:** 8 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Reseña crítica](../01-critical-review/README.md) · [Informe profesional](../02-informe/README.md) · [Propuesta](../03-propuesta/README.md)
+- **Prerrequisitos:** [Reseña crítica](../01-critical-review/README.md) · [Informe profesional](../02-informe/README.md) · [Propuesta](../03-propuesta/README.md) · [Ensayo argumentativo C1](../../01-argumentacion/07-ensayo-argumentativo/README.md)
 - **Tiempo estimado:** 45 min
 
 > **Al terminar esta clase deberías poder:** producir tres géneros con registro adecuado.

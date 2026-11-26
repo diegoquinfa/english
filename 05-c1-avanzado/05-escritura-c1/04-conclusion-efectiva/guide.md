@@ -50,7 +50,7 @@ Un límite protege la conclusión: *for roles built on physical presence, the st
 
 ### Contraste con el español
 
-«En conclusión» abre un resumen en la tradición escolar española; en inglés, *in conclusion* seguido de repetición se lee como relleno. *In sum*, *overall* y *on balance* cierran sin anunciar. «En definitiva» es *on balance*, no *definitively*. Y «por último» introduce el último punto, no la conclusión: para eso está *finally* solo en listas.
+«En conclusión» abre un resumen en la tradición escolar española; en inglés, *in conclusion* seguido de repetición se lee como relleno. *In sum*, *overall* y *on balance* cierran sin anunciar. «En definitiva» es *on balance*, no *definitively*. Y «por último» cierra una enumeración, no el texto: la conclusión pide *in sum* u *overall*, no *lastly*.
 
 ## 3. Ejemplos
 

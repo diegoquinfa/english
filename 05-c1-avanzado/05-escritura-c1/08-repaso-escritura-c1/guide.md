@@ -4,7 +4,7 @@
 - **Curso:** Escritura C1: informes, propuestas y crítica
 - **Clase:** 8 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Reseña crítica](../01-critical-review/README.md) · [Informe profesional](../02-informe/README.md) · [Propuesta](../03-propuesta/README.md)
+- **Prerrequisitos:** [Reseña crítica](../01-critical-review/README.md) · [Informe profesional](../02-informe/README.md) · [Propuesta](../03-propuesta/README.md) · [Ensayo argumentativo C1](../../01-argumentacion/07-ensayo-argumentativo/README.md)
 - **Tiempo estimado:** 45 min
 
 > **Al terminar esta clase deberías poder:** producir tres géneros con registro adecuado.
@@ -60,7 +60,7 @@ Cuatro criterios: adecuación a la tarea, coherencia, riqueza léxica y correcci
 ## 3. Ejemplos
 
 1. **The canteen succeeds on price but fails on variety.** — *La cantina acierta en precio pero falla en variedad.* — reseña, veredicto.
-2. **Use rose from 120 to 190 meals a week.** — *El uso subió de 120 a 190 comidas por semana.* — informe, hallazgo.
+2. **Canteen use rose from 120 to 190 meals a week.** — *El uso subió de 120 a 190 comidas por semana.* — informe, hallazgo.
 3. **We propose extending breakfast service to 10 a.m.** — *Proponemos ampliar el desayuno hasta las 10.* — propuesta, acción.
 4. **For staff who eat there daily, the menu is a real limit.** — *Para quien come allí a diario, el menú es un límite real.* — reseña, público.
 5. **Satisfaction is lowest at breakfast.** — *La satisfacción es más baja en el desayuno.* — informe, dato.

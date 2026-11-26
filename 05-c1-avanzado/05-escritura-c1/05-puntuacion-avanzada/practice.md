@@ -33,7 +33,7 @@
 2. We need three things time money and staff.
 3. After the review the team revised the plan.
 4. The scheme was cheap however it was slow.
-5. The report which came out in May recommends a trial.
+5. The report which came out in May recommends a trial. (la fecha añade información)
 
 **B. Corrige la puntuación de cada frase.**
 

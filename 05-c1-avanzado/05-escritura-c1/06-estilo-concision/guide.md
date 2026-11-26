@@ -29,13 +29,13 @@ La concisión no acorta las ideas: elimina las palabras que no las transportan. 
 
 > **Antes:** It is important to note that, due to the fact that the company has made a decision to conduct an analysis of the current situation, a number of changes will be implemented in the near future.
 
-> **Después:** Because the company will analyse the current situation, it will implement several changes soon.
+> **Después:** Because the company has decided to analyse the current situation, it will implement several changes soon.
 
 | Antes | Después | Qué se cortó |
 |---|---|---|
 | *It is important to note that* | — | marco vacío |
 | *due to the fact that* | *because* | rodeo |
-| *has made a decision to* | *will* | perífrasis hinchada |
+| *has made a decision to* | *has decided to* | perífrasis hinchada |
 | *conduct an analysis of* | *analyse* | nominalización |
 | *in the near future* | *soon* | rodeo |
 
