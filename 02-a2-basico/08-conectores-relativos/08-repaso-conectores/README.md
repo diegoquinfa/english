@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Conectores y oraciones relativas
 - **Clase:** 8 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** producir un texto cohesionado de 180 palabras.
 

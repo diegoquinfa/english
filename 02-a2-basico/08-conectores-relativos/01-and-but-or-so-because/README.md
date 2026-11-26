@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Conectores y oraciones relativas
 - **Clase:** 1 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** unir y contrastar ideas con los conectores básicos.
 
