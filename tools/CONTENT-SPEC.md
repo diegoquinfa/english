@@ -27,6 +27,8 @@ NN-slug/
 7. **Sin duplicar** otra clase: enlázala y enseña solo el ángulo nuevo.
 8. **Respuestas ocultas** en `<details>` dentro de los `.md`.
 9. **Vocabulario en tabla** `| Inglés | IPA | Español | Nota |`, 10–15 entradas.
+10. **El quiz debe funcionar de verdad:** antes de dar una clase por escrita, ejecuta
+    `python3 tools/test_quiz.py` (prueba en Chromium que un clic corrige y suma).
 
 ## Límites de carga cognitiva (obligatorios)
 

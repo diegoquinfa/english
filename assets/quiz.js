@@ -1,13 +1,14 @@
 // Componente de quiz reutilizable por todas las lecciones HTML.
 //
 // Uso:
-//   <div class="quiz" data-quiz>
+//   <div class="quiz" data-quiz data-explain="por qué">
 //     <p class="q">1. She ___ to work every day.</p>
 //     <div class="opts">
-//       <button data-opt="a">goes</button>
-//       <button data-opt="b" data-correct>go</button>
+//       <button data-opt="a">go</button>
+//       <button data-opt="b" data-correct>goes</button>
 //     </div>
 //   </div>
+//   <span data-score>0 / 0 correctas</span>
 //
 // Sin JavaScript el HTML sigue siendo legible; el feedback es la mejora.
 
@@ -17,6 +18,10 @@
   var TOTAL = 0;
   var RIGHT = 0;
 
+  function plain(text) {
+    return (text || "").replace(/\*([^*]+)\*/g, "$1").trim();
+  }
+
   function feedback(quiz, ok, text) {
     var fb = quiz.querySelector(".fb");
     if (!fb) {
@@ -25,15 +30,15 @@
       quiz.appendChild(fb);
     }
     fb.className = "fb " + (ok ? "ok" : "no");
-    fb.textContent = text;
+    fb.textContent = (ok ? "Correcto. " : "Todavía no. ") + plain(text);
   }
 
   function handle(button, quiz) {
-    if (quiz.dataset.answered) return;
+    if (quiz.dataset.answered === "1") return;
     quiz.dataset.answered = "1";
 
     var buttons = quiz.querySelectorAll("button[data-opt]");
-    buttons.forEach(function (b) {
+    Array.prototype.forEach.call(buttons, function (b) {
       b.disabled = true;
       if (b.hasAttribute("data-correct")) b.classList.add("correct");
     });
@@ -44,25 +49,21 @@
     TOTAL += 1;
     if (ok) RIGHT += 1;
 
-    var explain = quiz.getAttribute("data-explain") || "";
-    feedback(quiz, ok, ok ? "Correcto. " + explain : "Todavía no. " + explain);
+    feedback(quiz, ok, quiz.getAttribute("data-explain"));
 
     var score = document.querySelector("[data-score]");
-    if (score) {
-      score.textContent = RIGHT + " / " + TOTAL + " correctas";
-    }
+    if (score) score.textContent = RIGHT + " / " + TOTAL + " correctas";
   }
 
   function init() {
-    document.querySelectorAll("[data-quiz]").forEach(function (quiz) {
-      var already = false;
-      quiz.querySelectorAll("button[data-opt]").forEach(function (button) {
-        button.addEventListener("click", function () { handle(button, quiz); });
-        if (button.hasAttribute("data-correct") || button.classList.contains("correct")) {
-          already = true;
-        }
+    var quizzes = document.querySelectorAll("[data-quiz]");
+    Array.prototype.forEach.call(quizzes, function (quiz) {
+      var buttons = quiz.querySelectorAll("button[data-opt]");
+      Array.prototype.forEach.call(buttons, function (button) {
+        button.addEventListener("click", function () {
+          handle(button, quiz);
+        });
       });
-      if (already) quiz.dataset.answered = "1";
     });
   }
 
