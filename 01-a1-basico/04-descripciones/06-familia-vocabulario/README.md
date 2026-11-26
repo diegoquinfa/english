@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Descripciones: personas, lugares y familia
 - **Clase:** 6 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** nombrar relaciones familiares y explicarlas.
 

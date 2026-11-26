@@ -27,7 +27,7 @@ No se dice *She has tall* ni *He is blue eyes*. La cualidad va con *be*; la part
 
 ### 2.2 Pelo y ojos sin artículo
 
-En inglés no se usa *the* delante de *hair* ni de *eyes*: *She has long hair*, *He has brown eyes*. El orden dentro del pelo es largo, tipo y color: *long curly dark hair*.
+En estas descripciones no se usa *the* delante de *hair* ni de *eyes*: *She has long hair*, *He has brown eyes*. El orden dentro del pelo es largo, tipo y color: *long curly dark hair*.
 
 ### 2.3 Altura, complexión y edad
 
@@ -37,13 +37,13 @@ En inglés no se usa *the* delante de *hair* ni de *eyes*: *She has long hair*, 
 | Complexión | slim, thin, strong, of medium build |
 | Edad | young, middle-aged, old |
 
-*Of medium height* y *of medium build* son bloques fijos: no se dice *medium height* sin *of*.
+*Of medium height* y *of medium build* son bloques fijos que conviene memorizar.
 
 ### 2.4 Gafas, barba y respeto
 
 - *He wears glasses*: *wear* para gafas, ropa y joyas.
 - *He has a beard*: *have* para la barba.
-- Describe con datos neutros. *Heavy* es más respetuoso que *fat*; evita comentar el peso de alguien como si fuera un defecto.
+- Describe con datos neutros y evita *fat*: usa *slim*, *strong* u *of medium build*, y no comentes el peso como un defecto.
 
 ### Contraste con el español
 

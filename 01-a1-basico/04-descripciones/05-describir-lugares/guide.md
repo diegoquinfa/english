@@ -34,7 +34,7 @@ Con *be* + adjetivo describes el lugar entero o una parte: *The streets are quie
 | Preposición | Significado | Ejemplo |
 |---|---|---|
 | in | dentro de | in the city |
-| on | sobre, en una calle | on Main Street |
+| on | sobre, en una superficie | on the table |
 | next to | al lado de | next to the park |
 | near | cerca de | near my house |
 | between | entre dos | between the bank and the café |

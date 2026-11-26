@@ -84,20 +84,20 @@ C1. a · C2. b · C3. a · C4. a · C5. b
 
 ## 8. Producción libre
 
-- **Escritura:** describe tu barrio o tu ciudad en 80–120 palabras. Incluye tres frases con *there is/are*, tres adjetivos y tres preposiciones.
+- **Escritura:** describe tu barrio o ciudad en 80–120 palabras con tres frases de *there is/are*, tres adjetivos y tres preposiciones.
 - **Oral:** habla 60 segundos sobre tu lugar favorito: qué hay, cómo es y dónde está.
-- **Checklist:** ¿usé *there is/are* y no *it has*? · ¿concuerda el verbo con la cantidad? · ¿usé *next to* completo? · ¿el adjetivo va delante del sustantivo? · ¿incluí una preposición de lugar?
+- **Checklist:** ¿usé *there is/are* y no *it has*? · ¿concuerda el verbo? · ¿usé *next to* completo? · ¿adjetivo delante del sustantivo? · ¿incluí una preposición?
 
 ## 9. Preguntas para tu tutor IA
 
-1. "Explain the difference between 'there is', 'there are' and 'it has' with examples."
-2. "Correct these sentences and tell me the rule: 'It has a park', 'There is many shops', 'The park is next my house'."
-3. "Ask me to describe my neighbourhood using there is/are and five prepositions."
-4. "Give me ten adjectives to describe a city, with their opposites."
-5. "Show me five sentences that combine there is/are, an adjective and a preposition of place."
+1. "Explain 'there is', 'there are' and 'it has' with examples."
+2. "Correct and name the rule: 'It has a park', 'There is many shops', 'The park is next my house'."
+3. "Ask me to describe my neighbourhood with three prepositions."
+4. "Give me ten adjectives for a city, with opposites."
+5. "Give me five sentences with there is/are, an adjective and a preposition."
 
 ## 10. Repaso espaciado
 
 - **Mañana:** describe tu habitación en voz alta con tres frases de *there is/are*.
 - **En una semana:** escribe cinco frases sobre tu barrio con adjetivos y preposiciones.
-- **En un mes:** repite el diagnóstico y describe un lugar nuevo sin mirar la guía.
+- **En un mes:** repite el diagnóstico y describe un lugar nuevo.

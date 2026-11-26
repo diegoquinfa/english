@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Descripciones: personas, lugares y familia
 - **Clase:** 8 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** producir una descripción escrita y oral de tu familia.
 

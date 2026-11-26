@@ -67,7 +67,7 @@ C1. b · C2. a · C3. b · C4. c · C5. c
 5. «Mi padre lleva gafas.» — a) My father has glasses. · b) My father is glasses. · c) My father wears glasses. · d) My father wear glasses.
 6. «Es de estatura media.» — a) He is medium height. · b) He has medium height. · c) He is of medium height. · d) He has of medium height.
 7. ¿Qué frase describe el pelo? — a) She is blond hair. · b) She has hair blond. · c) She wears blond hair. · d) She has blond hair.
-8. ¿Qué frase es más respetuosa? — a) She is fat. · b) She is heavy. · c) She is a fat woman. · d) She has fat.
+8. ¿Qué frase es más respetuosa? — a) She is fat. · b) She is of medium build. · c) She is a fat woman. · d) She has fat.
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -78,7 +78,7 @@ C1. b · C2. a · C3. b · C4. c · C5. c
 5. c) My father wears glasses. — *wear* para gafas.
 6. c) He is of medium height. — el bloque lleva *of*.
 7. d) She has blond hair. — el color va delante de *hair*.
-8. b) She is heavy. — *heavy* es más neutro que *fat*.
+8. b) She is of medium build. — describe la complexión sin juzgar.
 
 </details>
 

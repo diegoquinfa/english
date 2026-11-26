@@ -40,11 +40,11 @@ La escalera va de lo más general (una opinión) a lo más concreto (el material
 | Edad + origen | a middle-aged Japanese man |
 | Origen + material | an Italian leather bag |
 
-Con dos o tres adjetivos casi nunca te equivocas si recuerdas: opinión primero, color al final.
+Con dos o tres adjetivos casi nunca te equivocas si recuerdas: opinión primero y color antes de origen y material.
 
 ### 2.3 Sin *and* ni comas
 
-Entre dos adjetivos delante de un sustantivo no se pone *and*: *a big red car*, no *a big and red car*. Tampoco se separan con coma. La coma solo aparece en una lista de tres o más adjetivos después de *be*: *The car is big, red and old.*
+En esta clase, escribe los adjetivos seguidos, sin *and* ni coma: *a big red car*. La lista con *and* aparece cuando los adjetivos van después de *be*: *The car is big, red and old.*
 
 ### 2.4 El artículo cambia de forma
 
