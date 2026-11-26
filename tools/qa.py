@@ -121,11 +121,15 @@ def metrics(base):
             m["guide_sentences"] = round(statistics.mean(words(s) for s in sentences), 1)
     if practice:
         m["details"] = practice.count("<details>")
-        a = section(practice, "6. Práctica guiada")
-        m["items_a"] = len(re.findall(r"^1\.\s", section(a, "A."), re.M)) or \
-            len(re.findall(r"^[-*]\s", section(a, "A."), re.M))
-        m["items_b"] = len(re.findall(r"^[-*]\s", section(a, "B."), re.M))
-        m["items_c"] = len(re.findall(r"^[-*]\s", section(a, "C."), re.M))
+        sec6 = section(practice, "6. Práctica guiada")
+        blocks = re.split(r"\*\*([ABC])\.", sec6)
+        for i in range(1, len(blocks) - 1, 2):
+            label = blocks[i].lower()
+            body = blocks[i + 1].split("<details>")[0]
+            m[f"items_{label}"] = len(
+                re.findall(r"^\s*(?:[-*]|\d+\.)\s+", body, re.M))
+        for label in ("a", "b", "c"):
+            m.setdefault(f"items_{label}", 0)
         m["mcq"] = len(re.findall(r"^\d+\.\s+.*a\).*b\).*c\).*d\)",
                                   section(practice, "7. Autoevaluación"), re.M))
     if lesson:

@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** El pasado: contar lo que pasó
 - **Clase:** 9 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** producir una narración pasada de 150 palabras.
 

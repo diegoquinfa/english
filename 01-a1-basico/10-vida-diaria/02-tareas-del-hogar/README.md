@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** La vida diaria: casa, tareas y obligaciones
 - **Clase:** 2 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** hablar de chores y con qué frecuencia los haces.
 

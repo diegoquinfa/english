@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** La vida diaria: casa, tareas y obligaciones
 - **Clase:** 4 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** contrastar semana y fin de semana con tiempos y adverbios.
 
