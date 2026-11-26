@@ -167,8 +167,13 @@ def parse_quiz(body):
         if not m:
             continue
         num, text = int(m.group(1)), re.sub(r"\s+", " ", m.group(2)).strip()
-        if "—" in text:
-            qtext, optpart = text.split("—", 1)
+        # cortar en el marcador de la primera opción, no en cualquier raya
+        marker = re.search(r"\s*—\s*a\)", text)
+        if marker:
+            qtext = text[:marker.start()]
+            optpart = "a)" + text[marker.end():]
+        elif "—" in text:
+            qtext, optpart = text.rsplit("—", 1)
         else:
             qtext, optpart = text, ""
         opts = [(o.group(1), o.group(2).strip()) for o in

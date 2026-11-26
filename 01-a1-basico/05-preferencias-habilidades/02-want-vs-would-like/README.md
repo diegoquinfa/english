@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Preferencias, habilidades y presente continuo
 - **Clase:** 2 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** elegir entre want y would like según registro.
 
