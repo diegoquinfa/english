@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Inglés para viajar y situaciones cotidianas
 - **Clase:** 4 de 14
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** reservar, confirmar y resolver el check-in.
 

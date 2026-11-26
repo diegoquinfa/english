@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Inglés para viajar y situaciones cotidianas
 - **Clase:** 3 de 14
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** responder con seguridad a un oficial de inmigración.
 

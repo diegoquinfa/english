@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Inglés para viajar y situaciones cotidianas
 - **Clase:** 6 de 14
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** entender un menú y preguntar por ingredientes y opciones.
 
