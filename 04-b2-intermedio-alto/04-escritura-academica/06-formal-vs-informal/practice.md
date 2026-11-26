@@ -67,7 +67,7 @@ C1. a · C2. c · C3. b · C4. d · C5. a
 4. ¿Qué versión es más precisa? — a) *pretty good* · b) *really good* · c) *good* · d) *encouraging*
 5. *Due to the fact that* se sustituye por… — a) *because* · b) *due to* · c) *owing* · d) *for*
 6. ¿Qué verbo frasal es académico? — a) find out · b) look into · c) investigate · d) check out
-7. ¿Qué opción es más concisa que *due to the fact that*? — a) because · b) due to · c) owing to · d) in view of
+7. ¿Qué conjunción sustituye a *due to the fact that*? — a) because · b) due to · c) owing to · d) in view of
 8. ¿Qué *I* es aceptable en un ensayo? — a) I feel · b) I guess · c) I think maybe · d) I argue
 
 <details><summary>Respuestas y por qué</summary>

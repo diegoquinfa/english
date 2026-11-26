@@ -65,7 +65,7 @@ C1. c · C2. a · C3. c · C4. b · C5. b
 2. «They ___ to postpone the launch.» — a) made a decision · b) took a decision · c) decided · d) did a decision
 3. «We ___ before the launch.» — a) carried out an assessment · b) made an assessment · c) assessed the risks · d) did an assessment
 4. «The ___ of the new system took six months.» — a) implement · b) implementing · c) implemented · d) implementation
-5. ¿Qué frase evita la cadena de *of*? — a) The evaluation of the impact of the policy was done. · b) How the policy affected results was evaluated. · c) The policy impact evaluation was done. · d) The impact of the policy evaluation happened.
+5. ¿Qué frase es más clara y evita la cadena de *of*? — a) The evaluation of the impact of the policy was done. · b) How the policy affected results was evaluated. · c) The policy impact evaluation was done. · d) The impact of the policy evaluation happened.
 6. ¿Qué efecto tiene abusar de nominalizaciones? — a) más claridad · b) menos palabras · c) oculta al actor · d) más verbos fuertes
 7. «The company's ___ to comply was noted.» — a) failure · b) fail · c) failed · d) failing
 8. «The report assesses student ___.» — a) improve · b) improving · c) improvement · d) improved

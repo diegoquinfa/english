@@ -45,7 +45,7 @@
 
 **C. Elige la opción correcta.**
 
-1. *an apple* se pronuncia… — a) /æn ˈæpl/ · b) /əˈnæpl/ · c) /æn‿næpl/ · d) /ə ˈnæpl/
+1. *an apple* se pronuncia… — a) /æn ˈæpl/ · b) /əˈnæpl/ · c) /æn‿næpl/ · d) /ə ˈæpl/
 2. Entre *go* y *out* aparece… — a) /j/ · b) /w/ · c) /r/ · d) nada
 3. *far away* en británico enlaza con… — a) /j/ · b) /w/ · c) /r/ · d) /h/
 4. El inglés tiene ritmo… — a) silábico · b) acentual · c) moraico · d) libre
@@ -65,10 +65,10 @@ C1. b · C2. b · C3. c · C4. b · C5. c
 2. Tras /uː/, el glide es… — a) /j/ · b) /w/ · c) /r/ · d) /h/
 3. Tras /iː/, el glide es… — a) /j/ · b) /w/ · c) /r/ · d) /ŋ/
 4. *my uncle* se enlaza con… — a) /w/ · b) /r/ · c) /j/ · d) /n/
-5. La /r/ de enlace británica aparece… — a) cuando la *r* está escrita · b) siempre, sin excepción · c) si hay *r* escrita o intrusa · d) solo ante consonante
+5. La *r* intrusa del británico aparece… — a) solo si la *r* está escrita · b) siempre, sin excepción · c) entre vocales aunque no haya *r* escrita · d) solo ante consonante
 6. *a good deal* pronuncia… — a) dos /d/ separadas · b) una /d/ larga · c) una /t/ sorda · d) ninguna /d/
 7. El español es de ritmo… — a) acentual · b) silábico · c) mixto · d) libre
-8. ¿Dónde va la pausa? — a) I'm | going to the station · b) I'm going | to the station · c) I'm going to | the station · d) I'm going to the | station
+8. ¿Dónde va la pausa en *If you're ready we can start*? — a) If | you're ready we can start · b) If you're | ready we can start · c) If you're ready | we can start · d) If you're ready we | can start
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -76,10 +76,10 @@ C1. b · C2. b · C3. c · C4. b · C5. c
 2. b) /w/ — *go* acaba en /əʊ/, vocal de la serie de /uː/.
 3. a) /j/ — *see* acaba en /iː/ y la lengua se desliza.
 4. c) /j/ — *my* acaba en /aɪ/, que pide glide /j/.
-5. c) si hay *r* escrita o intrusa — el británico también inserta una *r* de enlace.
+5. c) entre vocales aunque no haya *r* escrita — *law and order* /lɔːr‿ən ˈɔːdə/. Si la *r* está escrita, se llama *r* de enlace.
 6. b) una /d/ larga — dos consonantes iguales se funden en una.
 7. b) silábico — cada sílaba dura aproximadamente lo mismo.
-8. c) I'm going to | the station — la pausa separa grupos con sentido.
+8. c) If you're ready | we can start — la pausa separa dos grupos con sentido propio.
 
 </details>
 

@@ -53,7 +53,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. fair · A2. accept · A3. However · A4. pays · A5. restate
+A1. fair · A2. accept · A3. However · A4. pays · A5. restate (o *summarise*)
 B1. That's a fair point. It's true the upfront cost is high. However, the savings cover it in two years. So the plan still pays. · B2. Fair point. It's true some teams suffer. However, structured teams report better focus. So the tool is not the problem. · B3. I take your point. It's true enforcement is weak. However, the law has cut emissions by 9%. So it is doing real work. · B4. That's fair. The study is from 2015. However, two newer studies confirm it. So the evidence still stands. · B5. Fair enough. It's true phones distract. However, they also support learning. So a ban may be too blunt.
 C1. b · C2. a · C3. c · C4. b · C5. b
 

@@ -87,7 +87,7 @@ El español ya enlaza dentro de la palabra (*un amigo* suena *u-na-mi-go*). Lo n
 | thought group | /ˈθɔːt ɡruːp/ | grupo fónico | bloque de sentido |
 | stress-timed | /ˈstres taɪmd/ | de ritmo acentual | ritmo del inglés |
 | syllable-timed | /ˈsɪləbl taɪmd/ | de ritmo silábico | ritmo del español |
-| resyllabification | /ˌriːsɪləbɪfɪˈkeɪʃn/ | resilabificación | cambio de sílaba |
+| resyllabification | /ˌriːsɪˌlæbɪfɪˈkeɪʃn/ | resilabificación | cambio de sílaba |
 | pause | /pɔːz/ | pausa | entre grupos |
 | fluent | /ˈfluːənt/ | fluido | sin cortes |
 | vowel | /ˈvaʊəl/ | vocal | núcleo silábico |

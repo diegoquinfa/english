@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «We need to weigh the ___ before deciding.» — a) cons and pros · b) pros and cons · c) pros or cons · d) cons or pros
-2. «I see him ___ at the market.» — a) now and then · b) now or then · c) then and now · d) now and again
+2. «I see him ___ at the market.» — a) now and then · b) now or then · c) then and now · d) now and after
 3. «___ , the system works well.» — a) By and large · b) Large and by · c) By or large · d) Large by and
 4. «Every career has its ___.» — a) up and down · b) ups and downs · c) downs and ups · d) up or down
 5. «She explained the method ___.» — a) step for step · b) step and step · c) step by step · d) by step

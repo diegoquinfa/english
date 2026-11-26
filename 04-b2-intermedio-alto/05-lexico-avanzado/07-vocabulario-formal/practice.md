@@ -48,12 +48,12 @@
 1. «The findings ___ a clear pattern.» — a) demonstrate · b) say · c) tell · d) speak
 2. «The process ___ careful planning.» (registro formal) — a) needs · b) requires · c) gets · d) takes
 3. «Cost is a key ___ in the decision.» — a) thing · b) factor · c) part · d) point
-4. «The data ___ a substantial increase.» — a) show · b) shows · c) showing · d) shown
+4. «The data ___ a substantial increase.» (registro académico) — a) show · b) shows · c) showing · d) shown
 5. «The software ___ collaboration between teams.» — a) helps · b) makes · c) facilitates · d) gets
 
 <details><summary>Respuestas</summary>
 
-A1. beneficial (o *positive*) · A2. detrimental · A3. substantial · A4. drawback · A5. obtained
+A1. beneficial (o *positive*) · A2. detrimental · A3. substantial (o *considerable*) · A4. drawback · A5. obtained
 B1. role · B2. impact · B3. concerns · B4. issue · B5. distinction
 C1. a · C2. b · C3. b · C4. a · C5. c
 
@@ -68,7 +68,7 @@ C1. a · C2. b · C3. b · C4. a · C5. c
 5. «The process ___ careful planning.» (registro formal) — a) needs · b) requires · c) asks · d) gets
 6. ¿Qué colocación es correcta? — a) play a role · b) make a role · c) do a role · d) take a role
 7. «The report ___ an important issue.» — a) addresses · b) says · c) tells · d) speaks
-8. ¿Qué palabra es más precisa que *thing* en un análisis? — a) stuff · b) item · c) object · d) factor
+8. ¿Qué palabra es más precisa que *thing* en un análisis? — a) stuff · b) matter · c) object · d) factor
 
 <details><summary>Respuestas y por qué</summary>
 

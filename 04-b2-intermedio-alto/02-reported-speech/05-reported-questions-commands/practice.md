@@ -48,12 +48,12 @@
 1. «She asked ___ the meeting had been cancelled.» — a) whether · b) that · c) did · d) if that
 2. «He told me ___ move.» — a) don't · b) not to · c) to not · d) not
 3. «They demanded that the report ___ released.» — a) is · b) was · c) be · d) being
-4. «He asked me ___ a copy of the file.» — a) for · b) about · c) to · d) of
+4. «He asked me ___ a copy of the file.» — a) for · b) of · c) to · d) as
 5. «The teacher instructed us ___ the exercise.» — a) not copy · b) to not copy · c) not to copy · d) don't copy
 
 <details><summary>Respuestas</summary>
 
-A1. worked · A2. if · A3. not · A4. had · A5. to
+A1. worked (o *work*, si sigue siendo cierto) · A2. if · A3. not · A4. had · A5. to
 B1. He asked me to help him. · B2. She warned me not to touch the wire. · B3. They instructed us to submit the form by Friday. · B4. She wondered why I had left early. · B5. He told me to stay.
 C1. a · C2. b · C3. c · C4. a · C5. c
 
@@ -61,12 +61,12 @@ C1. a · C2. b · C3. c · C4. a · C5. c
 
 ## 7. Autoevaluación
 
-1. *He asked me where I ___ .* — a) live · b) did live · c) lived · d) do live
+1. *He asked me where I ___ at the time.* — a) live · b) did live · c) lived · d) do live
 2. *She asked ___ I was ready.* — a) that · b) if · c) did · d) do
 3. *He told me ___ move.* — a) don't · b) not to · c) to not · d) not
 4. *They demanded that the report ___ released.* — a) is · b) was · c) be · d) be being
 5. *She wanted to know ___ the meeting had been cancelled.* — a) whether · b) that · c) did · d) if that
-6. *He asked me ___ a copy of the file.* — a) for · b) about · c) to · d) of
+6. *He asked me ___ a copy of the file.* — a) for · b) of · c) to · d) as
 7. *The teacher instructed us ___ the exercise.* — a) not copy · b) to not copy · c) not to copy · d) don't copy
 8. ¿Qué verbo reporta una pregunta formal? — a) enquire · b) order · c) remind · d) warn
 

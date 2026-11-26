@@ -55,7 +55,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. there · A2. to · A3. said · A4. suggest · A5. if
+A1. there · A2. to · A3. said (también *reported* o *believed*) · A4. suggest · A5. if
 B1. The CEO said they had cut 200 jobs. · B2. Two hundred jobs were reported to have been cut. · B3. He acknowledged that the market was difficult. · B4. He confirmed that they would review the plan the following year. · B5. Further cuts are likely to follow.
 C1. a · C2. b · C3. c · C4. b · C5. a
 

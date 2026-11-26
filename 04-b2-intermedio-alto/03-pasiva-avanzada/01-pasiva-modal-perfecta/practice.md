@@ -45,9 +45,9 @@
 
 **C. Elige la opción correcta.**
 
-1. «The door ___ unlocked; the key is still inside.» — a) must be · b) must have been · c) should have been · d) can't have been
+1. «The door ___ unlocked when we got home; the key was still inside.» — a) must be · b) must have been · c) should have been · d) can't have been
 2. «The safety check ___ before the flight.» (no se hizo) — a) must have been done · b) can't have been done · c) should have been done · d) needn't have been done
-3. «The error ___ avoided with a second review.» — a) could have been · b) must have been · c) should be · d) can't have been
+3. «The error ___ avoided last year with a second review.» — a) could have been · b) must have been · c) should be · d) can't have been
 4. «The data ___ shared without consent.» (se compartieron) — a) must have been · b) needn't have been · c) could have been · d) shouldn't have been
 5. «The form ___ signed; a stamp was enough.» (se firmó sin necesidad) — a) must have been · b) needn't have been · c) shouldn't have been · d) could have been
 

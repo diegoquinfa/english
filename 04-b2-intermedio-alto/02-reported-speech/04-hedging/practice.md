@@ -53,7 +53,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. Online learning may be better than face-to-face. · A2. The new policy may be associated with the drop in sales. · A3. Many employees appear to want shorter meetings. · A4. The drug may treat the disease. · A5. Some evidence suggests video games are associated with violence.
+A1. Online learning may be better than face-to-face. · A2. The new policy may be associated with the drop in sales. · A3. Many employees appear to want shorter meetings. · A4. The drug may cure the disease. · A5. Some evidence suggests video games are associated with violence.
 B1. This suggests that the method may work. · B2. Many people consider the plan risky. · B3. The data suggest an association between the two factors. · B4. The change may have been a mistake. · B5. Stress may contribute to absenteeism.
 C1. b · C2. c · C3. c · C4. a · C5. d
 

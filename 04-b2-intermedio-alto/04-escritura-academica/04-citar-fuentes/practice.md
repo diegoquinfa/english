@@ -64,7 +64,7 @@ C1. b · C2. b · C3. b · C4. d · C5. c
 1. ¿Qué anuncia la frase de entrada? — a) la página · b) el año · c) quién habla · d) el título
 2. ¿Dónde va la página en una cita directa? — a) en el paréntesis · b) en la lista · c) en el título · d) en la entrada
 3. ¿Qué comillas usa el inglés académico? — a) « » · b) „ “ · c) “ ” · d) ' '
-4. *Smith ___ (2020) found similar results.* — a) and Jones · b) et al. · c) with · d) or
+4. *Smith, Jones and Lee (2020) found similar results.* — Se cita como Smith ___ (2020). — a) and Jones · b) et al. · c) with · d) or
 5. ¿Qué falta si citas sin comentar? — a) página · b) año · c) comillas · d) tu interpretación
 6. ¿Qué va primero en la lista de referencias? — a) el título · b) el apellido del autor · c) el año · d) la editorial
 7. ¿Qué es una fuente secundaria? — a) una cita dentro de otra · b) una fuente web · c) un resumen · d) una opinión

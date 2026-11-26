@@ -46,14 +46,14 @@
 **C. Elige la opción correcta.**
 
 1. «Tema: *the patients*. ___ at baseline.» — a) We assessed the patients · b) The patients were assessed · c) Assessing the patients · d) The patients assessed
-2. «The samples were analysed ___ the new method.» — a) by · b) with · c) from · d) using
+2. «The samples were analysed ___ the new method.» — a) by · b) of · c) from · d) using
 3. ¿Qué frase da crédito al equipo? — a) The survey was designed. · b) The survey was designed by the team. · c) Mistakes were made. · d) It was decided to design a survey.
 4. «It was found that there was an increase in pressure.» Mejor: — a) It was found that pressure increased. · b) Pressure was found to increase. · c) Pressure increased. · d) There was found to be an increase.
 5. ¿Cuál es la mejor apertura para un artículo? — a) It is examined in this paper. · b) This paper examines the issue. · c) The issue was examined. · d) Examining the issue was done.
 
 <details><summary>Respuestas</summary>
 
-A1. were · A2. collected · A3. reduced · A4. by · A5. using
+A1. were · A2. collected · A3. reduced · A4. by · A5. using (o *with*)
 B1. The samples were frozen at −20 °C. · B2. Our team designed the survey. · B3. Small errors were found in the data. · B4. Halliday developed the model. · B5. The team made mistakes in the report.
 C1. b · C2. d · C3. b · C4. c · C5. b
 
@@ -64,7 +64,7 @@ C1. b · C2. d · C3. b · C4. c · C5. b
 1. «Tema: *the samples*. ___ at −20 °C.» — a) We froze the samples · b) The samples were frozen · c) The samples froze · d) Freezing the samples
 2. «Tema: *the team*. ___ the survey.» — a) The survey was designed by the team · b) The survey was designed · c) The team designed · d) The survey designed
 3. ¿Cuándo es mejor la activa? — a) agente desconocido · b) agente irrelevante · c) agente que merece crédito · d) foco en el resultado
-4. «The samples were analysed ___ the method.» — a) by · b) with · c) using · d) of
+4. «The samples were analysed ___ the method.» — a) by · b) of · c) using · d) from
 5. ¿Qué frase es más concisa? — a) Pressure increased during the test. · b) It was found that pressure increased. · c) An increase in pressure was found. · d) There was found to be an increase.
 6. ¿Qué versión evita ocultar la responsabilidad? — a) Mistakes were made. · b) The team made two mistakes. · c) It was found that mistakes existed. · d) Two mistakes were found.
 7. «The results will be ___ in Section 4.» — a) discuss · b) discussing · c) discussed · d) discussion

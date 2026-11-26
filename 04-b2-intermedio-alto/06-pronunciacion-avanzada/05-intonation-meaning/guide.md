@@ -38,8 +38,9 @@ El acento de frase marca la información nueva. En *I didn't say he stole the mo
 
 | Golpe | Responde a | Significa |
 |---|---|---|
-| I didn't say **HE** stole it | ¿quién? | fue otro |
-| I didn't say he **STOLE** it | ¿qué hizo? | quizá lo tomó prestado |
+| **I** didn't say he stole the money | ¿quién lo dijo? | fue otra persona |
+| I didn't say **HE** stole the money | ¿quién? | fue otro |
+| I didn't say he **STOLE** the money | ¿qué hizo? | quizá lo tomó prestado |
 | I didn't say he stole the **MONEY** | ¿qué robó? | otra cosa |
 
 Acentuar todo es no acentuar nada: si cada palabra pesa igual, el oyente no sabe qué es nuevo.

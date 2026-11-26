@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «It ___ that the school will close.» — a) is said · b) says · c) said · d) saying
-2. «She is believed ___ the prize.» — a) winning · b) to win · c) to have won · d) win
+2. «She is believed ___ the prize last year.» — a) winning · b) to win · c) to have won · d) win
 3. «There are said ___ many copies.» — a) being · b) be · c) to be · d) been
 4. «___, the evidence was destroyed.» — a) Allegedly · b) According · c) Report · d) Say
 5. «The report ___ that costs had risen.» — a) stated · b) said about · c) told · d) spoke
@@ -67,7 +67,7 @@ C1. a · C2. c · C3. c · C4. a · C5. a
 4. *He is reported ___ the country last week.* — a) to leave · b) to have left · c) leaving · d) leave
 5. *There ___ said to be over 200 species.* — a) is · b) are · c) be · d) been
 6. ¿Qué fórmula no nombra la fuente? — a) It is said that… · b) According to Ana… · c) Ana says… · d) Ana reports…
-7. *The company is alleged ___ safety tests.* — a) to fake · b) to have faked · c) faking · d) fake
+7. *The company is alleged ___ safety tests last year.* — a) to fake · b) to have faked · c) faking · d) fake
 8. *___, the deal was signed in secret.* — a) Allegedly · b) According · c) Report · d) Say
 
 <details><summary>Respuestas y por qué</summary>

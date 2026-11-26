@@ -64,7 +64,7 @@ C1. b · C2. c · C3. b · C4. b · C5. a
 1. ¿Qué va primero en un argumento oral en inglés? — a) la evidencia · b) la tesis · c) el contexto · d) la anécdota
 2. *I want to talk about recycling* es… — a) una tesis · b) una evidencia · c) un tema · d) un enlace
 3. La razón responde a la pregunta… — a) ¿por qué? · b) ¿cuándo? · c) ¿quién? · d) ¿dónde?
-4. *That is why…* sirve para… — a) abrir · b) dudar · c) resumir · d) enlazar
+4. *That is why…* sirve para… — a) abrir · b) dudar · c) ejemplificar · d) enlazar
 5. Una cifra sin fuente es… — a) evidencia · b) opinión · c) un dato · d) una tesis
 6. *Everyone knows that…* es… — a) una prueba débil · b) un dato sólido · c) una fuente fiable · d) un enlace final
 7. ¿Cuántas razones bastan para 45 segundos? — a) cinco · b) cuatro · c) dos · d) seis

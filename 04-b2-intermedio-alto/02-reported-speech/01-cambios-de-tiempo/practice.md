@@ -53,8 +53,8 @@
 
 <details><summary>Respuestas</summary>
 
-A1. the next day · A2. there · A3. then · A4. before · A5. in
-B1. He said that was his ticket. · B2. She said she had gone there by bus. · B3. He told me he would take the laptop. · B4. He said the train leaves at six. · B5. She said she had been reading all night.
+A1. the next day (o the following day) · A2. there · A3. then · A4. before · A5. in
+B1. He said that was his ticket. · B2. She said she had gone there by bus. · B3. He told me he would take the laptop. · B4. He said the train leaves at six. (también *left*, si el tren ya pasó) · B5. She said she had been reading all night.
 C1. b · C2. b · C3. c · C4. c · C5. a
 
 </details>

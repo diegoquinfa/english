@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «We ___ the report yesterday.» (informe) — a) got · b) obtained · c) grabbed · d) picked up
-2. «The ceremony will ___ at noon.» (programa oficial) — a) start · b) begin · c) commence · d) kick off
+2. «The ceremony will ___ at noon.» (la más formal en un programa oficial) — a) start · b) begin · c) commence · d) kick off
 3. «Please ___ your details below.» (formulario) — a) put · b) write · c) enter · d) stick
 4. «Sorry, I can't come.» (correo formal) — a) Sorry, I can't attend. · b) Unfortunately, I am unable to attend. · c) I can't make it. · d) No can do.
 5. «___ people attended the event.» — a) A lot · b) Lots · c) Numerous · d) Many a
@@ -62,7 +62,7 @@ C1. b · C2. c · C3. c · C4. b · C5. c
 ## 7. Autoevaluación
 
 1. ¿Qué palabra es formal? — a) kids · b) obtain · c) get · d) bought
-2. «The event will ___ at seven.» (invitación formal) — a) kick off · b) start · c) begin · d) commence
+2. «The event will ___ at seven.» (la más formal en una invitación) — a) kick off · b) start · c) begin · d) commence
 3. «We need to ___ more information.» (correo de trabajo neutral) — a) get · b) obtain · c) grab · d) pick up
 4. ¿Qué cierre es informal? — a) Yours sincerely · b) Kind regards · c) Dear Sir · d) Cheers
 5. «Can you ___ me with this box?» (conversación) — a) assist · b) help · c) aid · d) support
@@ -73,7 +73,7 @@ C1. b · C2. c · C3. c · C4. b · C5. c
 <details><summary>Respuestas y por qué</summary>
 
 1. b) obtain. — Es la opción latina y culta.
-2. d) commence. — Es la más formal para una invitación.
+2. d) commence. — Es la más formal en una invitación.
 3. a) get. — En un correo neutral, *get* es natural.
 4. d) Cheers. — Es un cierre oral e informal.
 5. b) help. — En conversación, *help* es la opción neutral.

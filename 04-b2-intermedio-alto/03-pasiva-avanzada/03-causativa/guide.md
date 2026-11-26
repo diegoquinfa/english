@@ -45,7 +45,7 @@ En la tercera, el sujeto no encarga nada: solo sufre. *He had his wallet stolen*
 - *I had the report translated.* — lo encargué.
 - *I got the report translated.* — me moví hasta conseguirlo.
 
-Con *get*, además, el participio puede describir un cambio de estado: *He got his shoes wet*; *She got the door painted*.
+Con *get*, además, el participio puede describir un cambio de estado: *He got his shoes wet*; *She got her fingers burnt*.
 
 ### 2.4 Personas: have someone do / get someone to do
 

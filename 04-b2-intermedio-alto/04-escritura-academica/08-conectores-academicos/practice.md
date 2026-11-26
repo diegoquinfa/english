@@ -33,7 +33,7 @@
 2. ___ cities grew, rural areas lost population.
 3. The data are limited. ___, they are outdated.
 4. It is expensive; ___, it is useful.
-5. The survey covered only adults. ___, it excluded students.
+5. The survey was brief. ___, it covered only adults.
 
 **B. Une** las dos frases con el conector indicado y su puntuación.
 
@@ -41,7 +41,7 @@
 2. The sample was small. The results are uncertain. (therefore)
 3. The data are limited. They are outdated. (moreover)
 4. Cities grew. Rural areas lost population. (whereas)
-5. The survey covered adults. It excluded students. (in addition)
+5. The survey covered adults. It left out part-time staff. (in addition)
 
 **C. Elige la opción correcta.**
 
@@ -54,7 +54,7 @@
 <details><summary>Respuestas</summary>
 
 A1. Therefore · A2. Whereas · A3. Moreover · A4. however · A5. In addition
-B1. Costs rose. However, demand fell. · B2. The sample was small; therefore, the results are uncertain. · B3. The data are limited. Moreover, they are outdated. · B4. Whereas cities grew, rural areas lost population. · B5. The survey covered adults. In addition, it excluded students.
+B1. Costs rose. However, demand fell. · B2. The sample was small; therefore, the results are uncertain. · B3. The data are limited. Moreover, they are outdated. · B4. Whereas cities grew, rural areas lost population. · B5. The survey covered adults. In addition, it left out part-time staff.
 C1. c · C2. a · C3. b · C4. c · C5. a
 
 </details>

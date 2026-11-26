@@ -20,7 +20,7 @@
 <details><summary>Respuestas del diagnóstico</summary>
 
 1. Porque la colocación fija es *make a mistake*; el verbo no se elige por lógica, sino por uso.
-2. *Take* un photo y *make* a decision.
+2. *Take* con *photo* y *make* con *decision*.
 3. *Heavy rain* y *strong coffee*.
 
 </details>
