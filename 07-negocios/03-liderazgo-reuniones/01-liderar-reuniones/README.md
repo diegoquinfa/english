@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Liderazgo, reuniones y negociación
 - **Clase:** 1 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** abrir, gestionar turnos y cerrar acuerdos.
 

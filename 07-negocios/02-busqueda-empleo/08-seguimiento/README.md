@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Búsqueda de empleo
 - **Clase:** 8 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** escribir el thank-you email.
 

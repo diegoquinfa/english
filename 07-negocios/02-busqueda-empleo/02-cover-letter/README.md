@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Búsqueda de empleo
 - **Clase:** 2 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** personalizar una carta de presentación.
 

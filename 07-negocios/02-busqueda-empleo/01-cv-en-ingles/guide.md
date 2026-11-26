@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-Un CV en inglés no se traduce: se reescribe. El reclutador dedica unos seis segundos a la mitad superior. Gana quien coloca resultados con cifras y verbos de acción al principio de cada línea, no quien enumera tareas. Una página, sin foto y sin datos personales.
+Un CV en inglés no se traduce: se reescribe. El reclutador dedica unos seis segundos a la mitad superior. Gana quien coloca resultados con cifras y verbos de acción al principio de cada línea. Una página, sin foto y sin datos personales.
 
 ## 2. Explicación
 
@@ -31,7 +31,7 @@ El orden es cronológico inverso: lo último va primero. En Reino Unido y Estado
 
 ### 2.2 La viñeta: verbo, objeto y cifra
 
-Cada línea de experiencia empieza por un verbo en pasado (*led, built, cut, launched*) y termina en un resultado medible. *Responsible for the sales team* describe un cargo; no dice qué conseguiste. *Led a team of six and raised monthly sales by 18%* sí lo dice. La cifra puede ser dinero, tiempo, personas o porcentaje.
+Cada línea de experiencia empieza por un verbo en pasado (*led, built, cut, launched*) y termina en un resultado medible. *Responsible for the sales team* describe un cargo; no dice qué conseguiste. *Led a team of six and raised monthly sales by 18%* sí lo dice.
 
 ### 2.3 El documento modelo
 
@@ -50,7 +50,7 @@ Cada línea de experiencia empieza por un verbo en pasado (*led, built, cut, lau
 
 ### 2.4 Análisis del modelo
 
-El perfil da tres datos en una frase: especialidad, años y sector. Cada viñeta tiene un verbo en pasado, una acción y una cifra. Las fechas van en la misma línea del puesto. *Skills* lista herramientas e idiomas, no cualidades vagas. El nombre encabeza el documento; el título *Curriculum Vitae* sobra.
+El perfil da tres datos en una frase: especialidad, años y sector. Cada viñeta tiene un verbo en pasado, una acción y una cifra. Las fechas van en la misma línea del puesto. *Skills* lista herramientas e idiomas, no cualidades vagas.
 
 ### Contraste con el español
 

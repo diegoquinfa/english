@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Liderazgo, reuniones y negociación
 - **Clase:** 5 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** vender una idea en 60 segundos.
 

@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Búsqueda de empleo
 - **Clase:** 4 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** detectar requisitos y palabras clave.
 

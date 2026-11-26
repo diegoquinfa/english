@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Búsqueda de empleo
 - **Clase:** 7 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** negociar y cerrar bien.
 

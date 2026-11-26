@@ -17,26 +17,23 @@ Dirigir una reunión no es hablar más: es repartir la palabra y llevar al grupo
 
 ## 2. Explicación
 
-### 2.1 Abrir con la decisión, no con la lista
+### 2.1 Abrir con la decisión
 
-La clase anterior enseñó a abrir con propósito, agenda y tiempo. El siguiente nivel es nombrar la decisión: *The question in front of us is whether to hire a second designer.* Así nadie confunde la reunión con un intercambio de opiniones.
+La clase anterior enseñó a abrir. El paso siguiente es nombrar la decisión: *The question in front of us is whether to hire a second designer.* Fija además las reglas en una frase: *Two ground rules: one conversation at a time, and no phones.* Decirlas al principio evita corregir a alguien delante de todos.
 
-Después fija las reglas de juego en una frase: *Two ground rules: one conversation at a time, and no phones.* Fijar reglas al principio evita tener que corregir a alguien delante de todos después.
+### 2.2 Gestionar turnos
 
-### 2.2 Gestionar turnos: dar, cortar y recuperar la palabra
-
-El que dirige es el dueño del turno. Estas son las órdenes que lo hacen visible:
+El que dirige es el dueño del turno. Estas órdenes lo hacen visible:
 
 | Movimiento | Fórmula |
 |---|---|
 | Repartir | *Let's go round the table.* |
 | Ceder | *Ana, you have the floor.* |
 | Incluir a quien calla | *Let's hear from someone who hasn't spoken.* |
-| Aparcar una intervención | *Hold that thought; I'll come back to you.* |
 | Frenar al que domina | *That's useful — let's hear the other side.* |
 | Reencauzar | *We're side-tracking; let's return to the decision.* |
 
-*Side-track* es desviarse del tema; el *parking lot* es la lista donde van los temas que aparecen y no tocan ahora. Aparcar no es despreciar: es prometer que se tratará y cumplirlo.
+*Side-track* es desviarse del tema; el *parking lot* es la lista de lo que aparece y no toca ahora. Aparcar es prometer tratarlo y cumplirlo.
 
 ### 2.3 Llevar a la decisión
 
@@ -46,23 +43,21 @@ Una reunión sin decisión es una conversación con sillas. El que dirige pregun
 - *I'm hearing two options: A and B.*
 - *Let's timebox this to ten minutes and then decide.*
 - *Let's take a straw poll, just to see where we are.*
-- *If we can't agree, I'll make the call and explain why.*
 
-El *straw poll* es un sondeo sin valor formal: sirve para ver el mapa antes de discutir. Y cuando hay acuerdo, se dice en voz alta: *So we're agreed on option B.* El silencio no es acuerdo.
+El *straw poll* es un sondeo sin valor formal: muestra el mapa. Cuando hay acuerdo, se dice en voz alta: *So we're agreed on option B.* El silencio no es acuerdo.
 
 ### 2.4 Cerrar con compromiso
 
-El cierre del que dirige tiene tres partes: la decisión, el dueño y la revisión.
+El cierre tiene tres partes: decisión, dueño y revisión.
 
 - *The decision is B. Tom will own it and report back on Friday.*
-- *Before we leave: does anyone see a problem with that?*
 - *I'll send a one-page summary this afternoon.*
 
-Esa última pregunta es la prueba de compromiso: quien calló en la sala no puede alegar después que no estaba de acuerdo. *Own it* significa responsabilizarse de la acción, no solo aceptarla.
+La pregunta final prueba el compromiso: *Does anyone see a problem with that?* Quien calló no puede alegar después que no estaba de acuerdo. *Own it* es responsabilizarse.
 
 ### Contraste con el español
 
-«Presidir» una reunión es *chair* o *run*, nunca *preside*. «Tener la palabra» es *have the floor*. «Convocar» es *call a meeting*. «Llegar a un acuerdo» es *reach an agreement*; *arrive* pide *at* y suena a desplazamiento físico. «Reunión» de trabajo es *meeting*: *reunion* es un reencuentro de antiguos compañeros. Y «moderar» es *facilitate*, no *moderate*, que se usa para debates públicos.
+«Presidir» es *chair* o *run*, nunca *preside*. «Tener la palabra» es *have the floor*. «Convocar» es *call a meeting*. «Llegar a un acuerdo» es *reach an agreement*; *arrive* pide *at*. «Reunión» es *meeting*: *reunion* es un reencuentro. «Moderar» un taller es *facilitate*.
 
 ## 3. Ejemplos
 
