@@ -52,7 +52,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. should · A2. mustn't · A3. don't have to · A4. May · A5. might
+A1. should · A2. mustn't · A3. don't have to · A4. May · A5. might / may
 B1. Could you help me? · B2. You can't smoke here. · B3. You don't need to come. · B4. You have to rest. · B5. Why don't we take a taxi?
 C1. b · C2. b · C3. b · C4. a · C5. a
 

@@ -46,7 +46,7 @@ Pon dos dedos en la garganta y di *sss* y luego *zzz*: la diferencia es la vibra
 
 ### 2.4 Las trampas de la ortografía
 
-*gh* puede sonar /f/ en *tough*, no sonar en *though* o sonar /θ/ en *thought*. La combinación *-ough* es el caso famoso. También *ch* suena /k/ en *school*, /ʃ/ en *chef* y /tʃ/ en *church*.
+*gh* puede sonar /f/ en *tough* o no sonar en *though*; la terminación *-ought* suena /ɔːt/, como en *thought*. La combinación *-ough* es el caso famoso. También *ch* suena /k/ en *school*, /ʃ/ en *chef* y /tʃ/ en *church*.
 
 La estrategia es simple: aprende cada palabra con su IPA desde el principio.
 

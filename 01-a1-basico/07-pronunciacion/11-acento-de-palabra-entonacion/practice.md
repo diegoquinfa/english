@@ -48,7 +48,7 @@
 2. *REcord* (sustantivo) se acentúa en… a) la primera · b) la segunda · c) las dos · d) ninguna
 3. Una afirmación termina con entonación… a) ascendente · b) descendente · c) plana · d) doble
 4. En una frase, las palabras que se acentúan son… a) los artículos · b) las preposiciones · c) las de contenido · d) los pronombres
-5. *thirteen* se distingue de *thirty* por… a) el acento · b) la vocal · c) la consonante · d) nada
+5. *thirteen* se distingue de *thirty* por… a) el acento · b) la primera letra · c) la consonante final · d) nada
 
 <details><summary>Respuestas</summary>
 

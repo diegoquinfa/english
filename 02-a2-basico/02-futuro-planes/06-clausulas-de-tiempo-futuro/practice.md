@@ -47,7 +47,7 @@
 1. «When I ___, I'll call you.» a) will arrive b) am arriving c) arriving d) arrive
 2. «If it ___, we'll stay at home.» a) will rain b) rains c) rain d) raining
 3. «I'll wait until you ___.» a) will finish b) are finishing c) finish d) finishing
-4. «___ you need help, call me.» a) If b) When c) Until d) Before
+4. «___ you need help, call me.» (no sé si la necesitarás) a) If b) When c) Until d) Before
 5. «We'll start when everyone ___.» a) will arrive b) arrives c) arrive d) is arriving
 
 <details><summary>Respuestas</summary>
@@ -63,7 +63,7 @@ C1. d · C2. b · C3. c · C4. a · C5. b
 1. *When I ___, I'll call you.* — a) will arrive · b) am arriving · c) arriving · d) arrive
 2. *If it ___, we'll stay at home.* — a) will rain · b) rains · c) rain · d) raining
 3. *I'll wait until you ___.* — a) will finish · b) are finishing · c) finish · d) finishing
-4. *___ you need help, call me.* — a) If · b) When · c) Until · d) Before
+4. *___ you need help, call me.* (no sé si la necesitarás) — a) If · b) When · c) Until · d) Before
 5. *We'll start when everyone ___.* — a) will arrive · b) arrives · c) arrive · d) is arriving
 6. Después de *as soon as* en futuro se usa… — a) presente simple · b) will · c) pasado simple · d) going to
 7. *I'll tell you as soon as I ___.* — a) will know · b) am knowing · c) know · d) knowing

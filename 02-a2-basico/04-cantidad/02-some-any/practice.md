@@ -44,7 +44,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «If you need ___ help, call me.» a) some b) a c) any d) many
+1. «If you need ___ help, call me.» a) a lot b) a c) any d) many
 2. «___ day I'll learn to drive.» a) Any b) Some c) A d) Many
 3. «I hardly have ___ free time.» a) some b) any c) a d) many
 4. «Would you like ___ coffee?» a) some b) any c) an d) many

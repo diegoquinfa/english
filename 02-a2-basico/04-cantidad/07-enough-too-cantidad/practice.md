@@ -28,11 +28,11 @@
 
 **A. Completa** con *enough*, *too much*, *too many*, *too little* o *too few*.
 
-1. We don't have ___ time to finish.
-2. There are ___ cars in the centre.
-3. There is ___ noise in this street.
-4. There are ___ chairs for ten guests.
-5. We have ___ sugar for the cake.
+1. We don't have ___ time to finish. (nos falta)
+2. There are ___ cars in the centre. (sobran)
+3. There is ___ noise in this street. (sobra)
+4. There are ___ chairs for ten guests. (faltan)
+5. We have ___ sugar for the cake. (falta)
 
 **B. Transforma** a negativa con *not … enough*.
 

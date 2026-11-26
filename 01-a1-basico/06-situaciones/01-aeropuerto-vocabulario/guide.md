@@ -65,7 +65,7 @@ El español dice «coger un vuelo»; el inglés prefiere *take a flight*. «Fact
 2. ✗ *My fly is at nine.* · ✓ *My flight is at nine.* — *flight* es el sustantivo.
 3. ✗ *I wait in the gate.* · ✓ *I wait at the gate.* — se espera *at* la puerta.
 4. ✗ *I go to the airport for take a flight.* · ✓ *I go to the airport to take a flight.* — propósito con *to* + verbo.
-5. ✗ *Where is the door of my flight?* · ✓ *Where is my flight's gate?* — la puerta del vuelo es el *gate*.
+5. ✗ *Where is the door of my flight?* · ✓ *Where is the gate for my flight?* — la puerta del vuelo es el *gate*.
 
 ## 5. Vocabulario y expresiones
 

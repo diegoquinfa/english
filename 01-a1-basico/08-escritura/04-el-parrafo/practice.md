@@ -26,7 +26,7 @@
 
 ## 6. Práctica guiada
 
-**A. Ordena el párrafo.** Numera las oraciones del 1 al 5.
+**A. Ordena el párrafo.** Numera las oraciones.
 
 1. It has a big park and a small market.
 2. My neighbourhood is a great place to live.
@@ -52,7 +52,7 @@
 
 <details><summary>Respuestas</summary>
 
-A. Orden: 2 · 1 · 4 · 3 · 5.
+A. Orden: 2 · 1 · 3 · 4 · 5 (3 y 4 valen igual).
 B1. There is always something to do in the evening. · B2. I learn something new every week. · B3. We have dinner together on Sundays. · B4. The bakery on the corner makes fresh bread. · B5. My favourite chair is next to the window.
 C1. c · C2. b · C3. c · C4. d · C5. b
 

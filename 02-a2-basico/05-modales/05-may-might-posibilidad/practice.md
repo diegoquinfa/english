@@ -26,13 +26,13 @@
 
 ## 6. Práctica guiada
 
-**A. Completa** con *may* o *might*.
+**A. Completa** con *may* o *might* y el verbo entre paréntesis. Las dos formas son válidas aquí.
 
-1. It ___ rain later; take an umbrella.
-2. She ___ be at home, but I'm not certain.
-3. We ___ not have time for lunch.
-4. The forecast says it ___ snow tomorrow.
-5. They ___ not know the address.
+1. It ___ (rain) later; take an umbrella.
+2. She ___ (be) at home, but I'm not certain.
+3. We ___ not ___ (have) time for lunch.
+4. The forecast says it ___ (snow) tomorrow.
+5. They ___ not ___ (know) the address.
 
 **B. Reescribe** con *may* o *might*.
 
@@ -52,8 +52,8 @@
 
 <details><summary>Respuestas</summary>
 
-A1. may · A2. might · A3. may · A4. may · A5. might
-B1. It may rain later. · B2. She may be at home. · B3. He may not come. · B4. The train may be late. · B5. They may not know.
+A1. may / might rain · A2. may / might be · A3. may / might not have · A4. may / might snow · A5. may / might not know
+B1. It may / might rain later. · B2. She may / might be at home. · B3. He may / might not come. · B4. The train may / might be late. · B5. They may / might not know.
 C1. a · C2. b · C3. b · C4. c · C5. a
 
 </details>

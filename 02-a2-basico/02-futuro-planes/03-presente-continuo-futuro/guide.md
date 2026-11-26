@@ -72,7 +72,7 @@ El español dice «Quedo con Ana mañana» con presente simple. El inglés neces
 7. **He's flying to Rome on Monday.** — *Él vuela a Roma el lunes.* — viaje con billete.
 8. **We're staying at a hotel next weekend.** — *Nos quedamos en un hotel el próximo fin de semana.* — reserva hecha.
 9. **My parents are visiting us in May.** — *Mis padres nos visitan en mayo.* — visita acordada.
-10. **I'm booking the tickets this afternoon.** — *Reservo los billetes esta tarde.* — gestion en agenda.
+10. **I'm booking the tickets this afternoon.** — *Reservo los billetes esta tarde.* — gestión en agenda.
 
 ## 4. Errores típicos de hispanohablantes
 

@@ -46,15 +46,15 @@
 
 1. «I don't have ___ time». a) some b) any c) many d) a lot
 2. «How ___ money do you need?» a) many b) much c) lot d) some
-3. «She has ___ friends». a) much b) many c) a lot of d) any
+3. «She has ___ friends». a) much b) a lot of c) many of d) any
 4. «Do you have ___ water?» a) some b) much c) many d) any
 5. «I don't have ___ brothers». a) some b) no c) any d) many no
 
 <details><summary>Respuestas</summary>
 
 A1. some · A2. any · A3. any · A4. some · A5. any
-B1. a lot of · B2. many · B3. much · B4. a lot of · B5. many
-C1. b · C2. b · C3. c · C4. d · C5. c
+B1. a lot of · B2. many · B3. much · B4. a lot of (también vale *many*) · B5. many
+C1. b · C2. b · C3. b · C4. d · C5. c
 
 </details>
 

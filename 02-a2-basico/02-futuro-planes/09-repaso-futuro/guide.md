@@ -48,7 +48,7 @@ Un párrafo de planes funciona con cuatro bloques:
 
 Ocho o diez frases bastan. El error típico no es la gramática: es escribir diez planes con la misma forma y sin ninguna posibilidad.
 
-Un plan *realistic* se divide en pasos (*steps*): así el *progress* se ve y el *challenge* deja de asustar. Alcanzar una meta (*achieve a goal*) depende del hábito, no de la idea.
+Un plan realista (*realistic*) se divide en pasos (*steps*): así se ve el progreso (*progress*) y el reto (*challenge*) deja de asustar. Alcanzar una meta (*achieve a goal*) depende del hábito, no de la idea.
 
 ### 2.4 Revisión en tres pasos
 

@@ -52,7 +52,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. mustn't · A2. should · A3. Could · A4. don't have to · A5. might
+A1. mustn't · A2. should · A3. Could · A4. don't have to · A5. might / may
 B1. Could I have the bill, please? · B2. You mustn't smoke in the room. · B3. Why don't we take the lift? · B4. Shall I help you with the luggage? · B5. You should rest.
 C1. b · C2. a · C3. c · C4. a · C5. a
 

@@ -72,7 +72,7 @@ En el transporte público necesitas tres palabras: **bus stop** (parada de bus),
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *How I get to the station?* · ✓ *How do I get to the station?* — pregunta con *do* y orden verbo-sujeto.
-2. ✗ *Go straight to the church.* · ✓ *Go straight on to the church.* — *straight on* es «todo recto».
+2. ✗ *Go all straight.* · ✓ *Go straight on.* — «todo recto» es *straight on*; *all straight* no existe.
 3. ✗ *It's in your left.* · ✓ *It's on your left.* — posición con *on*.
 4. ✗ *The bank is opposite of the station.* · ✓ *The bank is opposite the station.* — *opposite* no lleva *of*.
 5. ✗ *Is it far of here?* · ✓ *Is it far from here?* — distancia desde un punto con *from*.

@@ -67,7 +67,7 @@ C1. b · C2. b · C3. a · C4. b · C5. a
 5. *I have ___ free time this week.* — a) a little · b) a few · c) many · d) few
 6. *There is ___ traffic today, so the bus is late.* — a) too many · b) too much · c) enough · d) few
 7. *We don't have ___ milk for breakfast.* — a) some · b) many · c) enough · d) a few
-8. *___ of my friends have cars.* — a) Much · b) A little · c) Few · d) None
+8. *___ of my friends have cars.* — a) Much · b) A little · c) Little · d) None
 
 <details><summary>Respuestas y por qué</summary>
 

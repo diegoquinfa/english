@@ -28,11 +28,11 @@
 
 **A. Completa** con *much*, *a bit*, *the same as* o *different from*.
 
-1. This flat is ___ bigger than mine.
-2. The new teacher is ___ stricter than the old one.
-3. My job is ___ yours.
-4. My city is ___ yours.
-5. Her car is ___ older than mine.
+1. This flat is ___ bigger than mine. (diferencia grande)
+2. The new teacher is ___ stricter than the old one. (diferencia pequeña)
+3. My job is ___ yours. (idéntico)
+4. My city is ___ yours. (no se parecen)
+5. Her car is ___ older than mine. (diferencia grande)
 
 **B. Reescribe** sin repetir el sustantivo subrayado.
 

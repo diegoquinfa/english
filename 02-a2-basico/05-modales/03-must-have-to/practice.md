@@ -76,7 +76,7 @@ C1. a · C2. a · C3. b · C4. a · C5. b
 3. b) Does — *have to* en tercera persona pregunta con *does*.
 4. c) had to — *must* no tiene pasado.
 5. b) has to — obligación externa de la empresa, tercera persona.
-6. b) I have to clock in at nine. — la obligación viene de la empresa, no de uno mismo.
+6. b) I have to finish the report. — me lo pidió el jefe: obligación externa.
 7. c) have to — *do* + *have to*; *must* no usa *do*.
 8. d) She musts study. — *must* es invariable.
 

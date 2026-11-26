@@ -41,7 +41,7 @@
 1. The table is in the kitchen. (three)
 2. There is a bed in my bedroom. (two)
 3. The cupboard is next to the fridge. (cupboards)
-4. My flat has a small garden. (flats)
+4. The flat has a small garden. (flats)
 5. This house is old. (these houses)
 
 **C. Elige la opción correcta.**
@@ -55,7 +55,7 @@
 <details><summary>Respuestas</summary>
 
 A1. kitchen · A2. bedroom · A3. bathroom · A4. living room · A5. hall
-B1. The tables are in the kitchen. · B2. There are two beds in my bedroom. · B3. The cupboards are next to the fridge. · B4. My flats have a small garden. · B5. These houses are old.
+B1. The tables are in the kitchen. · B2. There are two beds in my bedroom. · B3. The cupboards are next to the fridge. · B4. The flats have a small garden. · B5. These houses are old.
 C1. b · C2. c · C3. c · C4. d · C5. a
 
 </details>

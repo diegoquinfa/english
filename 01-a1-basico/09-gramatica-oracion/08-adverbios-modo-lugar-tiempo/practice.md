@@ -53,7 +53,7 @@
 <details><summary>Respuestas</summary>
 
 A1. slowly · A2. happily · A3. carefully · A4. well · A5. fast
-B1. She speaks English quietly. · B2. He drove home carefully yesterday. · B3. She works hard every day. · B4. They arrived late last night. · B5. The children play happily in the garden.
+B1. She speaks English quietly. · B2. He drove carefully home yesterday (también vale *drove home carefully*: *home* es un adverbio de lugar corto). · B3. She works hard every day. · B4. They arrived late last night. · B5. The children play happily in the garden.
 C1. b · C2. b · C3. c · C4. b · C5. a
 
 </details>

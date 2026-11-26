@@ -53,7 +53,7 @@ También verás *opening hours* (horario), *gift shop* (tienda del museo) y *fre
 
 ### Contraste con el español
 
-«Yo también» es *Me too*, nunca *I also*. «¿Y tú?» es *How about you?*, no *And you?* a secas. «¿Cuánto cuesta?» necesita *does*: *How much does it cost?*, porque *cost* es un verbo pleno. Y el plural de *child* es *children*: *two children*, no *two childs*.
+«Yo también» es *Me too*, nunca *I also*. «¿Y tú?» es *How about you?*, más natural que *And you?*. «¿Cuánto cuesta?» necesita *does*: *How much does it cost?*, porque *cost* es un verbo pleno. Y el plural de *child* es *children*: *two children*, no *two childs*.
 
 ## 3. Ejemplos
 

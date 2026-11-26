@@ -63,7 +63,7 @@ El orden es *have/has* + sujeto + *got* + resto. En la respuesta corta se repite
 
 - **No hay traducción de got.** «Tengo un perro» es *I have got a dog* o *I have a dog*; *got* no añade nada que el español diga con una palabra.
 - **La pregunta no usa auxiliar.** «¿Tienes...?» no se traduce con *do*: *Have you got...?*
-- **Una sola posesión, dos estructuras.** Elige *have* o *have got* y mantenla en la misma frase: *I have a car* o *I've got a car*, pero no *I have got have*.
+- **Una sola estructura por frase.** *I have a car* o *I've got a car*, nunca mezcladas.
 - **El inglés americano cambia la pregunta.** *Do you have a pen?* es la forma normal en EE. UU.; *Have you got a pen?* es británica.
 
 ## 3. Ejemplos

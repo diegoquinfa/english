@@ -45,9 +45,9 @@
 **C. Elige la opción correcta.**
 
 1. «Look at those clouds! It ___.» a) will rain b) is going to rain c) goes to rain d) is raining
-2. «I ___ the soup, please.» a) 'll have b) going to have c) will to have d) am having
-3. «I think she ___.» a) will pass b) is going to pass c) wills pass d) going to pass
-4. «We ___ my parents at Christmas.» a) 'll visit b) going to visit c) will to visit d) are going to visit
+2. «I ___ the soup, please.» (decides ahora) a) 'll have b) going to have c) will to have d) am having
+3. «I think she ___.» a) will pass b) is go to pass c) wills pass d) going to pass
+4. «We ___ my parents at Christmas.» (plan) a) 'll visit b) going to visit c) will to visit d) are going to visit
 5. «Don't worry, I ___ you.» a) 'm going to help b) will to help c) 'll help d) am help
 
 <details><summary>Respuestas</summary>
@@ -62,7 +62,7 @@ C1. b · C2. a · C3. a · C4. d · C5. c
 
 1. *Look at those clouds! It ___.* — a) will rain · b) is going to rain · c) goes to rain · d) is raining
 2. *I ___ the soup, please.* (decides ahora) — a) 'll have · b) going to have · c) will to have · d) am having
-3. *I think she ___.* — a) will pass · b) is going to pass · c) wills pass · d) going to pass
+3. *I think she ___.* — a) will pass · b) is go to pass · c) wills pass · d) going to pass
 4. *We ___ my parents at Christmas.* (plan) — a) 'll visit · b) going to visit · c) will to visit · d) are going to visit
 5. *Don't worry, I ___ you.* — a) 'm going to help · b) will to help · c) 'll help · d) am help
 6. ¿Qué forma pide una prueba visible? — a) will · b) presente simple · c) going to · d) imperativo

@@ -63,7 +63,7 @@ C1. b · C2. b · C3. b · C4. b · C5. d
 1. «___ called me yesterday». — a) Her · b) Him · c) Me · d) She
 2. «I sent ___ an email». — a) he · b) him · c) his · d) she
 3. «This present is for ___». — a) she · b) he · c) her · d) hers
-4. «___ and I live here». — a) Me · b) My · c) Mine · d) I
+4. «My sister and ___ live here». — a) me · b) my · c) mine · d) I
 5. «Between you and ___, it's a secret». — a) I · b) me · c) my · d) we
 6. «I saw ___ at the market». — a) they · b) them · c) their · d) we
 7. «They work with ___». — a) us · b) we · c) our · d) I
@@ -74,7 +74,7 @@ C1. b · C2. b · C3. b · C4. b · C5. d
 1. d) She — hace la acción: sujeto.
 2. b) him — recibe el correo: objeto.
 3. c) her — detrás de preposición, objeto.
-4. d) I — sujeto coordinado, el nombre va primero.
+4. d) I — en un sujeto coordinado, el nombre va primero y el pronombre después: *My sister and I*.
 5. b) me — *between* pide objeto.
 6. b) them — detrás del verbo, objeto.
 7. a) us — detrás de preposición, objeto.

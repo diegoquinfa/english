@@ -28,9 +28,9 @@ Las tres son correctas. *I want* también se entiende, pero suena brusco en un r
 
 ### 2.2 Bebidas y cantidades
 
-Las bebidas incontables necesitan un recipiente o *some*: *a glass of water*, *a bottle of water*, *some water*. Con contables basta el artículo: *a coffee*, *a tea*, *two coffees*.
+Las bebidas suelen ser incontables: *water*, *coffee*, *tea*. Para una cantidad usa un recipiente: *a glass of water*, *a cup of tea*, *a bottle of water*. En un bar o restaurante también oirás *a coffee* o *a still water*: ahí el artículo significa «una ración» y es normal al pedir.
 
-El agua puede ser *still* (sin gas) o *sparkling* (con gas). Pide *a glass of sparkling water*, no *a sparkling water glass*.
+El agua puede ser *still* (sin gas) o *sparkling* (con gas). Con el tipo, el recipiente sigue yendo primero: *a glass of sparkling water*, nunca *a sparkling water glass*.
 
 ### 2.3 Confirmar el pedido
 
@@ -43,7 +43,7 @@ El camarero suele repetir para comprobar:
 
 ### Contraste con el español
 
-«Quiero» se traduce aquí con *I'll have* o *Can I have*, no con *I want*. «Un agua» no se dice *a water* en un restaurante formal: se dice *some water* o *a glass of water*. Y «para mí» es *For me, …*, una fórmula muy natural para pedir en grupo.
+«Quiero» se traduce aquí con *I'll have* o *Can I have*, no con *I want*. «Un agua» con tipo se pide como *a still water* o *a sparkling water*; sin tipo, lo seguro es *some water* o *a glass of water*. Y «para mí» es *For me, …*, una fórmula muy natural para pedir en grupo.
 
 ## 3. Ejemplos
 
@@ -61,10 +61,10 @@ El camarero suele repetir para comprobar:
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *I want the chicken.* · ✓ *I'll have the chicken, please.* — *I want* suena brusco.
-2. ✗ *I want a water.* · ✓ *Can I have some water?* — *water* es incontable.
+2. ✗ *Can I have a bottle from water?* · ✓ *Can I have a bottle of water, please?* — la preposición del recipiente es *of*, no *from*.
 3. ✗ *For me the fish, please I.* · ✓ *For me, the fish, please.* — *please* no lleva pronombre detrás.
 4. ✗ *I take the soup.* · ✓ *I'll have the soup.* — «tomar» al pedir es *have*.
-5. ✗ *I'd like a sparkling water glass.* · ✓ *I'd like a glass of sparkling water.* — recipiente + *of* + bebida.
+5. ✗ *Two starters and two main course.* · ✓ *Two starters and two mains.* — *main* se pluraliza como *mains*.
 
 ## 5. Vocabulario y expresiones
 

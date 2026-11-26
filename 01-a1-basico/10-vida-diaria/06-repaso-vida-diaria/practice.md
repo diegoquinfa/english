@@ -44,7 +44,7 @@
 
 1. *First I ___ and have a shower.* a) get up b) gets up c) getting up d) get ups
 2. *She ___ the bed every morning.* a) do b) does c) makes d) make
-3. *At the weekend I ___.* a) get up early b) work at nine c) have to work d) have a lie-in
+3. «Quedarme en la cama hasta tarde» se dice… a) get up early b) work at nine c) have to work d) have a lie-in
 4. *I ___ be at work at nine.* a) have b) have to c) has to d) must to
 5. *After that I ___ the washing-up.* a) make b) take c) do d) set
 

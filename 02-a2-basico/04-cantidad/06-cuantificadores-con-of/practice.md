@@ -31,7 +31,7 @@
 1. ___ people like holidays.
 2. ___ the class was absent yesterday.
 3. ___ my brothers are older than me.
-4. ___ my friends like football, but not all of them.
+4. ___ my friends like football, so I always watch alone.
 5. ___ students have a phone.
 
 **B. Transforma** el grupo en pronombre. Usa *them*.

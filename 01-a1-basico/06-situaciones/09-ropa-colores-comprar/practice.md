@@ -62,7 +62,7 @@ C1. a · C2. b · C3. a · C4. c · C5. a
 
 1. «¿Tienes esto en talla mediana?» — a) Do you have this on a medium? · b) Do you have this in a medium? · c) Do you have this at a medium? · d) Do you have this for a medium?
 2. «¿Puedo probármelo?» — a) Can I try on it? · b) Can I try it? · c) Can I try it on? · d) Can I try on?
-3. *That jacket ___ you. The colour is perfect.* — a) fits · b) matches · c) sizes · d) suits
+3. *You look great in that jacket. The colour really ___ you.* — a) fits · b) matches · c) sizes · d) suits
 4. «¿Dónde están los probadores?» — a) Where are the fitting rooms? · b) Where is the test room? · c) Where are the trying rooms? · d) Where is the dress room?
 5. *I like the black shoes. I'll take ___.* — a) the black one · b) the ones black · c) the black ones · d) black ones
 6. *Tight* significa… — a) ajustado · b) holgado · c) largo · d) barato
@@ -73,7 +73,7 @@ C1. a · C2. b · C3. a · C4. c · C5. a
 
 1. b) Do you have this in a medium? — la talla se pide con *in*.
 2. c) Can I try it on? — el pronombre va entre *try* y *on*.
-3. d) suits — el color y el estilo van con *suit*.
+3. d) suits — el color y el estilo van con *suit*; *fit* es la talla.
 4. a) Where are the fitting rooms? — «probador» es *fitting room*.
 5. c) the black ones — *shoes* es plural, así que *ones*.
 6. a) ajustado — *loose* es lo contrario.

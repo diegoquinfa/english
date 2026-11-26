@@ -29,9 +29,9 @@
 **A. Completa** con *Would you like* o *Do you like*.
 
 1. ___ a coffee?
-2. ___ coffee?
+2. ___ coffee? (en general)
 3. ___ to sit down?
-4. ___ Italian food?
+4. ___ Italian food? (en general)
 5. ___ some dessert?
 
 **B. Responde** a cada oferta con la fórmula adecuada.
@@ -45,7 +45,7 @@
 **C. Elige la opción correcta.**
 
 1. «___ you like a table for two?» a) Would b) Do c) Are d) Have
-2. «___ you like Italian food?» a) Would b) Do c) Are d) Have
+2. «___ you like Italian food?» (en general) a) Would b) Do c) Are d) Have
 3. «I'd like ___ the menu.» a) see b) to see c) seeing d) saw
 4. Respuesta a *Would you like some tea?* a) Yes, I do. b) Yes, I like. c) Yes, please. d) Yes, I would like.
 5. «Would you like ___ help you?» a) me to b) me c) that I d) I to
@@ -61,7 +61,7 @@ C1. a · C2. b · C3. b · C4. c · C5. a
 ## 7. Autoevaluación
 
 1. *___ you like a coffee?* — a) Would · b) Do · c) Are · d) Have
-2. *___ you like coffee?* — a) Would · b) Do · c) Are · d) Have
+2. *___ you like coffee?* (en general) — a) Would · b) Do · c) Are · d) Have
 3. *I'd like ___ the menu.* — a) to see · b) see · c) seeing · d) saw
 4. Respuesta a *Would you like some tea?* — a) Yes, I do. · b) Yes, I like. · c) Yes, please. · d) Yes, I would.
 5. *Would you like ___ help you?* — a) me to · b) me · c) that I · d) I to

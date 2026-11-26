@@ -44,7 +44,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «I have ___ free time this week.» a) many b) a lot of c) much d) a lot
+1. «I have ___ free time this week.» a) many b) a lot of c) much of d) a lot
 2. «___ people are waiting outside.» a) Much b) Many of c) A lot of d) A lot
 3. «This film is ___ better than the first.» a) much b) very c) many d) a lot of
 4. «I like this song very ___.» a) a lot b) much c) many d) lot
@@ -60,7 +60,7 @@ C1. b · C2. c · C3. a · C4. b · C5. a
 
 ## 7. Autoevaluación
 
-1. *I have ___ free time this week.* — a) many · b) much · c) a lot of · d) a lot
+1. *I have ___ free time this week.* — a) many · b) much of · c) a lot of · d) a lot
 2. *She doesn't have ___ friends in Madrid.* — a) much · b) many · c) a lot of · d) a lot
 3. *There is ___ noise in the street.* — a) many · b) a lot · c) much · d) a lot of
 4. *A lot of people ___ waiting outside.* — a) is · b) are · c) was · d) be

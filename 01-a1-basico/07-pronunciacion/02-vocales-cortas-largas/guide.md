@@ -22,9 +22,10 @@ En inglés la duración de una vocal cambia el significado: *ship* no es *sheep*
 |---|---|---|
 | ship /ʃɪp/ | sheep /ʃiːp/ | barco / oveja |
 | full /fʊl/ | fool /fuːl/ | lleno / tonto |
-| bed /bed/ | bad /bæd/ | cama / malo |
 
-La vocal corta se escribe sin ː; la larga lleva ː. Ese símbolo es la única pista escrita fiable.
+La vocal corta se escribe sin ː; la larga lleva ː. Ese símbolo es la única pista escrita fiable: *ship /ʃɪp/* frente a *sheep /ʃiːp/*.
+
+El tercer par, *bed /bed/* y *bad /bæd/*, no se distingue por duración sino por apertura de la mandíbula; lo tienes en 2.4.
 
 ### 2.2 /iː/ y /ɪ/
 

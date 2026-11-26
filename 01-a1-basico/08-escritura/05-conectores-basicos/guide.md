@@ -35,7 +35,7 @@ Cuando une dos oraciones completas, lleva coma delante. La segunda parte necesit
 - *because* introduce la causa: *I walk to work because the office is near.*
 - *so* introduce la consecuencia: *The office is near, so I walk to work.*
 
-No se usan juntos: ✗ *Because it is near, so I walk.* Elige uno. La coma va delante de *so*, no delante de *because* cuando va en medio.
+No se usan juntos: ✗ *Because it is near, so I walk.* Elige uno. La coma va delante de *so*; delante de *because* es opcional.
 
 ### 2.4 Ordenar y ejemplificar
 
@@ -78,7 +78,7 @@ Seis conectores en cinco oraciones: *first* y *finally* ordenan, *because* expli
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *I like tea. Also I like coffee.* · ✓ *I like tea. I also like coffee.* — *also* va dentro de la oración.
-2. ✗ *I am tired, because I work a lot.* · ✓ *I am tired because I work a lot.* — sin coma delante de *because* al final.
+2. ✗ *I am tired because of I work a lot.* · ✓ *I am tired because I work a lot.* — *because of* pide un sustantivo, no una oración.
 3. ✗ *Because it is raining, so I take the bus.* · ✓ *Because it is raining, I take the bus.* — *because* y *so* no van juntos.
 4. ✗ *The flat is small but is comfortable.* · ✓ *The flat is small, but it is comfortable.* — *but* necesita sujeto detrás.
 5. ✗ *First I wake up, after I have breakfast.* · ✓ *First I wake up. After that, I have breakfast.* — *after* solo no significa «después».

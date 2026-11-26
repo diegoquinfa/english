@@ -45,7 +45,7 @@
 **C. Elige la opción correcta.**
 
 1. «___ I take this medicine?» a) Should b) Do c) Am d) Have
-2. «You ___ to apologise.» a) should b) shouldn't c) shouldn't to d) don't should
+2. «You ___ apologise.» a) shoulds b) shouldn't c) shouldn't to d) don't should
 3. «She ___ study more.» a) should b) should to c) shoulds d) is should
 4. ¿Cuál pide consejo? a) You should go. b) He should go. c) Should I go? d) I should go.
 5. «___ you should talk to her.» a) Perhaps b) Never c) Must d) Do

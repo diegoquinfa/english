@@ -53,7 +53,7 @@
 <details><summary>Respuestas</summary>
 
 A1. C · A2. U · A3. C · A4. U · A5. C
-B1. some advice · B2. a new table · B3. a glass of water · B4. some information · B5. a piece of bread
+B1. some advice · B2. a new table · B3. a glass of water · B4. some information · B5. a piece of bread (también vale *some bread*)
 C1. b · C2. c · C3. c · C4. b · C5. b
 
 </details>
@@ -67,7 +67,7 @@ C1. b · C2. c · C3. c · C4. b · C5. b
 5. «My luggage ___ in the car». — a) are · b) is · c) were · d) have
 6. ¿Cuál es contable? — a) information · b) furniture · c) job · d) work
 7. «I need a ___ of information». — a) glass · b) loaf · c) cup · d) piece
-8. «There is a lot of ___ here». — a) furnitures · b) chairs · c) furniture · d) informations
+8. «There isn't much ___ in the room». — a) furnitures · b) chairs · c) furniture · d) informations
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -78,7 +78,7 @@ C1. b · C2. c · C3. c · C4. b · C5. b
 5. b) is — *luggage* es incontable.
 6. c) job — el empleo se cuenta; *work*, la tarea, no.
 7. d) piece — *a piece of information* es la unidad correcta.
-8. c) furniture — incontable y sin *-s*.
+8. c) furniture — incontable, sin *-s*, y *much* exige singular.
 
 </details>
 
