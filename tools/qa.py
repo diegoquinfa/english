@@ -189,6 +189,8 @@ def structural(m):
                 p.append(("!!", f"lesson.html sin {needle}"))
         if m["quizzes"] < 8:
             p.append(("!!", f"lesson.html con {m['quizzes']}/8 quizzes"))
+        if "**" in strip_html(m["lesson"]) or re.search(r"(?<!\*)\*[A-Za-zÁÉÍÓÚáéíóúÑñ]", strip_html(m["lesson"])):
+            p.append(("!!", "lesson.html conserva asteriscos de Markdown sin convertir"))
         if m["correct"] != m["quizzes"]:
             p.append(("!!", f"{m['correct']} data-correct para {m['quizzes']} quizzes"))
     return p
