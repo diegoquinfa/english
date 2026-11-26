@@ -21,47 +21,44 @@ El TOEFL Reading no te pide entender el texto entero: te pide localizar la frase
 
 | Tarea | Qué ves | Qué haces |
 |---|---|---|
-| Complete the Words | párrafo de 70–100 palabras; falta la segunda mitad de una de cada dos palabras; 10 huecos | leer la oración completa y completar con gramática y colocación |
-| Read in Daily Life | texto real de 15–150 palabras (menú, correo, aviso); 2–3 preguntas | identificar el tipo de texto y su propósito; buscar el dato |
-| Read an Academic Passage | pasaje de ~200 palabras; 5 preguntas | leer la pregunta, localizar la evidencia y comparar el parafraseo |
+| Complete the Words | 70–100 palabras; falta la mitad de una de cada dos palabras; 10 huecos | completar con gramática y colocación |
+| Read in Daily Life | 15–150 palabras reales (menú, correo, aviso); 2–3 preguntas | identificar el propósito y buscar el dato |
+| Read an Academic Passage | ~200 palabras; 5 preguntas | localizar la evidencia y comparar el parafraseo |
 
-La sección tiene 50 preguntas y unos 30 minutos. Es adaptativa: el primer módulo decide la dificultad del segundo, así que no pierdas tiempo en preguntas que no sabes.
+Son 50 preguntas en unos 30 minutos. La sección es adaptativa: el primer módulo fija la dificultad del segundo.
 
 ### 2.2 La regla de la evidencia
 
-Cada respuesta tiene una frase en el texto. Búscala antes de mirar las opciones. Después elige la opción que dice lo mismo con otras palabras: eso es un **parafraseo**. Si dos opciones parecen ciertas, una no está en el texto. En *Read in Daily Life* haz *scan* (busca un dato concreto) y no *skim* (lee por encima) cuando la pregunta pide un detalle.
+Cada respuesta tiene una frase en el texto. Búscala antes de mirar las opciones y elige la que dice lo mismo con otras palabras: un **parafraseo**. Si dos opciones parecen ciertas, una no está en el texto. En *Read in Daily Life*, haz *scan* para un dato y no *skim*.
 
-### 2.3 Las cinco preguntas del pasaje académico
+### 2.3 Las cinco preguntas del pasaje
 
 | Tipo | Cómo empieza | Qué buscas |
 |---|---|---|
 | factual | According to the passage… | un dato explícito |
 | vocabulary | The word X is closest in meaning to… | el sentido en contexto |
 | inference | It can be inferred that… | una conclusión obligatoria |
-| relationship | Why does the author mention X? | la función de un ejemplo |
+| relationship | Why does the author mention X? | la función del ejemplo |
 | purpose | What is the purpose of paragraph 2? | la función del párrafo |
 
-Las preguntas factuales suelen seguir el orden del texto. Las de propósito general pueden mirar todo el pasaje.
+Las factuales siguen el orden del texto; las de propósito miran todo el pasaje.
 
 ### 2.4 Un ejemplo resuelto
 
-Lee este fragmento:
+> Some desert plants open their pores only at night. By doing so, they lose less water. The trade-off is slower growth.
 
-> Some desert plants open their pores only at night. By doing so, they lose less water to the hot daytime air. The trade-off is slower growth, because carbon dioxide enters more slowly.
+*According to the passage, why do some desert plants open their pores at night?*
 
-Pregunta: *According to the passage, why do some desert plants open their pores at night?*
+1. Tipo: factual.
+2. Localiza *open their pores only at night*.
+3. La consecuencia es *they lose less water*.
+4. *to reduce water loss* parafrasea esa frase.
 
-1. Lee el enunciado y detecta el tipo: factual.
-2. Localiza la frase: *open their pores only at night*.
-3. Lee la consecuencia: *they lose less water*.
-4. Compara: la opción *to reduce water loss* parafrasea la evidencia.
-5. Descarta: *to grow faster* contradice *slower growth*; las otras dos no aparecen.
-
-Respuesta: *to reduce water loss*. El **distractor** típico repite palabras del texto pero cambia la relación.
+Respuesta: *to reduce water loss*. El **distractor** repite palabras y cambia la relación.
 
 ### Contraste con el español
 
-*True* aquí significa "sostenido por el texto", no "verdadero en el mundo": no juzgues con tu experiencia. *Closest in meaning* no es "sinónimo exacto", sino la palabra que encaja en ese contexto. Y el español niega dos veces (*no dice nada*), mientras el inglés marca la negación una sola vez: por eso *NOT* y *EXCEPT* se escapan con facilidad.
+*True* significa "sostenido por el texto", no "verdadero en el mundo". *Closest in meaning* no es un sinónimo exacto, sino la palabra que encaja en contexto. Y como el español niega dos veces (*no dice nada*) y el inglés una sola, lee dos veces las preguntas con *NOT* o *EXCEPT*.
 
 ## 3. Ejemplos
 
@@ -88,18 +85,18 @@ Respuesta: *to reduce water loss*. El **distractor** típico repite palabras del
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
-| passage | /ˈpæsɪdʒ/ | pasaje, texto | la unidad de lectura. |
-| paraphrase | /ˈpærəfreɪz/ | parafrasear | decir lo mismo con otras palabras. |
-| evidence | /ˈevɪdəns/ | evidencia | la frase que sostiene la respuesta. |
-| inference | /ˈɪnfərəns/ | inferencia | conclusión que el texto obliga a sacar. |
-| purpose | /ˈpɜːpəs/ | propósito | para qué sirve el texto o el párrafo. |
-| context | /ˈkɒntekst/ | contexto | las palabras alrededor. |
+| passage | /ˈpæsɪdʒ/ | pasaje, texto | unidad de lectura. |
+| paraphrase | /ˈpærəfreɪz/ | parafrasear | decir lo mismo de otra forma. |
+| evidence | /ˈevɪdəns/ | evidencia | frase que sostiene la respuesta. |
+| inference | /ˈɪnfərəns/ | inferencia | conclusión que el texto obliga. |
+| purpose | /ˈpɜːpəs/ | propósito | para qué sirve. |
+| context | /ˈkɒntekst/ | contexto | palabras alrededor. |
 | distractor | /dɪˈstræktə/ | opción trampa | parece correcta y no lo es. |
 | scan | /skæn/ | buscar un dato | lectura rápida y selectiva. |
 | skim | /skɪm/ | leer por encima | lectura rápida y general. |
-| stem | /stem/ | enunciado | la pregunta antes de las opciones. |
-| wording | /ˈwɜːdɪŋ/ | redacción | cómo está formulada una opción. |
-| option | /ˈɒpʃn/ | opción | cada respuesta posible. |
+| stem | /stem/ | enunciado | la pregunta. |
+| wording | /ˈwɜːdɪŋ/ | redacción | cómo está formulada. |
+| option | /ˈɒpʃn/ | opción | respuesta posible. |
 
 ## Fuentes
 

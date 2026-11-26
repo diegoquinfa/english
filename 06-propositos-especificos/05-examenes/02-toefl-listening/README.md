@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Preparación de exámenes: TOEFL e IELTS
 - **Clase:** 2 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** tomar notas y elegir la respuesta.
 

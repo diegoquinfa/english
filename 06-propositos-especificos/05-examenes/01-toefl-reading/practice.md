@@ -61,14 +61,14 @@ C1. b · C2. c · C3. d · C4. b · C5. c
 
 ## 7. Autoevaluación
 
-1. ¿Cuántas preguntas tiene el TOEFL Reading? — a) 20 · b) 30 · c) 50 · d) 60
-2. ¿Qué tarea pide completar letras? — a) Read in Daily Life · b) Complete the Words · c) Academic Passage · d) Build a Sentence
-3. ¿Qué haces primero ante una pregunta? — a) leer el pasaje entero · b) traducir palabra por palabra · c) localizar la evidencia · d) elegir la opción más larga
-4. "Closest in meaning" pide — a) un sinónimo exacto · b) el sentido en contexto · c) la idea principal · d) la función del párrafo
-5. "EXCEPT" indica que buscas — a) la opción verdadera · b) el propósito · c) una inferencia · d) la opción que no aparece
-6. La respuesta correcta suele — a) parafrasear la evidencia · b) repetir el texto · c) ser la más larga · d) usar palabras nuevas del tema
+1. ¿Cuántas preguntas tiene el Reading? — a) 20 · b) 30 · c) 50 · d) 60
+2. ¿Qué tarea pide completar letras? — a) Daily Life · b) Complete the Words · c) Academic Passage · d) Build a Sentence
+3. ¿Qué haces primero ante una pregunta? — a) leer todo · b) traducir todo · c) buscar evidencia · d) elegir la más larga
+4. "Closest in meaning" pide — a) un sinónimo · b) el contexto · c) la idea principal · d) la función
+5. "EXCEPT" indica que buscas — a) la verdadera · b) el propósito · c) una inferencia · d) la que falta
+6. La respuesta correcta suele — a) parafrasear la evidencia · b) repetir el texto · c) ser la más larga · d) usar palabras nuevas
 7. "Why does the author mention X?" pregunta por — a) un dato · b) un sinónimo · c) una relación · d) una cifra
-8. Si no sabes una palabra en *Complete the Words* — a) dejas el hueco · b) escribes cualquier letra · c) usas gramática y ortografía · d) copias del texto
+8. Si no sabes una palabra en *Complete the Words* — a) dejas el hueco · b) escribes letras · c) usas gramática · d) copias el texto
 
 <details><summary>Respuestas y por qué</summary>
 
