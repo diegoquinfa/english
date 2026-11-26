@@ -81,7 +81,7 @@ El español dice "la función recibe y devuelve"; el inglés técnico prefiere *
 |---|---|---|---|
 | dot | /dɒt/ | punto | separa propiedades. |
 | slash | /slæʃ/ | barra | rutas y divisiones. |
-| underscore | /ˈʌndəskɔː/ | guion bajo | snake_case. |
+| underscore | /ˌʌndəˈskɔː/ | guion bajo | snake_case. |
 | hyphen | /ˈhaɪfn/ | guion | palabras compuestas y flags. |
 | arrow | /ˈærəʊ/ | flecha | `->` y `=>`. |
 | bracket | /ˈbrækɪt/ | corchete | índices de listas. |

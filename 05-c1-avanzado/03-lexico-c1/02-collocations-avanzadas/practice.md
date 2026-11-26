@@ -63,7 +63,7 @@ C1. c · C2. b · C3. b · C4. c · C5. d
 
 1. «We must ___ a balance between cost and quality.» — a) make · b) do · c) strike · d) take
 2. «The scandal ___ serious damage on the brand.» — a) made · b) inflicted · c) did · d) caused
-3. ¿Qué adverbio acompaña a *concerned*? — a) highly · b) utterly · c) severely · d) deeply
+3. ¿Qué adverbio selecciona emociones y creencias? — a) highly · b) utterly · c) severely · d) deeply
 4. «The plan met ___ fierce resistance.» — a) with · b) to · c) at · d) for
 5. «a ___ omission» (error visible) — a) shining · b) glaring · c) bright · d) glowing
 6. «Their argument rests ___ a false premise.» — a) in · b) at · c) on · d) with

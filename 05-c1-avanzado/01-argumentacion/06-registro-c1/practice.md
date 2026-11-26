@@ -55,14 +55,14 @@
 
 A1. Use the form to start the process. · A2. The measures were introduced before the audit. · A3. We need to check the data to reach a conclusion. · A4. The report mentioned above is attached. · A5. We must consider that costs have risen.
 B1. The company will reduce operating costs by 10% this quarter. · B2. The measures were introduced before the audit. · B3. We are looking at a 10% cut in operating costs. · B4. You need to use the data to reach a conclusion. · B5. Please find the report attached.
-C1. c · C2. b · C3. b · C4. c · C5. b
+C1. c · C2. b · C3. b · C4. c · C5. b (*One* es gramatical, pero arcaico: la guía pide *Researchers*)
 
 </details>
 
 ## 7. Autoevaluación
 
 1. ¿Qué decide el eje de tecnicidad? — a) la distancia con el lector · b) cuánto sabe el lector · c) la autoridad del autor · d) la longitud
-2. «___ the report attached.» — a) Please kindly find · b) Please find · c) Please find herewith · d) Kindly find
+2. «___ the report attached.» — a) Please kindly find · b) Please find · c) Please find herewith · d) Please to find
 3. «This paper ___ that costs matter.» — a) is gonna argue · b) gonna argue · c) argues · d) argues on
 4. ¿Qué palabra es un latinismo innecesario? — a) start · b) use · c) utilise · d) cut
 5. ¿Qué falla en *We gotta address the aforementioned issue*? — a) el tiempo verbal · b) la mezcla de registros · c) la puntuación · d) el orden de palabras

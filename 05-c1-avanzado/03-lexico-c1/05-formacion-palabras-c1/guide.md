@@ -32,7 +32,7 @@ El inglés no admite un derivado regular si otro término ocupa ese significado.
 
 La **mezcla** funde principio y final: *iPod* + *broadcast* = *podcast*. El **acortamiento** corta: *advertisement* → *ad*. La **retroformación** quita un sufijo que parecía derivativo: *editor* → *edit*, *surveillance* → *surveil*.
 
-### 2.3 Sufijos productivos y combinancias
+### 2.3 Sufijos productivos y sus combinaciones
 
 Algunos elementos se pegan a casi todo y crean series: *-gate* (escándalo político), *-flation* (variedad de inflación), *-ish* (aproximación: *longish*, *childish*), *-proof* (resistente: *waterproof*), *-free* (sin: *sugar-free*). Son productivos porque el hablante los reconoce al instante; por eso el periodismo los explota y abusa de ellos.
 

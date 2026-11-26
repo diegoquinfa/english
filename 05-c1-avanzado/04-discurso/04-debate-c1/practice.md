@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «The ___ is on those who propose the change.» — a) burden · b) weight · c) charge · d) duty
-2. «Even ___ the fee falls, the poorest still pay most.» — a) so · b) though · c) if · d) when
+2. «Even ___ the fee were to fall, the poorest would still pay most.» — a) so · b) though · c) if · d) when
 3. «Correlation is not ___.» — a) causation · b) casualty · c) casual · d) caution
 4. ¿Qué prueba pesa más? — a) un caso aislado · b) una revisión por pares · c) un tuit viral · d) una anécdota
 5. «A delay is reversible; a bankruptcy is not» es un argumento de… — a) peso · b) autoridad · c) emoción · d) definición

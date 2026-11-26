@@ -61,7 +61,7 @@ C1. b · C2. a · C3. a · C4. b · C5. b
 
 ## 7. Autoevaluación
 
-1. «All staff ___ report a suspected incident within one hour.» — a) will · b) should · c) must · d) may
+1. «All staff ___ report a suspected incident within one hour.» — a) will · b) would · c) must · d) may
 2. Una política dice… — a) qué reglas y responsabilidades hay · b) los pasos ordenados · c) el historial de cambios · d) los logs del servidor
 3. «Contractors ___ store customer data on personal devices.» — a) must · b) may · c) should · d) must not
 4. «Only the asset owner ___ approve access.» — a) must · b) may · c) should · d) will

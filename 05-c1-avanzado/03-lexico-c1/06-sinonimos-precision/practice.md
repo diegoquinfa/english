@@ -67,7 +67,7 @@ C1. b · C2. b · C3. a · C4. b · C5. a
 4. «Notorious» connota… — a) fama positiva · b) riqueza · c) antigüedad · d) mala fama
 5. «I ___ that he is lying.» (sospecho) — a) doubt · b) wonder · c) suspect · d) deny
 6. ¿Qué distingue *cheap* de *inexpensive*? — a) la connotación · b) la denotación · c) el tiempo · d) las sílabas
-7. «The hotel is ___ but clean.» — a) cheap · b) inexpensive · c) mean · d) poor
+7. «The hotel is ___.» (precio bajo, sin crítica de calidad) — a) cheap · b) inexpensive · c) mean · d) poor
 8. «Rob» toma como objeto… — a) la cosa · b) el dinero · c) la persona o el lugar · d) el tiempo
 
 <details><summary>Respuestas y por qué</summary>

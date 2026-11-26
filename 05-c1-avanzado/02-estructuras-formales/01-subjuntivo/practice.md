@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «It is essential that the report ___ by Friday.» — a) is submitted · b) be submitted · c) will be submitted · d) submits
-2. «They insisted that he ___ the decision alone.» — a) makes · b) make · c) made · d) is making
+2. «They insisted that he not ___ the decision alone.» — a) makes · b) make · c) made · d) making
 3. «It is necessary that she ___ informed before the meeting.» — a) not be · b) doesn't be · c) isn't · d) not is
 4. «The requirement that each candidate ___ a test is new.» — a) takes · b) will take · c) take · d) took
 5. «It is possible that the train ___ late.» — a) be · b) will be · c) is being · d) were
@@ -62,9 +62,9 @@ C1. b · C2. b · C3. a · C4. c · C5. b
 ## 7. Autoevaluación
 
 1. ¿Qué forma verbal pide *it is essential that* en escritura formal? — a) presente con -s · b) forma base · c) pasado simple · d) infinitivo con to
-2. «The panel insisted that the file ___ deleted.» — a) is · b) was · c) be · d) will be
+2. «The panel requested that the file ___ deleted.» — a) is · b) was · c) be · d) will be
 3. ¿Cuál es la negación correcta? — a) that he not attend · b) that he doesn't attend · c) that he not attends · d) that he don't attend
-4. «It is advisable that every guest ___ a badge.» — a) wears · b) wore · c) wear · d) is wearing
+4. «It is advisable that every guest ___ a badge.» — a) wearing · b) wore · c) wear · d) is wearing
 5. ¿Qué verbo NO rige subjuntivo en inglés? — a) demand · b) require · c) hope · d) insist
 6. «They demanded that she ___ the room at once.» — a) leaves · b) leave · c) left · d) will leave
 7. ¿Qué alternativa británica sustituye a la forma base? — a) should + infinitivo · b) would + infinitivo · c) can + infinitivo · d) must + infinitivo

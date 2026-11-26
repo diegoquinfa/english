@@ -55,7 +55,7 @@
 
 A1. remediate · A2. mitigate · A3. least privilege · A4. residual risk · A5. Harden
 B1. We recommend implementing MFA. · B2. I suggest rotating the keys. · B3. Consider disabling the old portal. · B4. We recommend segmenting the network. · B5. I suggest reviewing access monthly.
-C1. b · C2. a · C3. c · C4. a · C5. c
+C1. b · C2. a · C3. c · C4. b · C5. c
 
 </details>
 

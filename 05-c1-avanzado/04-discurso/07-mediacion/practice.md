@@ -49,7 +49,7 @@
 2. «What that ___ for us is two extra weeks.» — a) says · b) tells · c) speaks · d) means
 3. «If I understand you ___, you need the data.» — a) correct · b) right · c) correctly · d) well
 4. «That is my ___, not her words.» — a) interpretation · b) interpret · c) interpreting · d) interpreter
-5. «A deductible, ___ is the amount you pay first.» — a) what · b) which · c) that · d) who
+5. «A deductible, ___ is, the amount you pay first.» — a) what · b) which · c) that · d) who
 
 <details><summary>Respuestas</summary>
 

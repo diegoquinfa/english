@@ -37,7 +37,7 @@
 
 **B. Corrige la puntuación de cada frase.**
 
-1. The pilot was short and uptake was low.
+1. The pilot was short, uptake was low.
 2. The scheme was cheap. However it was slow.
 3. Two things matter, cost and time.
 4. The report covers several areas, including: costs.

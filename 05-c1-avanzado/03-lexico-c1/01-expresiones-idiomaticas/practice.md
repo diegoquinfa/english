@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. ¿Qué idiom es evaluativo y neutro? — a) raining cats and dogs · b) on the whole · c) take the piss · d) a shot in the arm
-2. «There's a ___ between confidence and arrogance.» — a) fine line · b) grey area · c) wake-up call · d) double edge
+2. «There's a ___ between confidence and arrogance; cross it and you sound contemptuous.» — a) fine line · b) grey area · c) wake-up call · d) double edge
 3. «We all need to ___ .» — a) pull together · b) pull up · c) pull off · d) pull through
 4. ¿Cuál de estos idioms es vulgar? — a) in the long run · b) take the piss · c) to be fair · d) a grey area
 5. «The mistake was ___ for the whole team.» — a) a wake-up call · b) a fine line · c) a grey area · d) a double-edged sword

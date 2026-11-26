@@ -71,7 +71,7 @@ El español también tiene slang por países y generaciones: «guay» o «molar�
 2. ✗ *She ghosted to him.* · ✓ **She ghosted him.** — *ghost* es transitivo, sin preposición.
 3. ✗ *The report identifies several dodgy practices.* · ✓ **The report identifies several dubious practices.** — el informe pide el término formal.
 4. ✗ *I'm salted about the result.* · ✓ **I'm salty about the result.** — la forma fija es *salty*.
-5. ✗ *He is my mate from the work.* · ✓ **He's a mate from work.** — *mate* no lleva posesivo doble; *work* va sin artículo.
+5. ✗ *He is my mate from the work.* · ✓ **He's my mate from work.** — *work* va sin artículo cuando significa «el trabajo».
 
 ## 5. Vocabulario y expresiones
 

@@ -45,7 +45,7 @@
 
 **C. Elige la opción correcta.**
 
-1. ¿Qué par es un doblete latino/germánico? — a) start/begin · b) commence/start · c) begin/commence · d) start/start
+1. ¿Qué par coloca primero la forma latina? — a) start/begin · b) commence/start · c) begin/commence · d) start/start
 2. «Childlike» connota… — a) inmadurez · b) inocencia positiva · c) enfermedad · d) vejez
 3. ¿Qué palabra es un acortamiento? — a) ad · b) podcast · c) Brexit · d) edit
 4. ¿Qué prefijo niega *possible*? — a) un- · b) in- · c) im- · d) dis-
@@ -67,7 +67,7 @@ C1. b · C2. b · C3. a · C4. c · C5. a
 4. *To surveil* viene de *surveillance* por… — a) retroformación · b) mezcla · c) composición · d) conversión
 5. *Future-proof* significa… — a) ya anticuado · b) preparado para el futuro · c) libre de todo riesgo · d) arruinado sin remedio
 6. ¿Qué doblete es más formal? — a) start · b) get · c) commence · d) help
-7. «Shrinkflation» combina… — a) tamaño y calidad · b) inflación y empleo · c) ahorro y deuda · d) reducción y precios
+7. «Shrinkflation» combina… — a) tamaño y calidad · b) inflación y empleo · c) ahorro y deuda · d) reducción del tamaño e inflación
 8. ¿Qué compuesto está bien escrito? — a) a self-employed worker · b) a self employed worker · c) a selfemployed worker · d) a self-employed-worker
 
 <details><summary>Respuestas y por qué</summary>

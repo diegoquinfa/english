@@ -30,7 +30,7 @@
 **A. Completa con el término adecuado.**
 
 1. I'm absolutely ___ after the night shift. (agotado)
-2. That website looks a bit ___. (poco fiable)
+2. That website looks a bit ___. (poco fiable, británico)
 3. She ___ him after two dates. (dejó de responder)
 4. He's been ___ his new phone all week. (presumiendo)
 5. It cost me twenty ___. (libras)

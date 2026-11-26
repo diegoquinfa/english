@@ -13,13 +13,13 @@
 
 ## 0. Diagnóstico: ¿ya lo sabes?
 
-1. ¿Qué elemento puede omitir el inglés que el español omite siempre?
+1. ¿Qué elemento necesita siempre el inglés aunque el español lo omita?
 2. ¿Qué diferencia hay entre *I think so* y *I think yes*?
 3. ¿Cuándo se puede reducir una cláusula a *when* + participio?
 
 <details><summary>Respuestas del diagnóstico</summary>
 
-1. El predicado repetido. El sujeto, en cambio, el inglés no lo omite.
+1. El sujeto. Lo que el inglés sí omite es el predicado repetido.
 2. *I think so* es la forma correcta; *I think yes* no existe en inglés estándar.
 3. Cuando el sujeto de las dos partes es el mismo y la pasiva deja claro quién actúa.
 
@@ -61,7 +61,7 @@ C1. b · C2. c · C3. b · C4. b · C5. c
 
 ## 7. Autoevaluación
 
-1. ¿Qué omite el inglés que el español omite siempre? — a) el sujeto · b) el objeto · c) el verbo · d) el artículo
+1. ¿Qué elemento necesita siempre el inglés aunque el español lo omita? — a) el sujeto · b) el objeto · c) el verbo · d) el artículo
 2. «She can swim and her brother ___.» — a) can't · b) can't swim it · c) doesn't · d) not
 3. ¿Qué significa *I couldn't help*? — a) no pude · b) no pude evitarlo · c) no ayudé · d) no quise
 4. «Maria ordered tea and Juan ___.» — a) coffee ordered · b) coffee · c) did coffee · d) ordered coffee too

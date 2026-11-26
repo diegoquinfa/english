@@ -24,7 +24,7 @@ El inglés tiene dos maneras de destacar un elemento: partirlo en dos con una **
 | *It + be + foco + that/who* | *It was the board that approved it.* | después de *be* |
 | *What + frase + be + foco* | *What we need is clarity.* | al final |
 
-Con personas vale *who* o *that*; con cosas, solo *that*.
+Con personas vale *who* o *that*; con cosas, usa *that*.
 
 ### 2.2 Fronting sin inversión
 

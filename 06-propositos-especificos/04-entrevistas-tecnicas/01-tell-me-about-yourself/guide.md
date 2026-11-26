@@ -84,7 +84,7 @@ En español decimos *soy ingeniero* sin artículo; en inglés la profesión llev
 | currently | /ˈkʌrəntli/ | actualmente | no *actually*. |
 | hands-on | /ˌhændz ˈɒn/ | práctico | trabaja con las manos. |
 | ship | /ʃɪp/ | entregar | poner en producción. |
-| end-to-end | /ˌend tʊ ˈend/ | de principio a fin | *end-to-end ownership*. |
+| end-to-end | /ˌend tuː ˈend/ | de principio a fin | *end-to-end ownership*. |
 | ownership | /ˈəʊnəʃɪp/ | responsabilidad | dueño del resultado. |
 | impact | /ˈɪmpækt/ | impacto | efecto medible. |
 | track record | /ˈtræk ˈrekɔːd/ | historial | logros demostrados. |

@@ -66,7 +66,7 @@ C1. I'm afraid the figures may not be correct. · C2. I would be grateful if you
 3. «It was the cost ___ changed the decision.» — a) what · b) that · c) which one · d) who
 4. «This proposal I cannot ___.» — a) support it · b) to support · c) supporting · d) support
 5. «Would you mind ___ the draft?» — a) to review · b) review · c) reviewing · d) reviewed
-6. «I was wondering whether you ___ help.» — a) could · b) can to · c) will · d) would can
+6. «I was wondering whether you ___ help.» — a) could · b) can to · c) will to · d) would can
 7. «The report, with its appendices, ___ late.» — a) were · b) are · c) have been · d) was
 8. ¿Qué estructura enlaza con la frase anterior sin invertir? — a) cleft · b) fronting · c) inversión negativa · d) elipsis
 

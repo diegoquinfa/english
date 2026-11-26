@@ -62,7 +62,7 @@ C1. b · C2. c · C3. a · C4. d · C5. b
 ## 7. Autoevaluación
 
 1. ¿Cuál es el último paso de una reunión? — a) la agenda · b) los action items · c) el café · d) la introducción
-2. "Can everyone see my ___?" — a) display · b) monitor · c) window · d) screen
+2. "Can everyone ___ my screen?" — a) see · b) look · c) watch · d) regard
 3. "Let's take that ___." — a) outside · b) later · c) offline · d) out
 4. "The ___ of the task is Ana." — a) owner · b) responsible · c) chief · d) boss
 5. "We agreed ___ the deadline." — a) in · b) on · c) at · d) for
@@ -73,7 +73,7 @@ C1. b · C2. c · C3. a · C4. d · C5. b
 <details><summary>Respuestas y por qué</summary>
 
 1. b) los action items — la reunión cierra con tareas.
-2. d) screen — *Can you see my screen?* es la fórmula.
+2. a) see — *Can everyone see my screen?* es la fórmula.
 3. c) offline — aparcar el tema fuera de la sala.
 4. a) owner — quien ejecuta la tarea.
 5. b) on — *agree on* un tema.

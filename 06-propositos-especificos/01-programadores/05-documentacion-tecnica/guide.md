@@ -81,7 +81,7 @@ El español técnico abusa del impersonal: "se ejecuta", "se debe configurar". E
 | configure | /kənˈfɪɡə/ | configurar | ajustar variables. |
 | usage | /ˈjuːsɪdʒ/ | uso | cómo se emplea. |
 | requirement | /rɪˈkwaɪəmənt/ | requisito | condición necesaria. |
-| prerequisite | /ˌpriːˈrekwəzɪt/ | prerrequisito | antes de empezar. |
+| prerequisite | /ˌpriːˈrekwɪzɪt/ | prerrequisito | antes de empezar. |
 | example | /ɪɡˈzɑːmpl/ | ejemplo | caso de uso. |
 | warning | /ˈwɔːnɪŋ/ | advertencia | riesgo o peligro. |
 | deprecated | /ˈdeprəkeɪtɪd/ | obsoleto | se eliminará. |

@@ -32,7 +32,7 @@ No traduzcas. Divide la frase en grupos con sentido: *The library / will close e
 
 ### 2.3 Entrevistar: 45 segundos con esqueleto
 
-Una respuesta completa tiene cuatro piezas: respuesta directa, razón, ejemplo y cierre. *Yes, I do. The main reason is that… For example, last year… So that's why…* Son unas 80–100 palabras. No hace falta una idea brillante: hace falta una idea sostenida.
+Una respuesta completa tiene cuatro piezas: respuesta directa, razón, ejemplo y cierre. *Yes, I do. The main reason is that… For example, last year… So that's why…* Son unas 80–100 palabras. *Yes, I do* solo contesta a una pregunta de sí o no; si la pregunta lleva *what* o *how*, empieza por la acción. No hace falta una idea brillante: hace falta una idea sostenida.
 
 ### 2.4 Un ejemplo resuelto
 
@@ -44,9 +44,9 @@ Frase para repetir: *The library will close early on Friday because of the storm
 
 Pregunta de entrevista: *What do you do to manage stress before an exam?*
 
-> Yes, I do. I usually go for a short run the night before an exam, because exercise helps me sleep. For example, last semester I ran for twenty minutes before my statistics final, and I felt much calmer the next morning. So for me, a little exercise is the best preparation.
+> I usually go for a short run the night before an exam, because exercise helps me sleep. For example, last semester I ran for twenty minutes before my statistics final, and I felt much calmer the next morning. So for me, a little exercise is the best preparation.
 
-1. Respuesta: *Yes, I do.*
+1. Respuesta directa: *I usually go for a short run.*
 2. Razón: *because exercise helps me sleep.*
 3. Ejemplo: la carrera antes del examen.
 4. Cierre: *So for me, …*
@@ -63,7 +63,7 @@ La edad usa *be*: *I'm 25 years old*, no *I have 25 years*. *I agree* no lleva *
 2. **I'd rather walk than take the bus.** — *Preferiría caminar que tomar el autobús.* — contracción que debes imitar.
 3. **The professor said the deadline was moved.** — *El profesor dijo que la fecha límite se había movido.* — estilo indirecto.
 4. **What is your favorite subject?** — *¿Cuál es tu asignatura favorita?* — pregunta de entrevista.
-5. **Yes, I do.** — *Sí.* — respuesta directa.
+5. **Do you study in the morning? Yes, I do.** — *¿Estudias por la mañana? Sí.* — respuesta directa a una pregunta de sí o no.
 6. **The main reason is that I enjoy solving problems.** — *La razón principal es que me gusta resolver problemas.* — razón.
 7. **For example, last semester I joined a study group.** — *Por ejemplo, el semestre pasado me uní a un grupo de estudio.* — ejemplo.
 8. **In my view, teamwork matters more than talent.** — *En mi opinión, el trabajo en equipo importa más que el talento.* — opinión.

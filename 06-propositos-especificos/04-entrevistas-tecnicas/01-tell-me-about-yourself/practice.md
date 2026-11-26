@@ -65,7 +65,7 @@ C1. a · C2. b · C3. c · C4. c · C5. b
 2. "I ___ here since 2020." — a) have worked · b) work · c) worked · d) am working
 3. "I have experience ___ payments." — a) on · b) at · c) of · d) in
 4. ¿Qué bloque debe ser el más largo? — a) el presente · b) la motivación · c) la prueba · d) la fortaleza
-5. "I'm strongest ___ debugging." — a) in · b) at · c) on · d) for
+5. "I'm strongest ___ debugging." — a) of · b) at · c) on · d) for
 6. "My ___ strength is teamwork." — a) main · b) principally · c) mainly · d) principal
 7. ¿Cuál es una prueba concreta? — a) I'm a hardworking person. · b) I'm passionate about clean code. · c) I cut the deploy time to five minutes. · d) I'm a strong team player.
 8. "That's ___ this position caught my attention." — a) because · b) for · c) so · d) why

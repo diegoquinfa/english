@@ -62,7 +62,7 @@ C1. c · C2. b · C3. b · C4. c · C5. b
 ## 7. Autoevaluación
 
 1. ¿Qué va primero en un informe de incidente? — a) la causa raíz · b) la línea de tiempo · c) las acciones · d) el resumen
-2. «The account ___ compromised two days earlier.» — a) was · b) had been · c) has been · d) is
+2. «By the time the SOC opened the ticket, the account ___ compromised two days earlier.» — a) was · b) had been · c) has been · d) is
 3. «The incident was detected ___ 14 March ___ 09:14.» — a) on / at · b) in / on · c) at / in · d) on / on
 4. ¿Qué tiempo usas para la secuencia principal? — a) presente · b) futuro · c) pasado simple · d) condicional
 5. «No evidence of exfiltration ___ found.» — a) were · b) are · c) have · d) was

@@ -67,7 +67,7 @@ C1. b · C2. a · C3. b · C4. d · C5. b
 4. «At the top of the hill ___ a small chapel.» — a) a small chapel stood · b) did a small chapel stand · c) standing a small chapel · d) stood a small chapel
 5. ¿Qué molde enfoca al final de la frase? — a) it-cleft · b) what-cleft · c) fronting · d) inversión locativa
 6. «It was the price ___ changed demand.» — a) what · b) who · c) that · d) when
-7. «___ I ask is a little patience.» — a) All · b) What · c) It · d) Such
+7. «___ I ask is a little patience.» — a) All · b) That · c) It · d) Such
 8. ¿Cuándo conviene una cleft? — a) para enlazar temas · b) para resumir · c) para narrar · d) para corregir una suposición
 
 <details><summary>Respuestas y por qué</summary>

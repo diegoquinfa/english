@@ -26,7 +26,7 @@ En el TOEFL Listening oyes una vez y las preguntas aparecen después. No puedes 
 | Listen to an Announcement | aviso de 40–85 palabras | quién, qué, cuándo, dónde |
 | Listen to an Academic Talk | charla de 100–250 palabras; 4 preguntas | idea principal, 2 puntos, 1 ejemplo |
 
-Son 47 preguntas en unos 29 minutos, en dos módulos adaptativos. Los acentos son americanos, británicos y australianos.
+Son 47 preguntas en unos 29 minutos, en dos módulos adaptativos. Los acentos son americanos, británicos, neozelandeses y australianos.
 
 ### 2.2 Un sistema de notas, no un dictado
 

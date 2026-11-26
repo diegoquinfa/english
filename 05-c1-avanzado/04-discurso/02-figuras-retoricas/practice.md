@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. «Cheap, fast and ___» cierra mejor con… — a) it is free · b) completely free · c) freedom · d) freely
-2. «We need time, we need funds, and we need ___» — a) people · b) someone · c) a plan · d) planning
+2. «We need time, we need funds, ___» — a) and we need people · b) and people are needed · c) and we will need people · d) and people, too
 3. ¿Qué figura repite la apertura? — a) anáfora · b) tricolon · c) litotes · d) hipérbole
 4. ¿Cuál es tricolon correcto? — a) cheap, fast, and it works · b) cheap, faster and free · c) cheap, fast and fair · d) cheap and fast and fair and free
 5. ¿Cuál es un litotes? — a) The results are excellent. · b) The results are not insignificant. · c) The results are insignificant. · d) The results are very significant.
@@ -63,7 +63,7 @@ C1. b · C2. a · C3. a · C4. c · C5. b
 
 1. ¿Qué figura repite el inicio y cambia el final? — a) tricolon · b) anáfora · c) litotes · d) hipérbole
 2. «Cheap, fast and ___» exige… — a) otro adjetivo · b) una oración nueva · c) un verbo · d) un sustantivo
-3. ¿Cuántas repeticiones bastan en una anáfora? — a) dos · b) tres o cuatro · c) seis · d) diez
+3. ¿Cuántas repeticiones ya suenan a mitin? — a) dos · b) cinco · c) seis · d) diez
 4. ¿Cuándo funciona una metáfora? — a) cuando es original · b) cuando explica el mecanismo · c) cuando es larga · d) cuando sorprende
 5. «That is not insignificant» es… — a) una hipérbole · b) un litotes · c) un tricolon · d) una anáfora
 6. ¿Qué falla en *cheap, fast and it is free*? — a) el paralelismo · b) el tiempo verbal · c) el artículo · d) la puntuación
@@ -74,7 +74,7 @@ C1. b · C2. a · C3. a · C4. c · C5. b
 
 1. b) anáfora — Tallo fijo y cola variable.
 2. a) otro adjetivo — La misma forma gramatical sostiene el ritmo.
-3. b) tres o cuatro — Más de cuatro suena a mitin.
+3. b) cinco — Tres o cuatro funcionan; a partir de cinco suena a mitin.
 4. b) cuando explica el mecanismo — Si no explica, es adorno.
 5. b) un litotes — Afirma negando lo contrario.
 6. a) el paralelismo — El tercer elemento cambia de forma.

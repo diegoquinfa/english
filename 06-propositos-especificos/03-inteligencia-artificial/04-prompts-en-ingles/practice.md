@@ -48,7 +48,7 @@
 1. "___ the report in five bullet points." — a) Summarize · b) Summarizes · c) Summarizing · d) Summary
 2. "Explain the model ___ me." — a) about · b) to · c) for · d) at
 3. "Return the answer ___ JSON." — a) like · b) as · c) in · d) of
-4. "If the answer is missing, ___ 'not found'." — a) reply · b) answer · c) say · d) tell
+4. "If the answer is missing, ___ 'not found'." — a) reply · b) speak · c) talk · d) tell
 5. "Keep the answer ___ 100 words." — a) under · b) below of · c) down · d) less
 
 <details><summary>Respuestas</summary>
@@ -66,7 +66,7 @@ C1. a · C2. b · C3. b · C4. a · C5. a
 3. "Explain the model ___ me." — a) about · b) to · c) for · d) at
 4. ¿Qué instrucción es verificable? — a) "Be clear" · b) "Write well" · c) "Use three bullet points" · d) "Do a good job"
 5. "Return the answer ___ JSON." — a) like · b) as · c) in · d) of
-6. "If the answer is missing, ___ 'not found'." — a) reply · b) answer · c) tell · d) say
+6. «If the fact is missing, reply 'not found'» es una regla de — a) formato · b) verificación · c) cortesía · d) longitud
 7. ¿Para qué sirve "Use only the reference text below"? — a) para dar estilo · b) para evitar invenciones · c) para acortar el prompt · d) para traducir
 8. "Keep the answer ___ 100 words." — a) under · b) below of · c) down · d) less
 
@@ -77,7 +77,7 @@ C1. a · C2. b · C3. b · C4. a · C5. a
 3. b) to — *explain something to someone*.
 4. c) "Use three bullet points" — se puede comprobar.
 5. b) as — *return as JSON*.
-6. a) reply — *reply "not found"*.
+6. b) verificación — dice qué hacer cuando falta un dato.
 7. b) para evitar invenciones — ancla la respuesta.
 8. a) under — *under 100 words*.
 

@@ -73,7 +73,7 @@ El ensayo académico español tolera párrafos largos y enlaces implícitos; el 
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
-| thread | /θred/ | hilo | *the red thread* del texto. |
+| thread | /θred/ | hilo | *the argument's thread*. |
 | signpost | /ˈsaɪnpəʊst/ | señal | indica dónde está el lector. |
 | section | /ˈsekʃn/ | sección | unidad de la arquitectura. |
 | transition | /trænˈzɪʃn/ | transición | enlace entre secciones. |

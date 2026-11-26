@@ -23,7 +23,7 @@ Primero **recoges**: *She is concerned about the timeline.* Después **reformula
 
 ### 2.2 De la jerga al lenguaje llano
 
-La jerga se explica en oposición o en aposición: *A deductible, that is the amount you pay before cover starts.* Convierte nominalizaciones en verbos (*the implementation of the policy* → *how we put the policy in place*) y usa *in plain terms*, *put simply*, *what that means is*. Simplificar no autoriza a exagerar.
+La jerga se explica en aposición o con *that is*: *A deductible, that is, the amount you pay before cover starts.* Convierte nominalizaciones en verbos (*the implementation of the policy* → *how we put the policy in place*) y usa *in plain terms*, *put simply*, *what that means is*. Simplificar no autoriza a exagerar.
 
 ### 2.3 Mediar entre registros
 
@@ -53,7 +53,7 @@ El español reformula con «o sea», «es decir» y «vamos a ver»; el inglés 
 6. **He is concerned about the cost, not opposed to the plan.** — *Le preocupa el coste; no se opone al plan.* — suavizar sin distorsionar.
 7. **We agreed to delay the launch; testing is incomplete; a review follows on Monday.** — *Acordamos retrasar el lanzamiento; las pruebas están incompletas; el lunes hay revisión.* — reunión en tres líneas.
 8. **That is my interpretation, not her words.** — *Esa es mi interpretación, no sus palabras.* — hecho frente a lectura.
-9. **A deductible, that is the amount you pay before cover starts.** — *Una franquicia: lo que paga antes de que empiece la cobertura.* — aposición.
+9. **A deductible, that is, the amount you pay before cover starts.** — *Una franquicia: lo que paga antes de que empiece la cobertura.* — aposición.
 10. **The report is accurate but technical; let me give you three lines.** — *El informe es exacto pero técnico; le doy tres líneas.* — mediación de registro.
 
 **Guion modelo (60 s).** *She is concerned about the timeline, not the budget. What that means for us is two extra weeks. I'm summarising here, so check the details with her. In plain terms, we can still launch in June if testing ends by Friday.*
