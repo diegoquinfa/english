@@ -281,6 +281,7 @@ def main():
     args = sys.argv[1:]
     level_filter = args[args.index("--level") + 1] if "--level" in args else None
     batch_filter = args[args.index("--batch") + 1] if "--batch" in args else None
+    dir_filter = args[args.index("--dir") + 1] if "--dir" in args else None
     only_errors = "--errors" in args
     only_pedagogy = "--pedagogy" in args
     show_metrics = "--metrics" in args
@@ -288,6 +289,12 @@ def main():
     todo = list(classes())
     if level_filter:
         todo = [t for t in todo if t[0]["dir"].startswith(level_filter)]
+    if dir_filter:
+        raw = os.path.abspath(dir_filter)
+        if raw.startswith(ROOT):
+            raw = os.path.relpath(raw, ROOT)
+        parts = raw.split(os.sep)
+        todo = [t for t in todo if t[1]["dir"] in parts and t[2]["dir"] in parts]
     if batch_filter:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         from batch import batches

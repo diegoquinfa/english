@@ -29,7 +29,7 @@ def batches():
         for ci, course in enumerate(level["courses"], 1):
             size = SIZE.get(level["dir"], 6)
             classes = course["classes"]
-            k = max(1, len(classes) // size)
+            k = -(-len(classes) // size)
             each = -(-len(classes) // k)
             for start in range(0, len(classes), each):
                 chunk = classes[start:start + each]
@@ -64,6 +64,43 @@ def listing(only_pending):
             continue
         print(f"{b['id']:14s} {done}/{n}  {b['level']['title']:22s} "
               f"{b['course']['dir']:32s} {b['classes'][0]['title']}")
+
+
+def course_brief(target):
+    """Brief de un curso completo, para trabajarlo clase a clase."""
+    data = load()
+    for level in data["levels"]:
+        for ci, course in enumerate(level["courses"], 1):
+            full = f"{level['dir']}/{course['dir']}"
+            if target not in (course["dir"], full, str(ci)):
+                continue
+            total = len(course["classes"])
+            pending = [c for c in course["classes"]
+                       if not is_done(level, course, c)]
+            print(f"# Curso: {course['title']}")
+            print(f"\nNivel: {level['title']} ({level['dir']})")
+            print(f"Curso: {course['dir']}")
+            print(f"Objetivo: {course['goal']}")
+            print(f"\nClases: {total} · pendientes: {len(pending)}")
+            print("\nTrabaja UNA CLASE A LA VEZ, en el orden del curso. Por cada clase:")
+            print("1. Escribe `guide.md` y `practice.md` según tools/CONTENT-SPEC.md.")
+            print("2. Pon `Estado: escrita` en su `README.md`.")
+            print("3. `python3 tools/render_lesson.py <carpeta>`")
+            print("4. `python3 tools/qa.py --dir <carpeta>` y corrige lo que marque.")
+            print("5. Pasa a la siguiente. No dejes clases a medias.")
+            print("\nLee antes: tools/CONTENT-SPEC.md, tools/PEDAGOGY.md, NOTES.md y")
+            print("una clase terminada del mismo nivel como modelo.\n")
+            print("## Clases\n")
+            for i, c in enumerate(course["classes"], 1):
+                state = "escrita" if is_done(level, course, c) else "PENDIENTE"
+                print(f"{i:02d}. [{state}] {c['title']}")
+                print(f"    - carpeta: {level['dir']}/{course['dir']}/{c['dir']}/")
+                print(f"    - foco: {c['focus']}")
+            print("\nAl terminar el curso responde con: tabla clase → líneas de guía,")
+            print("resultado de qa.py --level <n> --errors para el curso y dudas.")
+            return
+    print(f"curso desconocido: {target}", file=sys.stderr)
+    sys.exit(1)
 
 
 def brief(bid):
@@ -125,6 +162,8 @@ if __name__ == "__main__":
         print(__doc__)
     elif args[0] == "--list":
         listing("--pending" in args)
+    elif args[0] == "--course":
+        course_brief(args[1])
     elif args[0] == "--next":
         for b in batches():
             if status(b) < len(b["classes"]):
