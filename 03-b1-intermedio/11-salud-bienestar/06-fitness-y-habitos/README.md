@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Salud y bienestar
 - **Clase:** 6 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** hablar de ejercicio y rutinas saludables.
 

@@ -65,7 +65,7 @@ C1. a · C2. b · C3. b · C4. a · C5. a
 1. *I ___ with you.* — a) am agree · b) is agree · c) agree · d) agreeing
 2. ¿Qué significa *I couldn't agree more*? — a) Estoy totalmente de acuerdo · b) No estoy nada de acuerdo · c) Estoy en desacuerdo parcial · d) No puedo hablar más
 3. ¿Qué fórmula reconoce la idea del otro? — a) You are wrong · b) Absolutely not · c) Neither do I · d) I see your point
-4. *I can't come.* — *___ .* — a) So can I · b) Neither can I · c) Neither do I · d) So do I
+4. *I can't come.* ¿Qué respondes? — a) So can I · b) Neither can I · c) Neither do I · d) So do I
 5. ¿Qué fórmula es desacuerdo parcial? — a) I couldn't agree more · b) I agree up to a point · c) That's absolutely right · d) I see your point there
 6. *That's true, ___ the price is high.* — a) but · b) and · c) so · d) because
 7. ¿Qué expresión es informal para aceptar? — a) I take your point · b) As far as I'm concerned · c) I'm afraid · d) Fair enough

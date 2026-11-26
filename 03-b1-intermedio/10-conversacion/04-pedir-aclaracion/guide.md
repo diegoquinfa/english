@@ -98,18 +98,18 @@ Leo reformula dos veces y Sara confirma. Cuando el problema es el vocabulario, L
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
-| clarify | /ˈklærəfaɪ/ | aclarar | verbo formal |
+| again | /əˈɡen/ | otra vez | *say that again* |
 | catch | /kætʃ/ | captar, oír | *I didn't catch that* |
 | repeat | /rɪˈpiːt/ | repetir | *say that again* es más natural |
 | mean | /miːn/ | significar, querer decir | *what do you mean* |
-| meaning | /ˈmiːnɪŋ/ | significado | *the meaning of* |
+| correctly | /kəˈrektli/ | correctamente | *if I understand correctly* |
 | explain | /ɪkˈspleɪn/ | explicar | *explain to me* |
 | slowly | /ˈsləʊli/ | despacio | adverbio de modo |
 | straight | /streɪt/ | claro, recto | *get this straight* |
 | word | /wɜːd/ | palabra | *a word I don't know* |
-| example | /ɪɡˈzɑːmpl/ | ejemplo | *for example* |
+| hear | /hɪə/ | oír | *I didn't hear you* |
 | deadline | /ˈdedlaɪn/ | fecha límite | en el diálogo |
-| misunderstand | /ˌmɪsʌndəˈstænd/ | malinterpretar | verbo |
+| invoice | /ˈɪnvɔɪs/ | factura | en el diálogo |
 
 ## Fuentes
 

@@ -12,7 +12,7 @@
 
 ## 1. La idea en 60 segundos
 
-Una queja B1 no es un insulto ni una disculpa: es un hecho, un efecto y una petición. *The room is noisy* (hecho), *we can't sleep* (efecto), *could you move us?* (petición). La cortesía va en la forma, no en renunciar a lo que pides.
+Una queja (*complaint*) B1 no es un insulto ni una disculpa: es un hecho, un efecto y una petición. *The room is noisy* (hecho), *we can't sleep* (efecto), *could you move us?* (petición). La cortesía va en la forma, no en renunciar a lo que pides.
 
 ## 2. Explicación
 
@@ -31,7 +31,7 @@ Una queja B1 no es un insulto ni una disculpa: es un hecho, un efecto y una peti
 
 Tres piezas convierten una queja en algo que se puede resolver:
 
-1. **Hecho:** *The heating isn't working.*
+1. **Hecho:** *The heating is broken.*
 2. **Efecto:** *We've been cold all night.*
 3. **Petición:** *Could you send someone to fix it?*
 
@@ -46,7 +46,7 @@ Sin el efecto, el otro no ve la urgencia. Sin la petición, no sabe qué hacer.
 | Responsable | *Could I speak to the manager?* |
 | Compromiso | *I'd appreciate it if you could sort this out today.* |
 
-*I'd appreciate it if you could…* es la fórmula más útil: cortés y difícil de ignorar. Lleva *it* y *could*, no *change* en presente.
+*I'd appreciate it if you could…* es la fórmula más útil: cortés y difícil de ignorar. Lleva *it* y *could*, no *change* en presente. Si el producto es *faulty*, pide que lo sustituyan y guarda el *receipt*.
 
 ### 2.4 Aceptar la solución
 

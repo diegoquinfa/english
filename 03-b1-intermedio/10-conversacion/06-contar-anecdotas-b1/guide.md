@@ -103,7 +103,7 @@ Sam usa gancho, presente histórico y un remate seco. Liz participa con tres rea
 | happen | /ˈhæpən/ | pasar, ocurrir | *happen to me* |
 | suddenly | /ˈsʌdənli/ | de repente | acelera la acción |
 | hilarious | /hɪˈleəriəs/ | tronchante | más fuerte que *funny* |
-| joke | /dʒəʊk/ | broma | *you're joking* |
+| joking | /ˈdʒəʊkɪŋ/ | de broma | *you're joking* |
 | story | /ˈstɔːri/ | historia, relato | *that's my story* |
 | awkward | /ˈɔːkwəd/ | incómodo | situación violenta |
 | embarrassed | /ɪmˈbærəst/ | avergonzado | persona |

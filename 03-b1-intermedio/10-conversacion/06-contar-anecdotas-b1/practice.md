@@ -41,8 +41,8 @@
 1. (gancho) something funny / happen / yesterday
 2. (acción) so / I / walk / into the café
 3. (acción) the waiter / drop / the tray
-4. (reacción) everyone / look / at me
-5. (remate) in the end / I / pay / for nothing
+4. (reacción) everyone / look / at him
+5. (remate) in the end / he / give / me / a free coffee
 
 **C. Elige la mejor versión conversacional.**
 
@@ -50,12 +50,12 @@
 2. El oyente dice *you're joking*. — a) I'm not! · b) Yes, I joke. · c) I am serious always. · d) No.
 3. El oyente te interrumpe con una pregunta. — a) Shut up. · b) Wait, I'm getting there. · c) Don't talk. · d) Later.
 4. Cierras la anécdota. — a) That's all. · b) Anyway, that's my story. · c) Finished. · d) Nothing more.
-5. El oyente no reacciona. — a) You are stupid. · b) Add a concrete detail. · c) Stop. · d) Repeat louder.
+5. El oyente no reacciona. — a) You are stupid. · b) So, the funny part is… · c) Stop talking now. · d) Repeat louder.
 
 <details><summary>Respuestas</summary>
 
 A1. You'll never guess · A2. Suddenly · A3. In the end · A4. No way · A5. Anyway
-B1. Something funny happened to me yesterday. · B2. So I'm walking into the café… · B3. …and the waiter drops the tray. · B4. Everyone looks at me. · B5. In the end, I paid for nothing.
+B1. Something funny happened to me yesterday. · B2. So I'm walking into the café… · B3. …and the waiter drops the tray. · B4. Everyone looks at him. · B5. In the end, he gave me a free coffee.
 C1. b · C2. a · C3. b · C4. b · C5. b
 
 </details>
@@ -66,7 +66,7 @@ C1. b · C2. a · C3. b · C4. b · C5. b
 2. *It happened ___ me last week.* — a) for · b) to · c) at · d) with
 3. *I ___ him the news.* — a) said · b) told · c) spoke · d) talked
 4. ¿Qué tiempo acerca la escena al presente? — a) Past perfect · b) Presente histórico · c) Futuro · d) Condicional
-5. *You're joking. — ___* — a) I'm not! · b) I don't joke · c) No joke · d) Not true
+5. *You're joking.* ¿Qué respondes? — a) I'm not! · b) I don't joke · c) No joke · d) Not true
 6. *I was ___ after the meeting.* — a) embarrassing · b) embarrass · c) embarrassed · d) embarrassment
 7. ¿Qué conector acelera la acción? — a) Suddenly · b) However · c) Although · d) Because
 8. *___ the end of the day, it was funny.* — a) In · b) On · c) At · d) For

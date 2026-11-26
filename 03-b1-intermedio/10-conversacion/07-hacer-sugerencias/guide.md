@@ -18,7 +18,7 @@ En A2 aprendiste a invitar y a rechazar. En un grupo la dificultad es otra: hay 
 
 ### 2.1 Proponer
 
-Alguien tiene que *come up with* la primera idea. Estas son las fórmulas:
+Alguien tiene que *come up with* la primera idea y *propose* una *option* concreta. Estas son las fórmulas:
 
 | Fórmula | Estructura | Tono |
 |---|---|---|
@@ -50,7 +50,7 @@ Una propuesta no se acepta ni se rechaza en seco: se comenta.
 | Poner una condición | *If we leave early, we can do both.* |
 | Dar una alternativa | *We could go for pizza instead.* |
 
-La condición usa el primer condicional: *if* + presente, después *can* o *will*.
+La condición usa el primer condicional: *if* + presente, después *can* o *will*. Un *compromise* no es perder: es elegir lo que funciona para todos.
 
 ### 2.4 Cerrar el acuerdo
 

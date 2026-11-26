@@ -92,13 +92,13 @@ El español acumula «en mi opinión creo que»; el inglés elige una fórmula y
 | personally | /ˈpɜːsənəli/ | personalmente | abre la opinión |
 | honest | /ˈɒnɪst/ | honesto | *to be honest* |
 | suppose | /səˈpəʊz/ | suponer | *I suppose so* |
-| doubt | /daʊt/ | duda | *I doubt it* |
-| certain | /ˈsɜːtn/ | seguro, cierto | *I'm certain* |
+| sure | /ʃʊə/ | seguro | *I'm not sure* |
+| bit | /bɪt/ | un poco | *a bit overpriced* |
 | actually | /ˈæktʃuəli/ | en realidad | falso amigo |
 | currently | /ˈkʌrəntli/ | actualmente | registro neutro |
 | overpriced | /ˌəʊvəˈpraɪst/ | demasiado caro | en el diálogo |
 | impressed | /ɪmˈprest/ | impresionado | *I wasn't impressed* |
-| perhaps | /pəˈhæps/ | quizá | más formal que *maybe* |
+| seem | /siːm/ | parecer | *it seems to me* |
 
 ## Fuentes
 

@@ -65,7 +65,7 @@ C1. a · C2. b · C3. a · C4. b · C5. b
 1. *___ to interrupt, but we're late.* — a) Sorry · b) Excuse · c) Pardon · d) Regret
 2. *Do you mind if I ___?* — a) jumping in · b) jump in · c) will jump · d) jumped
 3. ¿Qué fórmula retoma el hilo? — a) As I say before · b) Like I say before · c) As I was saying · d) As I am saying
-4. *Can I just say something? — ___* — a) Never mind · b) Not at all · c) After you · d) Go ahead
+4. *Can I just say something?* ¿Qué respondes? — a) Never mind · b) Not at all · c) After you · d) Go ahead
 5. ¿Qué pregunta recupera el hilo? — a) Where I was? · b) Where was I? · c) Where am I was? · d) Where I am?
 6. *I haven't finished. ___* — a) Let me finish · b) Let me to finish · c) Let me finishing · d) Let finish me
 7. Alguien te interrumpe y luego se calla. — a) Sorry, what you say? · b) Sorry, what did you said? · c) Sorry, what are you say? · d) Sorry, what were you saying?

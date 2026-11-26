@@ -94,10 +94,10 @@ Bruno acepta la idea general (*I couldn't agree more*), luego pone un límite (*
 | absolutely | /ˈæbsəluːtli/ | totalmente | acuerdo fuerte |
 | exactly | /ɪɡˈzæktli/ | exactamente | confirma |
 | afraid | /əˈfreɪd/ | temo que | *I'm afraid…* suaviza |
-| admit | /ədˈmɪt/ | admitir | *admittedly* |
+| take your point | /ˌteɪk jə ˈpɔɪnt/ | aceptar tu idea | *I take your point* |
 | fair enough | /ˌfeə ɪˈnʌf/ | vale, acepto | informal |
 | point | /pɔɪnt/ | razón, argumento | *you have a point* |
-| argument | /ˈɑːɡjumənt/ | argumento | razón, no pelea |
+| up to a point | /ˌʌp tə ə ˈpɔɪnt/ | hasta cierto punto | *I agree up to a point* |
 | neither | /ˈnaɪðə/ | tampoco | *neither can I* |
 | true | /truː/ | verdadero | *that's true, but…* |
 | reasonable | /ˈriːznəbl/ | razonable | cierre de acuerdo |

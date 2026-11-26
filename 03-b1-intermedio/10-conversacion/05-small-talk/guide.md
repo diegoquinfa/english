@@ -108,9 +108,9 @@ Cada respuesta añade un dato y cada pregunta nace del dato anterior. El cierre 
 |---|---|---|---|
 | catch up | /ˌkætʃ ˈʌp/ | ponerse al día | *catch up properly* |
 | busy | /ˈbɪzi/ | ocupado, ajetreado | *a busy week* |
-| lately | /ˈleɪtli/ | últimamente | con presente perfecto |
-| colleague | /ˈkɒliːɡ/ | compañero de trabajo | |
-| neighbourhood | /ˈneɪbəhʊd/ | barrio | tema seguro |
+| quiet | /ˈkwaɪət/ | tranquilo | *busy or quiet?* |
+| podcast | /ˈpɒdkɑːst/ | pódcast | en el diálogo |
+| launch | /lɔːntʃ/ | lanzar | *launching a new app* |
 | commute | /kəˈmjuːt/ | desplazarse al trabajo | verbo y sustantivo |
 | recommend | /ˌrekəˈmend/ | recomendar | *any recommendations* |
 | weather | /ˈweðə/ | tiempo atmosférico | tema seguro |
