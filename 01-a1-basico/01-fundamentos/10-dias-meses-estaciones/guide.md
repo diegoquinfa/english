@@ -33,13 +33,11 @@ El calendario inglés tiene tres piezas: **días** (Monday…Sunday), **meses** 
 | May | /meɪ/ | November | /nəʊˈvembə/ |
 | June | /dʒuːn/ | December | /dɪˈsembə/ |
 
-Abreviaturas de los días: *Mon, Tue, Wed, Thu, Fri, Sat, Sun*. Todos van con mayúscula, también en medio de la frase (*The course ends in December*). Ojo al hablar: *Wednesday* pierde la primera *d* (/ˈwenzdeɪ/) y *Tuesday* empieza con /tjuː/.
+Abreviaturas: *Mon, Tue, Wed, Thu, Fri, Sat, Sun*. Todo lleva mayúscula, también en medio de la frase (*The course ends in December*). *Wednesday* suena /ˈwenzdeɪ/.
 
 ### 2.2 Estaciones
 
-*Spring* /sprɪŋ/, *summer* /ˈsʌmə/, *autumn* /ˈɔːtəm/ (en EE. UU. *fall* /fɔːl/), *winter* /ˈwɪntə/.
-
-Con la estación se usa **in**, sin artículo en el uso normal: *in spring*, *in summer*, *in autumn*, *in winter*. Funcionan igual que los meses: *Spring is short here.*
+*Spring* /sprɪŋ/, *summer* /ˈsʌmə/, *autumn* /ˈɔːtəm/ (*fall* en EE. UU.) y *winter* /ˈwɪntə/. Con la estación se usa **in** sin artículo: *in spring*, *in winter*.
 
 ### 2.3 Los ordinales: la llave de las fechas
 
@@ -53,23 +51,22 @@ Con la estación se usa **in**, sin artículo en el uso normal: *in spring*, *in
 | 6th | sixth /sɪksθ/ | 21st | twenty-first /ˌtwenti ˈfɜːst/ |
 | 30th | thirtieth /ˈθɜːtiəθ/ | 31st | thirty-first /ˌθɜːti ˈfɜːst/ |
 
-1. Del 4 al 31 se forma con **-th**: *fourth*, *sixth*, *tenth*, *twenty-third*; en las compuestas solo cambia la unidad (*twenty-one → twenty-first*).
-2. Cuatro cambian de raíz u ortografía: *five → fifth*, *eight → eighth* (una sola *t*), *nine → ninth* (sin *e*), *twelve → twelfth* (la *ve* pasa a *f*). Las decenas cambian *-y* por *-ie*: *twenty → twentieth*, *thirty → thirtieth*.
+Del 4 al 31 se añade **-th**; en las compuestas solo cambia la unidad (*twenty-one → twenty-first*). Cambian *five → fifth*, *eight → eighth*, *nine → ninth* y *twelve → twelfth*; las decenas, *-y → -ie* (*twenty → twentieth*).
 
 ### 2.4 Fechas y preposiciones de tiempo
 
 - **Pregunta:** *What's the date today?* — *It's the fifth of May.* · *What day is it?* — *It's Monday.*
-- **Británico:** *the fifth of May*; escrita `5 May` o `5th May` (día-mes). **Americano:** *May fifth*; escrita `May 5` (mes-día).
-- **Años:** en dos pares. 2026 = *twenty twenty-six*; 1999 = *nineteen ninety-nine*; 2005 = *two thousand and five*.
-- **on** + día, fecha o día concreto: *on Monday*, *on 5 May*, *on my birthday*.
-- **in** + mes, año o estación: *in May*, *in 2026*, *in winter*. at + hora exacta y *night*: *at seven o'clock*, *at night* (clase 11).
+- Británico: *the fifth of May*, escrito `5 May`. Americano: *May fifth*, escrito `May 5`.
+- Años en dos pares: 2026 = *twenty twenty-six*; 1999 = *nineteen ninety-nine*.
+- **on** + día o fecha: *on Monday*, *on 5 May*, *on my birthday*.
+- **in** + mes, año o estación: *in May*, *in 2026*, *in winter*.
 
 ### Contraste con el español
 
-- **Mayúscula obligatoria.** En español «lunes» y «mayo» van en minúscula; en inglés *Monday* y *May* siempre con mayúscula.
-- **Ordinal, no cardinal.** «El 5 de mayo» es *the fifth of May*: la fecha hablada usa ordinal, incluso el día 1 (*the first of May*).
-- **Dos preposiciones donde el español usa una, y sin artículo.** «En mayo» → *in May*; «el lunes» → *on Monday*, no *on the Monday*; el hábito se marca con plural: *on Mondays*.
-- **Orden y ambigüedad.** El británico escribe día-mes (como el español); el americano, mes-día. Por eso `03/05` significa cosas distintas en cada país.
+- **Mayúscula obligatoria.** «lunes» y «mayo» van en minúscula; *Monday* y *May* no.
+- **Ordinal, no cardinal.** «El 5 de mayo» es *the fifth of May*, también el día 1 (*the first of May*).
+- **Dos preposiciones, sin artículo.** «En mayo» → *in May*; «el lunes» → *on Monday*; el hábito va en plural: *on Mondays*.
+- **Orden distinto.** El británico escribe día-mes; el americano, mes-día: `03/05` cambia de significado.
 
 ## 3. Ejemplos
 

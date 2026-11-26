@@ -60,25 +60,25 @@ C1. b · C2. b · C3. c · C4. c · C5. a
 
 ## 7. Autoevaluación
 
-1. «She ___ up at seven.» — a) get · b) gets · c) getting · d) get up
-2. «He ___ breakfast at home.» — a) have · b) has · c) haves · d) having
-3. «I go ___ at six.» — a) to home · b) home · c) to the home · d) at home
+1. «She ___ up at seven.» — a) gets · b) get · c) getting · d) get up
+2. «He ___ breakfast at home.» — a) have · b) haves · c) has · d) having
+3. «I go ___ at six.» — a) to home · b) to the home · c) at home · d) home
 4. «We have lunch ___ one o'clock.» — a) in · b) on · c) at · d) of
-5. «They relax ___ the evening.» — a) at · b) in · c) on · d) of
+5. «They relax ___ the evening.» — a) in · b) at · c) on · d) of
 6. «My brother ___ TV after dinner.» — a) watch · b) watches · c) watching · d) watchs
 7. ¿Cuál es correcta? — a) She go to bed at ten. · b) She goes to bed at ten. · c) She goes to the bed at ten. · d) She go bed at ten.
-8. «___ I get up, then I have breakfast.» — a) After that · b) First · c) Finally · d) Then
+8. «___ I get up, then I have breakfast.» — a) After that · b) Then · c) Finally · d) First
 
 <details><summary>Respuestas y por qué</summary>
 
-1. b) gets — *she* pide *-s*.
-2. b) has — *have* cambia a *has* con *he*.
-3. b) home — *go home* sin preposición.
+1. a) gets — *she* pide *-s*.
+2. c) has — *have* cambia a *has* con *he*.
+3. d) home — *go home* sin preposición.
 4. c) at — hora exacta con *at*.
-5. b) in — *in the evening*.
+5. a) in — *in the evening*.
 6. b) watches — *watch* añade *-es* con *he*.
 7. b) She goes to bed at ten. — *goes* y *bed* sin artículo.
-8. b) First — abre la secuencia.
+8. d) First — abre la secuencia.
 
 </details>
 

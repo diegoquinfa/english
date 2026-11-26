@@ -24,34 +24,34 @@ Para contar tu día necesitas tres piezas: **verbos de rutina** (*wake up, get d
 | Trabajo o estudios | *go to work / school*, *start work*, *have lunch*, *finish work* |
 | Tarde y noche | *go home*, *relax*, *have dinner*, *watch TV*, *go to bed*, *sleep* |
 
-Dos parejas que conviene no mezclar: *wake up* es abrir los ojos y *get up* es salir de la cama; *go to bed* es ir a dormir y *sleep* es dormir.
+Dos parejas que no conviene mezclar: *wake up* (abrir los ojos) y *get up* (salir de la cama); *go to bed* (acostarse) y *sleep* (dormir).
 
 ### 2.2 Las expresiones de tiempo
 
 1. **at + hora exacta:** *at seven o'clock*, *at noon*, *at night*. (La hora se estudia en [La hora](../../01-fundamentos/la-hora/README.md).)
-2. **in the + parte del día:** *in the morning*, *in the afternoon*, *in the evening*; pero **at night**, sin artículo: nunca *in the night* para una rutina.
+2. **in the + parte del día:** *in the morning*, *in the afternoon*, *in the evening*; pero **at night**, nunca *in the night*.
 3. **on + día:** *on Mondays*, *on Saturday morning*.
 4. **every + periodo:** *every day*, *every week*, *every summer*. *Every day* se escribe en dos palabras.
-5. once / twice / three times a week (frecuencia exacta) y *before / after* + actividad: *twice a week*, *before breakfast*, *after work*, *after dinner*.
+5. once / twice / three times a week, y *before / after* + actividad: *before breakfast*, *after work*.
 
-La expresión de tiempo suele ir al final: *I have lunch at one.* También puede abrir la frase para ordenar el relato: *In the morning, I have breakfast.*
+La expresión de tiempo va al final (*I have lunch at one*) o abre la frase para ordenar (*In the morning, I have breakfast*).
 
 ### 2.3 Conectores para ordenar el día
 
-- first (primero), then (luego), after that (después de eso) y finally (por último): *First I wake up, then I have a shower. After that I have breakfast, and finally I go to work.*
+- *first* (primero), *then* (luego), *after that* (después de eso) y *finally* (por último): *First I wake up, then I have a shower. After that I have breakfast, and finally I go to work.*
 
 ### 2.4 El sujeto manda: forma base o -s
 
-La rutina no cambia las reglas del presente simple. Con *I/you/we/they*, verbo base: *I start work at nine.* Con *he/she/it*, verbo con *-s* o variante: *She starts work at nine.* Recuerda las formas irregulares más frecuentes: *have → has*, *go → goes*, *watch → watches*, *brush → brushes*, *finish → finishes* (repaso en la [clase 2](../tercera-persona-s-es-ies/README.md)).
+Con *I/you/we/they*, verbo base: *I start work at nine.* Con *he/she/it*, verbo con **-s**: *She starts work at nine.* Irregulares frecuentes: *have → has*, *go → goes*, *watch → watches*, *brush → brushes*, *finish → finishes* (repaso en la [clase 2](../tercera-persona-s-es-ies/README.md)).
 
 ### Contraste con el español
 
-- «Desayunar» es un verbo; *have breakfast* es dos palabras. Lo mismo con *have lunch* y *have dinner*. No se dice *I breakfast at seven*.
-- «Me ducho» → *I have a shower*. El inglés no usa pronombre reflexivo; el verbo es *have*.
-- «Voy a casa» → *I go home*. *Home* no lleva *to* ni artículo. «Voy a la cama» → *I go to bed*, sin *the*.
-- «Por la mañana» → *in the morning*, pero «de noche» → *at night*. La excepción de *night* es fija.
-- «Los lunes» → *on Mondays*. El plural del día lleva *on*, no *in*.
-- «Todos los días» → *every day*. En inglés son dos palabras; *everyday* junto es un adjetivo («cotidiano»).
+- «Desayunar» es un verbo; *have breakfast* son dos palabras. No se dice *I breakfast at seven*.
+- «Me ducho» → *I have a shower*: el inglés no usa reflexivo.
+- «Voy a casa» → *I go home*, sin *to*. «Voy a la cama» → *I go to bed*, sin *the*.
+- «Por la mañana» → *in the morning*; «de noche» → *at night*.
+- «Los lunes» → *on Mondays*, con *on* y en plural.
+- «Todos los días» → *every day*, en dos palabras; *everyday* junto es un adjetivo.
 
 ## 3. Ejemplos
 

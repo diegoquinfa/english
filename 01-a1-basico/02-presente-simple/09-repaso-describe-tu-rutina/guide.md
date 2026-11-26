@@ -18,17 +18,17 @@ Esta clase no enseña gramática nueva: junta todo el curso en un texto. Para de
 
 ### 2.1 La estructura de un texto de rutinas
 
-1. Quién es y dónde vive: *My name is Laura and I live in Valencia.*
-2. La mañana: *I get up at seven and have breakfast at home.*
-3. El trabajo o los estudios: *I start work at nine and have lunch at one.*
-4. La tarde y la noche: *In the evening, I relax and cook dinner. I go to bed at eleven.*
-5. Frecuencia o cierre: *I usually walk to work, but I never work at the weekend.* Para la segunda persona, repite el mismo orden y añade una frase de contraste al final: *My brother Tom is different.*
+1. Quién es y dónde vive.
+2. La mañana: qué haces y a qué hora.
+3. El trabajo o los estudios.
+4. La tarde y la noche.
+5. Frecuencia o cierre, y el contraste con la otra persona.
 
 ### 2.2 Un modelo breve
 
-> My name is Laura and I live in Valencia. My routine is simple. I work in a bookshop. On weekdays, I get up at seven and have breakfast at home. I start work at nine and have lunch at one. In the evening, I usually relax and cook dinner. I go to bed at eleven. My brother Tom is different. He gets up at five and goes to the gym before work. He never has breakfast at home. He finishes work at six, but he often works at the weekend.
+> My name is Laura and I live in Valencia. On weekdays, I get up at seven and have breakfast at home. I start work at nine and have lunch at one. In the evening, I relax and cook dinner, and I go to bed at eleven. My brother Tom is different: he gets up at five and goes to the gym before work, but he never has breakfast at home.
 
-Fíjate en tres cosas: los verbos de Laura van en forma base, los de Tom llevan *-s*, y el contraste se marca con *but*.
+Fíjate: Laura usa forma base, Tom lleva *-s* y el contraste va con *but*.
 
 ### 2.3 Pasar de «yo» a «él/ella»
 
@@ -38,14 +38,13 @@ Fíjate en tres cosas: los verbos de Laura van en forma base, los de Tom llevan 
 | *I have breakfast at home.* | *He has breakfast at home.* |
 | *I go to work by bus.* | *She goes to work by bus.* |
 | *I don't like tea.* | *He doesn't like tea.* |
-| *I usually walk.* | *She usually walks.* |
 | *Do you work here?* | *Does he work here?* |
 
-Al cambiar de persona cambian tres cosas: el verbo principal (*get up → gets up*), el auxiliar (*don't → doesn't*, *do → does*) y el pronombre. El adverbio de frecuencia no cambia de sitio.
+Cambian el verbo (*get up → gets up*), el auxiliar (*don't → doesn't*) y el pronombre; el adverbio no se mueve.
 
 ### 2.4 Conectores para comparar
 
-- **and** añade información (*I get up early and I have breakfast at home*); **but** contrasta (*I get up at seven, but my brother gets up at five*); **also** suma un dato (*She also works on Saturdays*); **first / then / after that / finally** ordenan las acciones dentro de una rutina.
+- **and** añade, **but** contrasta (*I get up at seven, but my brother gets up at five*) y **also** suma (*She also works on Saturdays*). Para ordenar: *first, then, after that, finally*.
 
 ### 2.5 La lista de control del curso
 
@@ -58,10 +57,10 @@ Al cambiar de persona cambian tres cosas: el verbo principal (*get up → gets u
 
 ### Contraste con el español
 
-- **El sujeto no se calla y la persona se marca una vez.** «Se levanta» → *She gets up*: pronombre y *-s*.
-- **«Mientras que» se simplifica a *but*.** *I get up at seven, but she gets up at five.*
-- **«También» no siempre es *too* al final.** *also* va delante del verbo: *She also works on Saturdays.*
-- **«Su» tiene dos traducciones.** *His routine* es la de él y *her routine* la de ella; el inglés marca el género del poseedor, no del sustantivo.
+- **La persona se marca dos veces.** «Se levanta» → *She gets up*: pronombre y *-s*.
+- **«Mientras que» → *but*.** *I get up at seven, but she gets up at five.*
+- **«También» no es *too* al final.** *also* va delante del verbo.
+- **«Su» tiene dos formas.** *His routine* (de él) y *her routine* (de ella).
 
 ## 3. Ejemplos
 

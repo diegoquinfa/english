@@ -56,25 +56,25 @@ C1. b · C2. b · C3. a · C4. b · C5. b
 
 ## 7. Autoevaluación
 
-1. «She ___ in a school.» — a) work · b) works · c) working · d) is work
-2. «They ___ like coffee.» — a) doesn't · b) don't · c) isn't · d) not
-3. «___ he get up early?» — a) Do · b) Does · c) Is · d) Are
-4. «Where ___ you live?» — a) do · b) does · c) are · d) is
-5. «I ___ tired in the morning.» — a) always am · b) am always · c) always · d) always is
-6. «He ___ to bed at eleven.» — a) go · b) goes · c) going · d) is go
+1. «She ___ in a school.» — a) work · b) working · c) works · d) is work
+2. «They ___ like coffee.» — a) don't · b) doesn't · c) isn't · d) not
+3. «___ he get up early?» — a) Do · b) Is · c) Are · d) Does
+4. «Where ___ you live?» — a) does · b) do · c) are · d) is
+5. «I ___ tired in the morning.» — a) always am · b) always · c) am always · d) always is
+6. «He ___ to bed at eleven.» — a) goes · b) go · c) going · d) is go
 7. ¿Cuál es correcta? — a) She have breakfast at home. · b) She has breakfast at home. · c) She haves breakfast at home. · d) She having breakfast at home.
-8. «I don't like tea.» — ___. — a) Me too · b) Me neither · c) So do I · d) Me either
+8. «I don't like tea.» — ___. — a) Me too · b) So do I · c) Me either · d) Me neither
 
 <details><summary>Respuestas y por qué</summary>
 
-1. b) works — *she* pide *-s*.
-2. b) don't — *they* pide *don't*.
-3. b) Does — *he* pide *does*.
-4. a) do — *you* pide *do*.
-5. b) am always — con *be*, adverbio después.
-6. b) goes — *go → goes* con *he*.
+1. c) works — *she* pide *-s*.
+2. a) don't — *they* pide *don't*.
+3. d) Does — *he* pide *does*.
+4. b) do — *you* pide *do*.
+5. c) am always — con *be*, adverbio después.
+6. a) goes — *go → goes* con *he*.
 7. b) She has breakfast at home. — *have → has*.
-8. b) Me neither — la frase es negativa.
+8. d) Me neither — la frase es negativa.
 
 </details>
 
