@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Presente perfecto en profundidad
 - **Clase:** 2 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** preguntar y responder por duración sin errores.
 

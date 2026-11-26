@@ -55,7 +55,7 @@ El tiempo va con *for*: *Boil the pasta for eight minutes.* El horno se precalie
 
 ### 2.4 Hábitos y colocaciones
 
-Para hábitos usas presente simple y adverbios de frecuencia: *I usually cook at home*, *She rarely eats out*, *We have takeaway twice a month*.
+Para hábitos usas presente simple y adverbios de frecuencia: *I usually cook at home*, *She rarely eats out*, *We have takeaway twice a month*. Para repasar la forma, abre [El presente simple](../../../01-a1-basico/02-presente-simple/01-presente-simple-forma-usos/README.md).
 
 Cada acción tiene su verbo fijo:
 

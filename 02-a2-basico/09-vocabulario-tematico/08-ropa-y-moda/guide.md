@@ -12,7 +12,7 @@
 
 ## 1. La idea en 60 segundos
 
-Comprar con criterio es distinguir tres verbos: *fit* (talla), *suit* (estilo y color) y *match* (combinar). El estilo se describe con adjetivos: *casual, smart, formal, trendy*. Y la ropa es incontable en español, pero *clothes* es plural en inglés.
+Un estilo se describe con adjetivos (*casual, smart, trendy*) y se concreta con estampados y materiales (*plain, striped, cotton*). Para combinar, el inglés separa *match* (mismo color o dibujo) de *go with* (quedan bien juntos). Las tallas y *fit/suit* ya los viste en A1; aquí añades el resto.
 
 ## 2. Explicación
 
@@ -26,10 +26,8 @@ Comprar con criterio es distinguir tres verbos: *fit* (talla), *suit* (estilo y 
 | trendy | /ˈtrendi/ | de moda |
 | old-fashioned | /ˌəʊld ˈfæʃnd/ | pasado de moda |
 | comfortable | /ˈkʌmftəbl/ | cómodo |
-| tight | /taɪt/ | ajustado |
-| loose | /luːs/ | holgado |
 
-*Smart* en británico es elegante, no inteligente. *Trendy* es moderno; *old-fashioned*, lo contrario.
+*Smart*, hablando de ropa, es elegante; para «inteligente» se usa *clever*. *Trendy* es moderno; *old-fashioned*, lo contrario.
 
 ### 2.2 Estampados y materiales
 
@@ -44,15 +42,14 @@ Comprar con criterio es distinguir tres verbos: *fit* (talla), *suit* (estilo y 
 | leather | /ˈleðə/ | cuero |
 | denim | /ˈdenɪm/ | vaquero |
 
-### 2.3 Los tres verbos de la ropa
+### 2.3 Combinar la ropa
 
-| Verbo | Qué decide | Ejemplo |
+| Verbo | Qué indica | Ejemplo |
 |---|---|---|
-| fit | la talla | This dress fits me. |
-| suit | el estilo y el color | Blue suits you. |
-| match | la combinación | Your shoes match your bag. |
+| match | mismo color o dibujo | Your shoes match your bag. |
+| go with | quedan bien juntos | That jacket goes with your jeans. |
 
-*Match* no lleva preposición: *It matches my jeans*, nunca *matches with*.
+*Match* no lleva preposición: *It matches my jeans*, nunca *matches with*. *Go with* sí la lleva. Para la talla y el estilo, repasa [fit y suit en A1](../../../01-a1-basico/06-situaciones/09-ropa-colores-comprar/README.md).
 
 ### 2.4 Vestirse y comprar
 
@@ -60,58 +57,58 @@ Comprar con criterio es distinguir tres verbos: *fit* (talla), *suit* (estilo y 
 - *put on*: ponerse.
 - *take off*: quitarse.
 - *dress up*: vestirse elegante.
-- *try on*: probarse.
-- *It's good value*: está bien de precio.
+- *good value*: bien de precio.
 
 Para describir lo que llevas ahora, repasa el [present continuous](../../../01-a1-basico/05-preferencias-habilidades/03-present-continuous-forma/README.md): *I'm wearing a denim jacket.*
 
 ### Contraste con el español
 
-«Quedar bien» se reparte entre *fit* (talla) y *suit* (estilo). «Combinar» es *match* o *go with*. «Ropa» es incontable en español, pero *clothes* es plural: *My clothes are new*. «Un trapo» es *a cloth*; «un conjunto» es *an outfit*. «De moda» es *fashionable* o *trendy*, no *in fashion* necesariamente.
+«Ropa» es incontable en español, pero *clothes* es plural: *My clothes are new*. «Un trapo» es *a cloth*; «un conjunto» es *an outfit*. «Combinar» se reparte entre *match* (igual) y *go with* (armoniza). «Ponerse» es *put on* y «quitarse» es *take off*; el español usa pronombres, el inglés no: *I put on my coat*. «De moda» es *fashionable* o *trendy*.
 
 ## 3. Ejemplos
 
-1. **This dress fits me perfectly.** — *Este vestido me queda perfecto de talla.* *Fit* es la talla.
-2. **That colour really suits you.** — *Ese color te queda muy bien.* *Suit* es el estilo.
-3. **Your shoes match your bag.** — *Tus zapatos combinan con tu bolso.* Sin preposición.
-4. **I'm wearing a casual outfit today.** — *Hoy llevo un conjunto informal.*
-5. **He dressed up for the interview.** — *Se vistió elegante para la entrevista.*
-6. **These jeans are too tight; I need a bigger size.** — *Estos vaqueros están muy ajustados; necesito una talla más.*
-7. **I tried on the jacket but it was too loose.** — *Me probé la chaqueta pero era demasiado holgada.*
-8. **She prefers plain clothes to striped ones.** — *Prefiere ropa lisa a la de rayas.*
-9. **This leather bag was good value.** — *Este bolso de cuero estaba bien de precio.*
-10. **Put on your coat and take off your shoes.** — *Ponte el abrigo y quítate los zapatos.*
+1. **I'm wearing a casual outfit today.** — *Hoy llevo un conjunto informal.*
+2. **He dressed up for the interview.** — *Se vistió elegante para la entrevista.*
+3. **That jacket goes with your jeans.** — *Esa chaqueta combina con tus vaqueros.*
+4. **Your shoes match your bag.** — *Tus zapatos combinan con tu bolso.*
+5. **She prefers plain clothes to striped ones.** — *Prefiere ropa lisa a la de rayas.*
+6. **He wore a checked shirt and plain trousers.** — *Llevaba una camisa de cuadros y pantalones lisos.*
+7. **This cotton T-shirt is very comfortable.** — *Esta camiseta de algodón es muy cómoda.*
+8. **This leather bag was good value.** — *Este bolso de cuero estaba bien de precio.*
+9. **Put on your coat and take off your shoes.** — *Ponte el abrigo y quítate los zapatos.*
+10. **She always wears trendy clothes.** — *Siempre lleva ropa de moda.*
 
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *The clothes is expensive.* · ✓ *The clothes are expensive.* — *clothes* es plural.
 2. ✗ *It matches with my shoes.* · ✓ *It matches my shoes.* — *match* no lleva preposición.
 3. ✗ *I bought a new cloth.* · ✓ *I bought a new outfit.* — *cloth* es tela; el conjunto es *outfit*.
-4. ✗ *This jacket is very tight to me.* · ✓ *This jacket is very tight on me.* — lo ajustado va *on* alguien.
-5. ✗ *That colour fits you.* · ✓ *That colour suits you.* — el color *suits*; la talla *fits*.
+4. ✗ *This jacket is too small to me.* · ✓ *This jacket is too small for me.* — la talla va con *for*.
+5. ✗ *I dress me up for parties.* · ✓ *I dress up for parties.* — *dress up* no lleva pronombre reflexivo.
 
 ## 5. Vocabulario y expresiones
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
 | casual | /ˈkæʒuəl/ | informal | |
-| smart | /smɑːt/ | elegante | BrE |
+| smart | /smɑːt/ | elegante | ropa |
 | formal | /ˈfɔːml/ | formal | |
 | trendy | /ˈtrendi/ | de moda | |
 | old-fashioned | /ˌəʊld ˈfæʃnd/ | pasado de moda | |
 | comfortable | /ˈkʌmftəbl/ | cómodo | |
-| tight | /taɪt/ | ajustado | |
-| loose | /luːs/ | holgado | |
 | plain | /pleɪn/ | liso | |
 | striped | /straɪpt/ | de rayas | |
-| wear | /weə/ | llevar puesto | |
-| fit | /fɪt/ | quedar de talla | |
-| suit | /suːt/ | quedar bien | |
-| match | /mætʃ/ | combinar | sin preposición |
+| checked | /tʃekt/ | de cuadros | |
+| floral | /ˈflɔːrəl/ | de flores | |
+| cotton | /ˈkɒtn/ | algodón | |
+| leather | /ˈleðə/ | cuero | |
+| match | /mætʃ/ | combinar (igual) | sin preposición |
+| go with | /ɡəʊ wɪð/ | combinar (armonizar) | |
+| dress up | /dres ˈʌp/ | vestirse elegante | |
 
 ## Fuentes
 
-- [Cambridge Dictionary](https://dictionary.cambridge.org/) — diferencia entre *fit*, *suit* y *match*.
+- [Cambridge Dictionary](https://dictionary.cambridge.org/) — diferencia entre *match*, *go with*, *fit* y *suit*.
 - [British Council LearnEnglish](https://learnenglish.britishcouncil.org/) — vocabulario de ropa y moda.
 - [BBC Learning English](https://www.bbc.co.uk/learningenglish/) — compras de ropa en diálogos reales.
 

@@ -59,6 +59,8 @@ El reembolso es el dinero; el cambio es otro producto. *Refund* como sustantivo 
 - *How long does delivery take?*
 - *It arrived damaged.*
 
+Para contar el pedido en pasado, repasa [Past simple regular](../../01-pasado/01-past-simple-regular/README.md).
+
 ### Contraste con el español
 
 «Pagar los zapatos» necesita *for*: *pay for the shoes*. «Comprar por internet» es *buy online*, sin preposición. «Devolver» se reparte entre *return* (el artículo) y *refund* (el dinero). «Hacer un pedido» es *place an order*. Y «estar en oferta» se dice *be on sale*, no *be in offer*.
@@ -82,7 +84,7 @@ El reembolso es el dinero; el cambio es otro producto. *Refund* como sustantivo 
 2. ✗ *I bought it by internet.* · ✓ *I bought it online.* — *online* es adverbio, sin preposición.
 3. ✗ *I want to return back the jacket.* · ✓ *I want to return the jacket.* — *return* ya significa «devolver».
 4. ✗ *I did an order yesterday.* · ✓ *I placed an order yesterday.* — la colocación es *place an order*.
-5. ✗ *I got a discount of 20%.* · ✓ *I got 20% off.* — *20% off* es la forma natural.
+5. ✗ *I made a command online.* · ✓ *I placed an order online.* — *command* es una orden militar; el pedido es *order*.
 
 ## 5. Vocabulario y expresiones
 
@@ -97,7 +99,7 @@ El reembolso es el dinero; el cambio es otro producto. *Refund* como sustantivo 
 | receipt | /rɪˈsiːt/ | recibo | *p* muda |
 | invoice | /ˈɪnvɔɪs/ | factura | |
 | refund | /ˈriːfʌnd/ | reembolso | verbo: /rɪˈfʌnd/ |
-| exchange | /ɪksˈtʃeɪndʒ/ | cambiar | exchange for |
+| send back | /send ˈbæk/ | devolver por correo | |
 | discount | /ˈdɪskaʊnt/ | descuento | 20% off |
 | in stock | /ɪn ˈstɒk/ | disponible | |
 | out of stock | /aʊt əv ˈstɒk/ | agotado | |

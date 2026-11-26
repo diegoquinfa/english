@@ -12,89 +12,89 @@
 
 ## 0. Diagnóstico: ¿ya lo sabes?
 
-1. ¿Qué verbo usas para la talla: *fit* o *suit*?
-2. ¿*Clothes is* o *clothes are*?
-3. ¿Cómo se dice «me probé la chaqueta»?
+1. ¿*Clothes is* o *clothes are*?
+2. ¿Cómo se dice «combinar» cuando dos prendas quedan bien juntas?
+3. ¿Qué significa *dress up*?
 
 <details><summary>Respuestas del diagnóstico</summary>
 
-1. *Fit*: la talla. *Suit* es el estilo o el color.
-2. *Clothes are*: es plural.
-3. *I tried on the jacket*.
+1. *Clothes are*: es plural.
+2. *Go with* (o *match* si son del mismo color).
+3. Vestirse elegante.
 
 </details>
 
 ## 6. Práctica guiada
 
-**A. Completa** con el adjetivo adecuado del recuadro: *casual · smart · formal · tight · loose*.
+**A. Completa** con el adjetivo adecuado del recuadro: *formal · casual · plain · old-fashioned · smart*.
 
 1. For a wedding, you need something ___.
 2. I wear ___ clothes at home: jeans and a T-shirt.
-3. These trousers are too ___, so I need a bigger size.
-4. This shirt is too ___ and looks like a bag.
+3. I prefer ___ shirts without patterns.
+4. That style was popular in the 1980s; now it's ___.
 5. He looks very ___ in that suit.
 
-**B. Completa** con *wear · put on · take off* en la forma correcta.
+**B. Completa** con *wear · put on · take off · dress* en la forma correcta.
 
 1. ___ your coat; it's cold outside.
 2. I ___ glasses every day.
 3. ___ your shoes before you come in.
-4. She is ___ a red dress today.
+4. We always ___ up for weddings.
 5. He ___ his hat when he entered the house.
 
 **C. Elige la opción correcta.**
 
-1. «This dress ___ me perfectly.» a) suits b) fits c) matches d) wears
-2. «Blue really ___ you.» a) suits b) fits c) matches d) takes
-3. «Your belt ___ your shoes.» a) suits b) fits c) matches d) wears
-4. «I need to ___ on these jeans before buying them.» a) put b) take c) try d) dress
-5. «It's a ___ shirt: no pattern at all.» a) striped b) checked c) floral d) plain
+1. «Your shoes ___ your belt.» a) suit b) match c) fit d) wear
+2. «This style was popular in the 1980s; now it's ___.» a) trendy b) smart c) old-fashioned d) plain
+3. «It's a ___ shirt: no pattern at all.» a) striped b) checked c) floral d) plain
+4. «That jacket ___ your jeans.» a) goes with b) goes to c) goes on d) goes in
+5. «The fabric is soft ___; perfect for summer.» a) leather b) cotton c) wool d) denim
 
 <details><summary>Respuestas</summary>
 
-A1. formal · A2. casual · A3. tight · A4. loose · A5. smart
-B1. Put on · B2. wear · B3. Take off · B4. wearing · B5. took off
-C1. b · C2. a · C3. c · C4. c · C5. d
+A1. formal · A2. casual · A3. plain · A4. old-fashioned · A5. smart
+B1. Put on · B2. wear · B3. Take off · B4. dress · B5. took off
+C1. b · C2. c · C3. d · C4. a · C5. b
 
 </details>
 
 ## 7. Autoevaluación
 
-1. «I'm going to a wedding, so I need something ___.» — a) formal · b) casual · c) plain · d) loose
-2. «These jeans are too ___; I need a bigger size.» — a) loose · b) plain · c) smart · d) tight
-3. «That colour really ___ you.» — a) matches · b) suits · c) wears · d) fits
-4. «Your shoes don't ___ your bag.» — a) suit · b) fit · c) match · d) wear
-5. «It's a ___ shirt: no pattern at all.» — a) plain · b) striped · c) checked · d) floral
-6. «He always ___ a suit to work.» — a) puts · b) takes · c) wears · d) dresses
-7. «We're going to ___ up for the party.» — a) put · b) dress · c) wear · d) take
-8. «This jacket is very ___; it feels like a pyjama.» — a) tight · b) smart · c) comfortable · d) formal
+1. «For a job interview, you should wear something ___.» — a) formal · b) casual · c) plain · d) loose
+2. «I don't like patterns; I prefer ___ colours.» — a) striped · b) checked · c) floral · d) plain
+3. «Your shoes ___ your bag perfectly.» — a) suit · b) match · c) fit · d) wear
+4. «This jacket ___ jeans; they look great together.» — a) matches with · b) dresses · c) goes with · d) puts on
+5. «She always ___ a denim jacket at the weekend.» — a) wears · b) puts · c) takes · d) dresses
+6. «We're going to ___ up for the party.» — a) put · b) take · c) wear · d) dress
+7. «This shirt is made of ___; it's cool in summer.» — a) leather · b) cotton · c) wool · d) denim
+8. «He looked very ___ in his new suit.» — a) old-fashioned · b) checked · c) smart · d) plain
 
 <details><summary>Respuestas y por qué</summary>
 
-1. a) formal — una boda pide ropa formal.
-2. d) tight — si necesitas otra talla, está ajustado.
-3. b) suits — el color *suits* a la persona.
-4. c) match — combinar es *match*, sin preposición.
-5. a) plain — sin estampado es *plain*.
-6. c) wears — llevar puesto es *wear*.
-7. b) dress — *dress up* es vestirse elegante.
-8. c) comfortable — como un pijama es cómodo.
+1. a) formal — una entrevista pide ropa formal.
+2. d) plain — sin estampado es *plain*.
+3. b) match — mismo color o dibujo es *match*.
+4. c) goes with — quedar bien juntos es *go with*.
+5. a) wears — llevar puesto es *wear*.
+6. d) dress — *dress up* es vestirse elegante.
+7. b) cotton — el algodón es fresco en verano.
+8. c) smart — elegante es *smart*.
 
 </details>
 
 ## 8. Producción libre
 
-- **Escritura:** describe en 80–120 palabras tu estilo: qué llevas normalmente, qué llevas en una ocasión formal y qué compras con criterio. Usa *fit*, *suit* y *match*.
+- **Escritura:** describe en 80–120 palabras tu estilo: qué llevas normalmente, qué llevas en una ocasión formal y cómo combinas la ropa. Usa *match*, *go with* y dos adjetivos de estilo.
 - **Oral:** graba 60 segundos describiendo la ropa de una persona de una foto.
-- **Checklist:** ¿usé *clothes are*? · ¿distinguí *fit* de *suit*? · ¿evité *matches with*? · ¿usé *put on* y *take off* correctamente?
+- **Checklist:** ¿usé *clothes are*? · ¿puse *match* sin preposición? · ¿usé *go with* para armonizar? · ¿distinguí *wear*, *put on* y *take off*?
 
 ## 9. Preguntas para tu tutor IA
 
 1. "Ask me ten questions about my style and the clothes I wear."
 2. "Role-play a shop assistant helping me choose an outfit for a wedding."
-3. "Explain the difference between fit, suit and match with clear examples."
+3. "Explain the difference between match, go with, fit and suit with clear examples."
 4. "Correct these sentences and explain why: 'The clothes is nice', 'It matches with my shoes'."
-5. "Describe a photo of an outfit and ask me to describe it in English."
+5. "Describe an outfit in English and ask me to guess the occasion."
 
 ## 10. Repaso espaciado
 

@@ -40,7 +40,7 @@ Describir una casa es responder a tres preguntas: qué tipo de vivienda es (*a t
 | quiet | /ˈkwaɪət/ | tranquilo |
 | safe | /seɪf/ | seguro |
 
-Para decir lo que hay, usa *there is / there are*: *There's a park nearby.*
+Para decir lo que hay, usa *there is / there are*: *There's a park nearby.* La forma está en [There is / there are](../../../01-a1-basico/03-have-can-imperativo/03-there-is-there-are/README.md).
 
 ### 2.3 Convivencia
 

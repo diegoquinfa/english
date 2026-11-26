@@ -67,7 +67,7 @@ C1. b · C2. a · C3. a · C4. b · C5. a
 5. «My ___ and I share the cooking.» — a) flatmate · b) landlord · c) tenant · d) neighbour
 6. «The area is very ___ at night; you can hear everything.» — a) quiet · b) safe · c) near · d) noisy
 7. «We ___ into our new flat last week.» — a) went · b) moved · c) changed · d) entered
-8. «There's a supermarket ___ — five minutes on foot.» — a) far away · b) distant · c) nearby · d) long
+8. «There's a supermarket ___ (five minutes on foot).» — a) far away · b) distant · c) nearby · d) long
 
 <details><summary>Respuestas y por qué</summary>
 
