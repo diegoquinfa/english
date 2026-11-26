@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** El futuro: planes, decisiones y predicciones
 - **Clase:** 5 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** hacer predicciones con distintos grados de certeza.
 
