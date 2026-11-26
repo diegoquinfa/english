@@ -44,7 +44,7 @@ Un resultado útil siempre trae tres datos: el *dataset*, la *metric* y el *base
 
 ### Contraste con el español
 
-El español académico abusa de la pasiva impersonal: "se propone", "se demuestra". El inglés prefiere *we propose* y *we show*, con sujeto explícito. "El artículo trata sobre" es *the paper is about*, no *treats about*. "Estado del arte" es *state of the art*, sin guiones cuando funciona como sustantivo. Y "limitación" del estudio es *limitation*, no *limitation of the study* traducido palabra por palabra.
+El español académico abusa de la pasiva impersonal: "se propone", "se demuestra". El inglés prefiere *we propose* y *we show*, con sujeto explícito. "El artículo trata sobre" es *the paper is about*, no *treats about*. "Estado del arte" es *state of the art*, sin guiones cuando funciona como sustantivo. Y "se realizaron experimentos" es *we ran experiments*, no *experiments were realized*.
 
 ## 3. Ejemplos
 
