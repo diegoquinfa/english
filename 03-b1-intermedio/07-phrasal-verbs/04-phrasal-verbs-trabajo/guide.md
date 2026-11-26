@@ -26,7 +26,7 @@ En el trabajo y en los estudios, los phrasal verbs nombran acciones concretas: *
 | follow up | hacer seguimiento | follow up an email |
 | fill in | rellenar | fill in a form |
 
-*Hand in* es entregar algo a una persona con autoridad. *Fill in* es rellenar un formulario; en inglés americano se usa *fill out*, igual de correcto.
+*Hand in* es entregar algo a una persona con autoridad. El *deadline* es la fecha límite: se cumple (*meet a deadline*) o se negocia. *Fill in* es rellenar un formulario; en inglés americano se usa *fill out*, igual de correcto.
 
 ### 2.2 Equipos y personas
 

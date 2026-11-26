@@ -25,7 +25,7 @@ La tecnología tiene su propio grupo de phrasal verbs: *log in*, *sign up*, *bac
 | log out | cerrar sesión | log out before you leave |
 | sign up | registrarse, crear cuenta | sign up for a course |
 
-*Sign up* crea la cuenta; *log in* entra en una cuenta que ya existe. *Log in* pide *to* delante del lugar: *log in to the website*.
+*Sign up* crea una *account* (cuenta); *log in* entra en una que ya existe. *Log in* pide *to* delante del lugar: *log in to the website*.
 
 ### 2.2 Guardar y apagar
 
@@ -35,7 +35,7 @@ La tecnología tiene su propio grupo de phrasal verbs: *log in*, *sign up*, *bac
 | shut down | apagar el equipo | sí |
 | plug in | enchufar | sí |
 
-Los tres son separables: *back up your photos* o *back your photos up*. Con pronombre, en medio: *back them up*, *shut it down*, *plug it in*. *Shut down* es apagar del todo, no solo la pantalla.
+Los tres son separables: *back up your photos* o *back your photos up*. Con pronombre, en medio: *back them up*, *shut it down*, *plug it in*. *Shut down* es apagar del todo, no solo la pantalla. *Plug in the charger* es enchufar el cargador; con pronombre, *plug it in*.
 
 ### 2.3 Lo que hace la tecnología sola
 
@@ -45,7 +45,7 @@ Los tres son separables: *back up your photos* o *back your photos up*. Con pron
 | go down | caerse un servicio | the site went down |
 | scroll through | deslizar por contenido | scroll through the comments |
 
-Estos verbos suelen ser intransitivos: describen lo que pasa sin que nadie lo haga. *Go down* no es «bajar»: es dejar de funcionar.
+Pop up y go down son intransitivos: describen lo que pasa sin que nadie lo haga. Scroll through sí lleva objeto: *scroll through the comments*. Y *go down* no es «bajar»: es dejar de funcionar.
 
 ### 2.4 El teléfono
 
@@ -91,7 +91,7 @@ El español dice «iniciar sesión» y «registrarse», verbos que ya incluyen l
 | plug in | /plʌɡ ˈɪn/ | enchufar | separable |
 | pop up | /pɒp ˈʌp/ | aparecer en pantalla | intransitivo |
 | go down | /ɡəʊ ˈdaʊn/ | caerse un servicio | intransitivo |
-| scroll through | /skrəʊl θruː/ | deslizar por contenido | intransitivo |
+| scroll through | /skrəʊl θruː/ | deslizar por contenido | con objeto |
 | hang up | /hæŋ ˈʌp/ | colgar una llamada | separable |
 | account | /əˈkaʊnt/ | cuenta | *create an account* |
 | password | /ˈpɑːswɜːd/ | contraseña | |

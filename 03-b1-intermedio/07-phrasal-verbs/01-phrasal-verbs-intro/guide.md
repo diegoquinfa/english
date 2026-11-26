@@ -19,7 +19,7 @@ Un phrasal verb es un verbo con una partícula que funciona como una sola palabr
 
 ### 2.1 Verbo + partícula = una unidad
 
-La partícula es una palabra corta: *up, down, on, off, in, out, away, back, through*. Al unirse al verbo, el conjunto tiene un significado propio.
+La partícula, o *particle*, es una palabra corta: *up, down, on, off, in, out, away, back, through*. Al unirse al verbo, el conjunto tiene un significado propio.
 
 | Verbo solo | Con partícula | Significado |
 |---|---|---|
@@ -41,7 +41,7 @@ No todos los phrasal verbs son igual de opacos. Hay tres grados:
 | Semiopaco | take off | quitarse la ropa o despegar, según el contexto |
 | Idiomático | put off | aplazar: nada en las palabras lo sugiere |
 
-Cuanto más idiomático es el verbo, más necesario es memorizarlo dentro de una frase. *Put off* solo se entiende si sabes que significa aplazar.
+Cuanto más *idiomatic* (idiomático) es el verbo, más necesario es memorizarlo dentro de una frase. *Put off* solo se entiende si sabes que significa aplazar.
 
 ### 2.3 Cómo estudiarlos: bloque, frase, imagen
 
@@ -60,7 +60,7 @@ Los phrasal verbs son normales al hablar, en series y en correos informales. En 
 
 ### Contraste con el español
 
-El español concentra el significado en un solo verbo: *buscar*, *apagar*, *cuidar*. También usa pronombres (*levantarse*, *irse*), pero nunca separa el verbo con una partícula. El inglés reparte el sentido entre verbo y partícula, y la partícula lleva el acento: *turn it OFF*. Por eso el hispanohablante dice *I look my keys*: traduce «busco» y pierde justo la parte que da el significado.
+El español concentra el significado en un solo verbo: *buscar*, *apagar*, *cuidar*. También usa pronombres (*levantarse*, *irse*), pero nunca separa el verbo con una partícula. El inglés reparte el sentido entre verbo y partícula, y la partícula suele llevarlo: *turn it OFF*. Por eso el hispanohablante dice *I look my keys*: traduce «busco» y pierde justo la parte que da el significado.
 
 ## 3. Ejemplos
 

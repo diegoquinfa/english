@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-Las relaciones se cuentan con verbos de dos piezas: *ask out*, *make up*, *break up*, *let down*. Algunos son separables y otros no, y dos de ellos se confunden siempre: *grow up* es crecer y *bring up* es criar. La clave está en quién hace la acción.
+Una *relationship* puede ser de pareja, de familia o de amistad, y se cuenta con verbos de dos piezas: *ask out*, *make up*, *break up*, *let down*. Algunos son separables y otros no, y dos de ellos se confunden siempre: *grow up* es crecer y *bring up* es criar. La clave está en quién hace la acción.
 
 ## 2. Explicación
 
@@ -26,7 +26,7 @@ Las relaciones se cuentan con verbos de dos piezas: *ask out*, *make up*, *break
 | make up | reconciliarse | recíproco |
 | break up | romper la relación | *break up with* alguien |
 
-*Ask out* es la invitación, no la relación: *he asked me out* es «me invitó a salir». *Fall out* es la discusión; *make up* es volver a estar bien. *Break up with* cierra la relación.
+*Ask out* es la invitación, no la relación: *he asked me out* es «me invitó a salir». *Fall out* es la discusión (suele seguir a un *argument*); *make up* es volver a estar bien. *Break up with* cierra la relación.
 
 ### 2.2 Crecer y criar
 
@@ -45,11 +45,11 @@ Las relaciones se cuentan con verbos de dos piezas: *ask out*, *make up*, *break
 | count on | contar con | inseparable |
 | let down | decepcionar | separable |
 
-*Count on* y *look after* llevan preposición fija: el objeto va siempre después. *Let down* es separable y con pronombre se parte: *you let me down*.
+*Count on* implica *trust*: confías en que esa persona estará. *Count on* y *look after* llevan preposición fija: el objeto va siempre después. *Let down* es separable y con pronombre se parte: *you let me down*.
 
 ### 2.4 Distanciarse
 
-*Drift apart* describe algo que pasa poco a poco: dos personas se van alejando sin una pelea concreta. Es intransitivo y suele usarse en pasado: *we drifted apart after university*. Para describir a esa persona, combínalo con una relativa: *the friend who let me down* ([repaso de relativas](../../../05-relativos-clausulas/01-defining-relative/README.md)).
+*Drift apart* describe algo que pasa poco a poco: dos personas se van alejando sin una pelea concreta. Es intransitivo y suele usarse en pasado: *we drifted apart after university*. Para describir a esa persona, combínalo con una relativa: *the friend who let me down* ([repaso de relativas](../../05-relativos-clausulas/01-defining-relative/README.md)).
 
 ### Contraste con el español
 

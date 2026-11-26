@@ -47,7 +47,7 @@ La diferencia importa: *get on* para transporte público y *get in* para coches.
 | pick up | recoger | separable; ya la viste en la clase 3 |
 | put up | alojar a alguien | separable |
 | stop over | hacer escala | intransitivo |
-| look around | visitar, explorar | intransitivo |
+| look around | visitar, explorar | con o sin objeto |
 
 *Put up* no es «poner arriba»: es dar cama a alguien. *Stop over* es una parada intermedia entre dos vuelos.
 
@@ -58,7 +58,7 @@ La diferencia importa: *get on* para transporte público y *get in* para coches.
 - *Can you drop me off at the station?* · ✗ *drop off me*
 - *They saw her off at the airport.* · ✗ *saw off her*
 
-El resto de la clase es intransitivo: no hay objeto que colocar.
+El resto (*check in*, *check out*, *set off*, *get on*, *get off*, *stop over*) es intransitivo: no hay objeto que colocar.
 
 ### Contraste con el español
 
@@ -99,7 +99,7 @@ El español dice «subir al tren» y «bajar del autobús», con preposiciones d
 | drop off | /drɒp ˈɒf/ | dejar a alguien | separable |
 | put up | /pʊt ˈʌp/ | alojar | separable |
 | stop over | /stɒp ˈəʊvə/ | hacer escala | intransitivo |
-| look around | /lʊk əˈraʊnd/ | recorrer, explorar | intransitivo |
+| look around | /lʊk əˈraʊnd/ | recorrer, explorar | explorar |
 | luggage | /ˈlʌɡɪdʒ/ | equipaje | incontable |
 | platform | /ˈplætfɔːm/ | andén | *at platform four* |
 

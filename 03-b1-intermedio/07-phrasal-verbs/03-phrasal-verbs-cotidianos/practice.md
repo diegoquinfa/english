@@ -41,7 +41,7 @@
 2. Turn off the lights. (con *them*)
 3. He gets up at six. (negativa)
 4. They go out on Fridays. (pregunta)
-5. Wake up the children. (con *them*)
+5. Turn on the lights. (con *them*)
 
 **C. Elige la opción correcta.**
 
@@ -54,7 +54,7 @@
 <details><summary>Respuestas</summary>
 
 A1. up · A2. down · A3. out · A4. in · A5. off
-B1. Tidy it up. · B2. Turn them off. · B3. He doesn't get up at six. · B4. Do they go out on Fridays? · B5. Wake them up.
+B1. Tidy it up. · B2. Turn them off. · B3. He doesn't get up at six. · B4. Do they go out on Fridays? · B5. Turn them on.
 C1. a · C2. a · C3. b · C4. c · C5. a
 
 </details>

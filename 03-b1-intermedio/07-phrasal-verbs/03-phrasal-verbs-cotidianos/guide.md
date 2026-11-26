@@ -34,10 +34,10 @@ Estos verbos describen acciones que se encadenan todos los días:
 
 ### 2.2 Verbos sin objeto
 
-Muchos verbos de rutina no llevan objeto: *wake up*, *get up*, *hurry up*, *calm down*, *sit down*, *stand up*, *go out*, *come in*. No hay nada que colocar, así que la partícula queda pegada al verbo.
+Muchos verbos de rutina no llevan objeto: *get up*, *hurry up*, *sit down*, *stand up*, *go out*, *come in*. No hay nada que colocar, así que la partícula queda pegada al verbo.
 
 - *I get up at seven.* · ✗ *I get up it.*
-- *Come in and sit down.* · ✗ *Come in me.*
+- *Come in and sit down.*
 
 ### 2.3 Verbos con objeto
 
@@ -64,7 +64,7 @@ El español usa pronombres reflexivos: «me levanto», «me despierto», «me si
 6. **Come in and sit down.** — *Entra y siéntate.* — dos verbos sin objeto.
 7. **Please stand up when the teacher arrives.** — *Poneos de pie cuando llegue el profesor.* — *stand up* = ponerse de pie.
 8. **I tidy up my desk every Friday.** — *Ordeno mi escritorio todos los viernes.* — también *tidy my desk up*.
-9. **Turn off the alarm and get up!** — *¡Apaga la alarma y levántate!* — rutina de lunes.
+9. **Turn off the alarm clock and get up!** — *¡Apaga la alarma y levántate!* — rutina de lunes.
 10. **They came back from the gym at nine.** — *Volvieron del gimnasio a las nueve.* — *come back* = volver.
 
 ## 4. Errores típicos de hispanohablantes

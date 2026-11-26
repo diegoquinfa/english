@@ -24,11 +24,11 @@ Algunos phrasal verbs aceptan el objeto en dos posiciones: *turn off the light* 
 | Separable | *turn off the light* / *turn the light off* | *turn it off* (solo así) |
 | Inseparable | *look after the children* | *look after them* |
 
-En el separable, el sustantivo puede ir antes o después de la partícula. En el inseparable, siempre después. El pronombre elimina toda duda: solo el separable lo admite en el medio.
+El *object* es lo que recibe la acción; el *pronoun* lo sustituye (*it*, *them*, *me*). En el separable, el sustantivo puede ir antes o después de la partícula. En el inseparable, siempre después. El pronombre elimina toda duda.
 
 ### 2.2 El pronombre decide
 
-Con un objeto pronominal (*it, them, me, him, her, us*) y un verbo separable, el pronombre va entre el verbo y la partícula. No es una opción de estilo: es el único orden posible.
+Con un objeto pronominal (*it, them, me, him, her, us*) y un verbo separable, el pronombre va entre el verbo y la partícula.
 
 - *Turn it off.* · ✗ *Turn off it.*
 - *Pick them up.* · ✗ *Pick up them.*
@@ -44,9 +44,9 @@ Tres pruebas, en este orden:
 2. Prueba con *it*: si *verbo + it + partícula* funciona, es separable.
 3. Prueba con un sustantivo: si puede ir antes de la partícula, es separable.
 
-Los verbos intransitivos (*take off*, *get up*, *come back*) no tienen objeto, así que la pregunta no se plantea: *The plane took off*.
+Los verbos intransitivos (*go out*, *get up*, *come back*) no tienen objeto, así que la pregunta no se plantea: *They went out at eight*.
 
-Cuidado con parejas que se escriben igual: *look up* es separable (*look it up*), pero *look after* es inseparable (*look after it*).
+Cuidado con parejas que se escriben igual: *look up* es separable (*look it up*), pero *look after* es inseparable (*look after it*). Otros separables frecuentes: *turn down* (bajar el volumen, rechazar) y *put on* (ponerse ropa): *turn it down*, *put it on*.
 
 ### 2.4 Los verbos con preposición nunca se separan
 
@@ -58,7 +58,7 @@ Cuidado con parejas que se escriben igual: *look up* es separable (*look it up*)
 
 ### Contraste con el español
 
-El español coloca el pronombre antes del verbo conjugado (*lo apago*) o pegado al infinitivo (*apagarlo*). El inglés separable lo mete dentro del verbo: *I turn it off*. Esa posición intermedia no existe en español, y de ahí sale el error *turn off it*. Con los inseparables, el español ayuda: *busco mis llaves* y *I'm looking for my keys* mantienen el orden.
+El español coloca el pronombre antes del verbo conjugado (*lo apago*) o pegado al infinitivo (*apagarlo*). El inglés separable lo mete dentro del verbo: *I turn it off*. Esa posición intermedia no existe en español, y de ahí sale el error *turn off it*.
 
 ## 3. Ejemplos
 

@@ -40,6 +40,18 @@ Forma base con _to_: _to learn_. Puede ser sujeto, objeto o expresión de propó
 Verbo que añade posibilidad, obligación, permiso o habilidad _(can, could, may,
 might, must, should, would)_. No lleva -s en tercera persona ni necesita _do_.
 
+**Phrasal verb (verbo frasal)**:
+Verbo + partícula(s) que forma una unidad de significado: *give up* (rendirse),
+*look after* (cuidar). El significado no se deduce de las partes.
+
+**Partícula**:
+Preposición o adverbio que acompaña al verbo en un phrasal verb (*up, off, on,
+through*) y cambia su significado.
+
+**Separable / inseparable**:
+Un phrasal verb separable admite el objeto entre verbo y partícula (*turn it
+off*); el inseparable no (*look after it*, nunca *look it after*).
+
 **Transitivo / intransitivo**:
 Transitivo necesita objeto _(I bought a car)_; intransitivo no _(I slept)_.
 
@@ -71,9 +83,43 @@ where_. Especificativa (sin comas, identifica) o explicativa (con comas, añade)
 **Conector (linker / connector)**:
 Palabra que une ideas: _and, but, because, although, however, therefore_.
 
+**Condicional (conditional)**:
+Estructura if + condición + consecuencia. Cero (verdades), primero (futuro real),
+segundo (hipótesis presente), tercero (pasado irreal) y mixtos.
+
+**Estilo indirecto (reported speech)**:
+Reportar lo dicho por otro ajustando tiempos, pronombres y marcadores de tiempo.
+
+**Cleft sentence**:
+Oración que escinde la información para enfatizar una parte: *What I need is
+time* / *It was Ana who called*.
+
 **Voz activa / pasiva**:
 Activa destaca al agente _(The chef cooked the meal)_; pasiva destaca la acción o
 el resultado _(The meal was cooked)_.
+
+## Clases de palabras
+
+**Sustantivo (noun)**:
+Nombra personas, cosas, lugares o ideas. Puede ser propio o común, contable o
+incontable, singular o plural.
+
+**Adjetivo (adjective)**:
+Describe o precisa a un sustantivo. En inglés no concuerda en género ni número
+(*two big houses*).
+
+**Adverbio (adverb)**:
+Modifica un verbo, un adjetivo u otro adverbio. Indica modo (*quickly*), lugar
+(*here*), tiempo (*yesterday*), frecuencia (*always*) o grado (*very*).
+
+**Preposición (preposition)**:
+Relaciona un sustantivo o pronombre con el resto de la oración (*in, on, at,
+through, with*).
+
+**Pronombre (pronoun)**:
+Sustituye a un sustantivo: sujeto (*I, she*), objeto (*me, her*), posesivo
+(*mine*), reflexivo (*myself*), relativo (*who, which*) o indefinido
+(*somebody, nothing*).
 
 ## Pronunciación
 
