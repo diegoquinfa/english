@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Pronunciación: los sonidos del inglés
 - **Clase:** 7 de 11
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** distinguir sh, ch, j y s en palabras frecuentes.
 

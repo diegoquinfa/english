@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Escritura: de la oración al correo
 - **Clase:** 2 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** aplicar las reglas de mayúscula, punto, coma y apóstrofo.
 

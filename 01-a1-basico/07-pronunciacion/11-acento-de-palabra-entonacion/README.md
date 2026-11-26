@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Pronunciación: los sonidos del inglés
 - **Clase:** 11 de 11
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** acentuar la sílaba correcta y usar entonación de pregunta.
 

@@ -293,8 +293,14 @@ def main():
         raw = os.path.abspath(dir_filter)
         if raw.startswith(ROOT):
             raw = os.path.relpath(raw, ROOT)
-        parts = raw.split(os.sep)
-        todo = [t for t in todo if t[1]["dir"] in parts and t[2]["dir"] in parts]
+        parts = [x for x in raw.split(os.sep) if x not in (".", "..")]
+        narrowed = [t for t in todo if t[0]["dir"] in parts]
+        if narrowed:
+            todo = narrowed
+        if parts and any(t[2]["dir"] == parts[-1] for t in todo):
+            todo = [t for t in todo if t[2]["dir"] == parts[-1]]
+        elif parts and any(t[1]["dir"] == parts[-1] for t in todo):
+            todo = [t for t in todo if t[1]["dir"] == parts[-1]]
     if batch_filter:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         from batch import batches
