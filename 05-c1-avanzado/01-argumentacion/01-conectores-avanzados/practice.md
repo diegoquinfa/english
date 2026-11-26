@@ -45,7 +45,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «Prices rose; ___, demand fell.» — a) conversely · b) thereby · c) albeit · d) whereby
+1. «Higher prices cut demand; ___, lower prices raise it.» — a) conversely · b) thereby · c) albeit · d) whereby
 2. «She passed the exam, ___ exhausted.» — a) although · b) albeit · c) notwithstanding · d) hence
 3. «The firm cut staff, ___ costs.» — a) thereby reducing · b) thereby it reduced · c) thereby reduced · d) thereby to reduce
 4. «___ the bad weather, the event went ahead.» — a) Notwithstanding of · b) Albeit · c) Notwithstanding · d) Insofar as

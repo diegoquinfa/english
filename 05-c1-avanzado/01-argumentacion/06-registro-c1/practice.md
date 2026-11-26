@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. ¿Qué eje decide cuánta autoridad te atribuyes? — a) formalidad · b) tecnicidad · c) postura · d) longitud
-2. «___ the report attached.» — a) Please kindly find · b) Please find · c) Please find herewith · d) Kindly find
+2. «___ the report attached.» — a) Please kindly find · b) Please find · c) Please find herewith · d) Please to find
 3. ¿Qué verbo es más llano que *commence*? — a) initiate · b) start · c) institute · d) embark
 4. «This paper ___ that costs matter.» — a) is gonna argue · b) gonna argue · c) argues · d) argues on
 5. «___ must use the data to reach a conclusion.» — a) One · b) Researchers · c) Somebody · d) It

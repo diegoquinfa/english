@@ -68,7 +68,7 @@ C1. c · C2. a · C3. b · C4. b · C5. c
 5. *I can't go* suena… — a) /aɪ kən ˈɡəʊ/ · b) /aɪ kæn ˈɡəʊ/ · c) /aɪ ˈkɑːnt ˈɡəʊ/ · d) /aɪ kənt ˈɡəʊ/
 6. La forma fuerte vuelve… — a) por contraste · b) en toda frase · c) tras pausa breve · d) con plural
 7. *Better than me* suena… — a) /ˈbetə ðæn ˈmiː/ · b) /ˈbetə ðən ˈmiː/ · c) /ˈbetə ðn ˈmiː/ · d) /ˈbetə θən ˈmiː/
-8. *but I know* suena… — a) /bʌt aɪ nəʊ/ · b) /bət aɪ nəʊ/ · c) /bɑːt aɪ nəʊ/ · d) /bʊt aɪ nəʊ/
+8. *at home* suena… — a) /æt həʊm/ · b) /ət həʊm/ · c) /ʌt həʊm/ · d) /ɑːt həʊm/
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -79,7 +79,7 @@ C1. c · C2. a · C3. b · C4. b · C5. c
 5. c) /aɪ ˈkɑːnt ˈɡəʊ/ — *can't* es siempre fuerte.
 6. a) por contraste — el énfasis exige la forma plena.
 7. b) /ˈbetə ðən ˈmiː/ — *than* se reduce a /ðən/.
-8. b) /bət aɪ nəʊ/ — *but* reduce la vocal; la /t/ queda breve.
+8. b) /ət həʊm/ — *at* reduce la vocal a schwa.
 
 </details>
 

@@ -45,7 +45,7 @@
 
 **C. Elige la opción correcta.**
 
-1. «The fee rose. ___ worried students.» — a) This increase · b) This · c) It · d) The same
+1. «Fees rose sharply. This ___ hit poorer families hardest.» — a) rise · b) is · c) has · d) was
 2. ¿Qué patrón repite el mismo sujeto en todas las frases? — a) lineal · b) constante · c) dividido · d) derivado
 3. «It was the cost ___ changed the decision.» — a) what · b) which · c) that · d) who
 4. «Researchers interviewed 40 teachers. Most of ___ had never used the tool.» — a) they · b) them · c) their · d) theirs
@@ -62,7 +62,7 @@ C1. a · C2. b · C3. c · C4. b · C5. c
 ## 7. Autoevaluación
 
 1. ¿Qué contiene el tema de una frase cohesionada? — a) información nueva · b) algo ya mencionado · c) una cita · d) un conector
-2. «The report describes a fall in sales. ___ began in March.» — a) This fall · b) This · c) It · d) Which
+2. «The report describes a fall in sales. ___ began in March.» — a) This fall · b) These · c) Which · d) They
 3. ¿Qué patrón convierte el rema en el tema siguiente? — a) constante · b) derivado · c) lineal · d) dividido
 4. «It was the price ___ changed demand.» — a) what · b) that · c) who · d) whose
 5. ¿Qué recurso pone otro elemento en el hueco de tema? — a) una cleft · b) un adverbio · c) una elipsis · d) un conector

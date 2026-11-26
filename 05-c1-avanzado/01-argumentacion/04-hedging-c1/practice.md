@@ -62,10 +62,10 @@ C1. b · C2. c · C3. a · C4. c · C5. d
 ## 7. Autoevaluación
 
 1. ¿Qué adverbio indica que una tesis es defendible con argumentos? — a) ostensibly · b) arguably · c) allegedly · d) presumably
-2. «The company was ___ aware of the risk.» — a) arguably · b) presumably · c) allegedly · d) ostensibly
+2. ¿Qué adverbio convierte «the company was aware of the risk» en una acusación no probada? — a) arguably · b) presumably · c) allegedly · d) ostensibly
 3. ¿Qué palanca limita *in most cases*? — a) la fuerza · b) la fuente · c) el alcance · d) el registro
 4. «___ the WHO, cases fell by a third.» — a) According to · b) According · c) As according to · d) In according
-5. ¿Qué par se contradice? — a) *clearly shows* · b) *may suggest* · c) *definitely possible* · d) *appears to indicate*
+5. ¿Qué frase mezcla certeza y duda en la misma afirmación? — a) *The data prove the drug may work* · b) *The data suggest the drug works* · c) *The drug appears to work* · d) *The drug probably works*
 6. «A ___ independent review cleared the company.» — a) presumably · b) arguably · c) ostensibly · d) purportedly
 7. ¿Cuándo sobra el matiz? — a) con datos sólidos · b) en un hecho establecido · c) en una hipótesis · d) en una muestra pequeña
 8. ¿Qué hace la atribución? — a) sube la fuerza · b) oculta al autor · c) pone la afirmación en otra boca · d) acorta la frase
@@ -76,7 +76,7 @@ C1. b · C2. c · C3. a · C4. c · C5. d
 2. c) allegedly. — Implica una acusación no probada.
 3. c) el alcance. — Delimita a cuántos casos se aplica.
 4. a) According to. — Es la forma fija para citar una fuente.
-5. c) definitely possible. — La certeza y la posibilidad se anulan.
+5. a) The data prove the drug may work. — *Prove* afirma y *may* duda: certeza y matiz se anulan.
 6. d) purportedly. — «Se dice que es independiente», sin prueba.
 7. b) en un hecho establecido. — Mitigarlo suena a inseguridad.
 8. c) pone la afirmación en otra boca. — Muestra que conoces el debate.

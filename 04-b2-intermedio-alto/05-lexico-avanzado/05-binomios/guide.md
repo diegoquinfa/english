@@ -53,7 +53,7 @@ El orden fijo es parte del significado. *Sooner or later* no admite *later or so
 
 ### Contraste con el español
 
-El español también tiene parejas fijas: «ida y vuelta», «más o menos», «poco a poco», «toma y daca». El orden no siempre coincide: «toma y daca» es *give and take*, «de un lado a otro» es *back and forth* y «ida y vuelta» es *there and back*. No traduzcas en el orden español: el orden inglés es parte del bloque.
+El español también tiene parejas fijas: «ida y vuelta», «más o menos», «poco a poco», «toma y daca». El orden no siempre coincide: «toma y daca» es *give and take* e «ida y vuelta», *there and back*. No traduzcas en el orden español: el orden inglés es parte del bloque.
 
 ## 3. Ejemplos
 

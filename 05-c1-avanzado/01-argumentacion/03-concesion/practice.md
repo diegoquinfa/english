@@ -66,7 +66,7 @@ C1. b · C2. a · C3. a · C4. b · C5. a
 3. ¿Qué conector introduce la réplica tras conceder? — a) even so · b) because · c) moreover · d) albeit
 4. «___ I like the plan, I have doubts.» — a) Much although · b) Much as · c) Despite · d) Even so
 5. ¿Qué error comete conceder que «el plan es un desastre»? — a) concede lo máximo · b) repite el tema · c) cambia de registro · d) abusa de conectores
-6. «___, the survey covered only adults.» — a) Granted · b) Despite · c) While · d) However
+6. «___, the survey covered only adults.» — a) Granted · b) Despite · c) While · d) Albeit
 7. «He ___ the claim, but he did not prove it false.» — a) refuted · b) rebutted · c) conceded · d) granted
 8. «However ___ the data look, one cohort is not enough.» — a) convince · b) convincing · c) convinced · d) to convince
 

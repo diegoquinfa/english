@@ -33,7 +33,6 @@ El inglés es de ritmo acentual: las palabras con contenido llevan el golpe y la
 | from | /frɒm/ | /frəm/ | from here /frəm ˈhɪə/ |
 | at | /æt/ | /ət/ | at home /ət ˈhəʊm/ |
 | than | /ðæn/ | /ðən/ | better than me |
-| but | /bʌt/ | /bət/ | but I know /bət aɪ ˈnəʊ/ |
 
 ### 2.3 La /h/ que desaparece
 
