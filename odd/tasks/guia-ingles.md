@@ -63,3 +63,16 @@ Lotes de 4–10 clases por subagente, un curso por lote, superficies disjuntas.
 El brief se genera con `python3 tools/batch.py <id>` e incluye rutas, foco,
 vecinos y reglas. El contenido sigue `tools/CONTENT-SPEC.md`. Los índices se
 regeneran con `python3 tools/build.py --indexes`.
+
+### L4 — Ajuste del usuario: estructura y validación pedagógica (verbatim)
+
+> Haz que las clases de los cursos, o sea las carpetas, tambien esten enumeradas, ademas, creo que sale mejor que sigas la estructura recomendada de @teach y no solo un readme.md con todo
+
+> Siento dificil de seguir un solo archivo markdown, organiza mejor las clases
+
+> Haz que en cada validacion valide si es demasiado contenido en un solo archivo, si es realmente valido separar contenido, hay suficiente teoria, ejemplos o vale la pena agregar, analisa mas alla de que tiene contenido, sino desde un enfoque de docencia y educacion y capacidad cognitiva de la persona que va a aprender.
+
+Decisiones: carpetas `NN-slug`; cinco archivos por clase (`README.md`, `lesson.html`,
+`guide.md`, `practice.md`, `notes.md`); QA con severidad y umbrales cognitivos
+(`tools/PEDAGOGY.md`); revisión docente por subagente (`tools/REVIEW-SPEC.md`)
+con veredictos `ok / ajustar / dividir / fusionar`.
