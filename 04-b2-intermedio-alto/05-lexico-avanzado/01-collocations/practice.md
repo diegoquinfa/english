@@ -45,11 +45,11 @@
 
 **C. Elige la opción correcta.**
 
-1. «I need to ___ a phone call.» — a) do · b) make · c) take · d) pay
+1. «I need to ___ a phone call.» — a) do · b) make · c) give · d) pay
 2. «The weather was terrible: we had ___ rain.» — a) strong · b) powerful · c) heavy · d) hard
 3. «Can I have a ___ coffee, please?» — a) strong · b) heavy · c) deep · d) hard
 4. «She ___ a serious mistake in the email.» — a) did · b) took · c) made · d) committed
-5. «The results are ___ concerned about safety.» — a) deeply · b) strongly · c) highly · d) heavily
+5. «The app is ___ available in Europe.» — a) widely · b) deeply · c) highly · d) strongly
 
 <details><summary>Respuestas</summary>
 
@@ -61,11 +61,11 @@ C1. b · C2. c · C3. a · C4. c · C5. a
 
 ## 7. Autoevaluación
 
-1. ¿Qué verbo forma la colocación correcta con *a decision*? — a) do · b) take · c) make · d) give
+1. ¿Qué verbo es la opción estándar en registro neutro con *a decision*? — a) do · b) take · c) make · d) give
 2. «We had ___ rain during the trip.» — a) strong · b) heavy · c) powerful · d) deep
 3. «She ___ attention to every detail.» — a) pays · b) makes · c) takes · d) does
 4. «The report ___ a clear conclusion.» — a) takes · b) does · c) makes · d) draws
-5. «I ___ this restaurant.» — a) deeply recommend · b) highly recommend · c) strongly recommend · d) heavily recommend
+5. «She is ___ concerned about the results.» — a) highly · b) deeply · c) heavily · d) widely
 6. ¿Qué verbo va con *homework* y *business*? — a) make · b) take · c) do · d) pay
 7. «He ___ a crime and went to prison.» — a) made · b) did · c) took · d) committed
 8. «The app is ___ available in Europe.» — a) widely · b) deeply · c) highly · d) strongly
@@ -76,7 +76,7 @@ C1. b · C2. c · C3. a · C4. c · C5. a
 2. b) heavy. — La lluvia intensa es *heavy rain*.
 3. a) pays. — *Pay attention* es la pareja fija.
 4. d) draws. — *Draw a conclusion*: se extrae de los datos.
-5. b) highly recommend. — *Highly* intensifica verbos de opinión como *recommend*.
+5. b) deeply. — *Deeply concerned* es la colocación para emociones intensas.
 6. c) do. — *Do homework* y *do business* son actividades, no resultados.
 7. d) committed. — Un delito se *commits*, no se *makes*.
 8. a) widely. — *Widely available* significa disponible en muchos sitios.

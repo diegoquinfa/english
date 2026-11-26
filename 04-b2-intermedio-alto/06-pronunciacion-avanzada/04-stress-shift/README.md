@@ -3,7 +3,7 @@
 - **Nivel:** B2 · Intermedio alto
 - **Curso:** Pronunciación avanzada y discurso conectado
 - **Clase:** 4 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** acentuar derivados correctamente.
 

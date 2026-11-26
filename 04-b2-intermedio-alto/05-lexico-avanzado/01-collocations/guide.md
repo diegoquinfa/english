@@ -47,15 +47,15 @@ Cuatro familias cubren gran parte del B2:
 | do + sustantivo | do homework, do business, do damage | hacer deberes, negociar, dañar |
 | adjetivo fuerte + sustantivo | heavy rain, strong coffee, golden opportunity | lluvia fuerte, café cargado, oportunidad única |
 
-*Make* produce un resultado; *do* describe una actividad. Es una pista útil, no una ley: *do the shopping* es una tarea. Cuando la pista no decide, memoriza la pareja.
+*Make* produce un resultado; *do* describe una actividad. Es una pista útil, no una ley: *do the shopping* es una tarea. Cuando la pista no decide, memoriza la pareja. También: *commit a crime*, *widely available*, *break the rules*.
 
 ### 2.4 Cómo memorizar una pareja
 
-No guardes *decision*: guarda *make a decision*. Escribe el bloque, añade una frase propia y asócialo a una imagen. Después cambia el tiempo y la persona: *she made a decision*, *we have made a decision*. La pareja se fija usándola, no leyéndola.
+No guardes *decision*: guarda *make a decision*. Escribe el bloque, añade una frase propia y asócialo a una imagen. Después cambia el tiempo y la persona. La pareja se fija usándola, no leyéndola.
 
 ### Contraste con el español
 
-El español tiene menos verbos comodín de los que parece y admite casi cualquier combinación: «tomar una decisión» y «hacer una decisión» se entienden. El inglés no admite esa libertad: *take a decision* existe en inglés británico formal, pero *make a decision* es la opción segura. Ante la duda, busca la pareja en el diccionario, no traduzcas el verbo.
+El español admite casi cualquier combinación: «tomar una decisión» y «hacer una decisión» se entienden. El inglés no admite esa libertad: *take a decision* existe en inglés británico formal, pero *make a decision* es la opción segura. Ante la duda, busca la pareja en el diccionario, no traduzcas el verbo.
 
 ## 3. Ejemplos
 
@@ -68,7 +68,7 @@ El español tiene menos verbos comodín de los que parece y admite casi cualquie
 7. **I'd like a strong coffee, please.** — *Quiero un café cargado, por favor.* — *strong coffee*, no *heavy coffee*.
 8. **The team has made remarkable progress.** — *El equipo ha avanzado muchísimo.* — *make progress*.
 9. **She is deeply concerned about the results.** — *Está muy preocupada por los resultados.* — *deeply concerned*.
-10. **I highly recommend this book.** — *Recomiendo mucho este libro.* — *highly recommend*, no *strongly recommend* en este contexto.
+10. **I highly recommend this book.** — *Recomiendo mucho este libro.* — *highly* intensifica recomendaciones.
 
 ## 4. Errores típicos de hispanohablantes
 
@@ -82,7 +82,7 @@ El español tiene menos verbos comodín de los que parece y admite casi cualquie
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
-| make a decision | /meɪk ə dɪˈsɪʒn/ | tomar una decisión | no *take* en registro neutro |
+| make a decision | /meɪk ə dɪˈsɪʒn/ | tomar una decisión | estándar; *take* es formal británico |
 | take a risk | /teɪk ə rɪsk/ | asumir un riesgo | también *take a chance* |
 | pay attention | /peɪ əˈtenʃn/ | prestar atención | lleva *to* + objeto |
 | draw a conclusion | /drɔː ə kənˈkluːʒn/ | llegar a una conclusión | de datos o pruebas |
@@ -90,7 +90,7 @@ El español tiene menos verbos comodín de los que parece y admite casi cualquie
 | heavy rain | /ˈhevi reɪn/ | lluvia fuerte | *heavy*, no *strong* |
 | strong coffee | /strɒŋ ˈkɒfi/ | café cargado | *strong*, no *heavy* |
 | deeply concerned | /ˈdiːpli kənˈsɜːnd/ | muy preocupado | *deeply* + emoción |
-| highly recommend | /ˈhaɪli ˌrekəˈmend/ | recomendar mucho | *highly*, no *strongly* |
+| highly recommend | /ˈhaɪli ˌrekəˈmend/ | recomendar mucho | *highly* intensifica recomendaciones. |
 | make progress | /meɪk ˈprəʊɡres/ | avanzar, progresar | incontable, sin *a* |
 | commit a crime | /kəˈmɪt ə kraɪm/ | cometer un delito | *commit*, no *make* |
 | a golden opportunity | /ə ˈɡəʊldən ˌɒpəˈtjuːnəti/ | una oportunidad única | colocación fija |

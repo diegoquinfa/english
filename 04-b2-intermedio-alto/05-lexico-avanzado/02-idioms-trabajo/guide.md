@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-Un idiom es una expresión fija cuyo significado no sale de sus palabras: *in the loop* no es «en el bucle», es «informado». En el trabajo aparecen en reuniones, correos y pasillos. Se aprenden como bloques, con su situación y su registro: casi todos son informales y no entran en un contrato.
+Un idiom es una expresión fija cuyo significado no sale de sus palabras: *in the loop* no es «en el bucle», es «informado». Se aprenden como bloques, con su situación y su registro: casi todos son informales y no entran en un contrato.
 
 ## 2. Explicación
 
@@ -44,7 +44,7 @@ Circulan en reuniones y correos internos; *touch base* pide un contacto corto.
 | back to the drawing board | empezar de nuevo | the plan failed. |
 | a dead end | callejón sin salida | the talks reached a dead end. |
 
-*Cut corners* siempre es negativo: hacerlo peor para gastar menos. *A steep learning curve* describe la tarea, no a la persona.
+*Cut corners* es negativo: hacerlo peor para gastar menos. *A steep learning curve* describe la tarea.
 
 ### 2.4 Registro: cuándo usarlos
 
@@ -58,7 +58,7 @@ Los idioms de trabajo son idioma hablado culto: naturales en una reunión, impro
 
 ### Contraste con el español
 
-El español también tiene idioms laborales: «estar al tanto», «remar en la misma dirección». La trampa es traducirlos palabra por palabra: «estar al tanto» es *be in the loop*, no *be in the know*; «salirse del molde» se acerca a *think outside the box*, pero la imagen inglesa es la caja.
+El español también tiene idioms laborales: «estar al tanto» o «remar en la misma dirección». La trampa es traducirlos literalmente: «estar al tanto» es *be in the loop*; «salirse del molde» se acerca a *think outside the box*, pero la imagen inglesa es la caja.
 
 ## 3. Ejemplos
 
@@ -79,7 +79,7 @@ El español también tiene idioms laborales: «estar al tanto», «remar en la m
 2. ✗ *We are in the same page about the budget.* · ✓ **We are on the same page about the budget.** — la preposición es *on*.
 3. ✗ *I have a steep learning curve in this job.* · ✓ **This job has a steep learning curve.** — la curva pertenece a la tarea.
 4. ✗ *Let's make the ball rolling.* · ✓ **Let's get the ball rolling.** — el verbo es *get*.
-5. ✗ *We touched base about the new design.* · ✓ **We touched base on the new design.** — *touch base on* un tema.
+5. ✗ *Let's touch base the schedule.* · ✓ **Let's touch base on the schedule.** — falta la preposición *on*.
 
 ## 5. Vocabulario y expresiones
 
@@ -89,13 +89,11 @@ El español también tiene idioms laborales: «estar al tanto», «remar en la m
 | on the same page | /ɒn ðə seɪm peɪdʒ/ | de acuerdo | idea compartida. |
 | think outside the box | /θɪŋk ˌaʊtˈsaɪd ðə bɒks/ | buscar ideas nuevas | registro informal. |
 | pull your weight | /pʊl jɔː weɪt/ | aportar tu parte | trabajo en equipo. |
-| get down to business | /ɡet daʊn tə ˈbɪznəs/ | ir al grano | empezar lo importante. |
 | a steep learning curve | /ə stiːp ˈlɜːnɪŋ kɜːv/ | mucho que aprender | describe la tarea. |
 | touch base | /tʌtʃ beɪs/ | hablar brevemente | contacto corto. |
 | call it a day | /kɔːl ɪt ə deɪ/ | dejarlo por hoy | fin de la jornada. |
 | cut corners | /kʌt ˈkɔːnəz/ | ahorrar saltándose calidad | siempre negativo. |
 | back to the drawing board | /bæk tə ðə ˈdrɔːɪŋ bɔːd/ | empezar de nuevo | tras un fallo. |
-| a win-win situation | /ə wɪn wɪn ˌsɪtʃuˈeɪʃn/ | todos ganan | negociación. |
 | take the lead | /teɪk ðə liːd/ | liderar | asumir el mando. |
 | get the ball rolling | /ɡet ðə bɔːl ˈrəʊlɪŋ/ | poner en marcha | iniciar algo. |
 | a dead end | /ə ded end/ | callejón sin salida | sin avance posible. |
