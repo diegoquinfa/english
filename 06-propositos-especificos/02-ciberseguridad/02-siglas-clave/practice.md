@@ -45,17 +45,17 @@
 
 **C. Elige la opción correcta.**
 
-1. «___ IDS flagged the traffic.» — a) A · b) An · c) The a · d) Some
-2. ¿Qué sigla se deletrea? — a) SOC · b) SIEM · c) VPN · d) NATO
-3. «We have two ___ in two regions.» — a) VPN · b) VPNs · c) VPN's · d) VPNes
-4. «The SOC ___ the alert in four minutes.» — a) triaged · b) triage · c) triages · d) triaging
-5. «MFA ___ the login even with the right password.» — a) blocked · b) block · c) blocking · d) blocks
+1. «The SOC team meets ___ the second floor.» — a) in · b) on · c) at · d) to
+2. «We have two ___ in two regions.» — a) VPN · b) VPNs · c) VPN's · d) VPNes
+3. «MFA ___ the login even with the right password.» — a) blocked · b) block · c) blocking · d) blocks
+4. «___ is a detection system.» — a) A IDS · b) An IDS · c) The a IDS · d) IDS the
+5. «Expand the acronym ___ first mention.» — a) in · b) on · c) at · d) by
 
 <details><summary>Respuestas</summary>
 
 A1. virtual private network · A2. multi-factor authentication · A3. intrusion detection system · A4. security operations centre · A5. security information and event management
 B1. We enforce MFA on every admin account. · B2. A VPN was down for twenty minutes. · B3. The IDS alerts were ignored overnight. · B4. She connected to the client VPN. · B5. The SOC team meets on the second floor.
-C1. b · C2. c · C3. b · C4. a · C5. a
+C1. b · C2. b · C3. a · C4. b · C5. c
 
 </details>
 

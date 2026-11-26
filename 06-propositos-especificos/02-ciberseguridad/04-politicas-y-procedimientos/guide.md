@@ -30,7 +30,7 @@ La política responde a *what* y *who*: qué está permitido y quién es respons
 | should | recomendación | Managers should review access quarterly. |
 | may | permiso | Only the owner may approve access. |
 
-*Shall* aparece en contratos y normas formales; en una política interna suena rígido y se sustituye por *must*. *Can* habla de capacidad, no de permiso: *you can reset it* no autoriza a nadie.
+*Shall* aparece en contratos y normas formales; en una política interna suena rígido y se sustituye por *must*. *Can* habla de capacidad o posibilidad; en una política, el permiso se escribe con *may*: *you can reset it* no autoriza a nadie.
 
 ### 2.3 El sujeto es un rol
 
@@ -52,7 +52,7 @@ El español usa el futuro para obligar: «todo el personal deberá notificar». 
 
 1. **All staff must report a suspected incident within one hour.** — *Todo el personal debe notificar un incidente sospechoso en una hora.* — obligación general.
 2. **Contractors must not store customer data on personal devices.** — *Los contratistas no deben guardar datos de clientes en dispositivos personales.* — prohibición.
-3. **Only the asset owner may approve access to the finance share.** — *Solo el propietario del activo puede aprobar el acceso al recurso financiero.* — permiso limitado.
+3. **Only the asset owner may approve access to the finance share.** — *Solo el propietario del activo puede aprobar el acceso a la carpeta compartida de finanzas.* — permiso limitado.
 4. **Managers should review permissions every quarter.** — *Los responsables deberían revisar los permisos cada trimestre.* — recomendación.
 5. **This policy applies to all employees, contractors and interns.** — *Esta política se aplica a todo el personal, contratistas y becarios.* — alcance.
 6. **The CISO is responsible for the annual review.** — *El CISO es responsable de la revisión anual.* — rol.
@@ -80,7 +80,7 @@ El español usa el futuro para obligar: «todo el personal deberá notificar». 
 | scope | /skəʊp/ | alcance | a quién y a qué aplica. |
 | requirement | /rɪˈkwaɪəmənt/ | requisito | obligación concreta. |
 | compliance | /kəmˈplaɪəns/ | cumplimiento | seguir la norma. |
-| enforcement | /ɪnˈfɔːsmənt/ | aplicación forzosa | qué pasa si se incumple. |
+| enforcement | /ɪnˈfɔːsmənt/ | aplicación de la norma | qué pasa si se incumple. |
 | exception | /ɪkˈsepʃn/ | excepción | salida autorizada. |
 | approval | /əˈpruːvl/ | aprobación | permiso formal. |
 | role | /rəʊl/ | rol | sujeto de la regla. |

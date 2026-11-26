@@ -29,33 +29,33 @@
 
 **A. Completa con plaintext, ciphertext, key, hash o certificate.**
 
-1. Without the ___ , the backup cannot be decrypted.
+1. Without the ___, the backup cannot be decrypted.
 2. The message is readable as ___ before encryption.
 3. The ___ shows that the public key belongs to the server.
 4. A ___ cannot be reversed, only compared.
-5. After encryption, the file is unreadable ___ .
+5. After encryption, the file is unreadable ___.
 
 **B. Pasa a pasiva o corrige la preposición.**
 
-1. *TLS encrypts the traffic in transit.* → The traffic ___ .
-2. *We store the passwords as hashes.* → The passwords ___ .
+1. *TLS encrypts the traffic in transit.* → The traffic ___.
+2. *We store the passwords as hashes.* → The passwords ___.
 3. *The data is encrypted on rest.*
 4. *The disk was encrypt last week.*
-5. *Someone rotates the key every quarter.* → The key ___ .
+5. *Someone rotates the key every quarter.* → The key ___.
 
 **C. Elige la opción correcta.**
 
-1. El cifrado simétrico es rápido porque… — a) usa un par de claves · b) comparte una sola clave · c) no usa clave · d) usa un hash
-2. El cifrado asimétrico resuelve… — a) el reparto de la clave · b) la velocidad del disco · c) el tamaño del backup · d) el registro de logs
-3. «The password is stored as a ___ .» — a) key · b) certificate · c) hash · d) ciphertext
-4. «Data is encrypted ___ rest.» — a) in · b) on · c) at · d) by
-5. La clave que se reparte sin miedo es… — a) la privada · b) la de sesión · c) la simétrica · d) la pública
+1. «Symmetric encryption is fast because it uses ___.» — a) two keys · b) one shared key · c) a hash · d) a certificate
+2. «___ proves that a public key belongs to a domain.» — a) A hash · b) A key · c) A certificate · d) A log
+3. «Passwords are stored as ___.» — a) ciphertext · b) plaintext · c) keys · d) hashes
+4. «Data in transit is protected by ___.» — a) TLS · b) a hash · c) a backup · d) a log
+5. «The private key ___.» — a) is published · b) is shared with clients · c) stays secret · d) is optional
 
 <details><summary>Respuestas</summary>
 
 A1. key · A2. plaintext · A3. certificate · A4. hash · A5. ciphertext
 B1. The traffic is encrypted in transit by TLS. · B2. The passwords are stored as hashes. · B3. The data is encrypted at rest. · B4. The disk was encrypted last week. · B5. The key is rotated every quarter.
-C1. b · C2. a · C3. c · C4. c · C5. d
+C1. b · C2. c · C3. d · C4. a · C5. c
 
 </details>
 
@@ -64,7 +64,7 @@ C1. b · C2. a · C3. c · C4. c · C5. d
 1. ¿Qué convierte texto claro en texto cifrado? — a) la clave · b) el hash · c) el certificado · d) el log
 2. El cifrado simétrico usa… — a) dos claves públicas · b) una sola clave compartida · c) un hash · d) un certificado
 3. En el cifrado asimétrico, la clave privada… — a) cifra el tráfico web · b) se publica · c) descifra lo que cifró la pública · d) se comparte con el cliente
-4. «The password is stored as a ___ , not as ciphertext.» — a) key · b) certificate · c) plaintext · d) hash
+4. «The password is stored as a ___, not as ciphertext.» — a) key · b) certificate · c) plaintext · d) hash
 5. «TLS protects data ___ transit.» — a) in · b) on · c) at · d) by
 6. «An attacker with the key can ___ the backup.» — a) hash · b) decrypt · c) certify · d) patch
 7. ¿Qué NO se puede descifrar? — a) el texto cifrado · b) el tráfico TLS · c) un hash · d) un backup cifrado

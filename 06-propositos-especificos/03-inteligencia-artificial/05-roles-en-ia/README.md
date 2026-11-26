@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Inglés para inteligencia artificial
 - **Clase:** 5 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** entender el mapa de puestos.
 

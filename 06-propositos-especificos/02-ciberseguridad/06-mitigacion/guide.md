@@ -25,9 +25,9 @@
 
 *Recommend* y *suggest* van seguidos de gerundio: *we recommend enforcing MFA*, *we suggest rotating the keys*. Nunca *recommend to enforce*. Para una propuesta directa, *we should* + infinitivo: *we should segment the network*. *Consider* también pide gerundio: *consider disabling the legacy portal*. En un informe, cada propuesta empieza por el verbo y sigue con el objeto: *restrict outbound traffic*, no *it would be good to restrict*.
 
-### 2.3 Prevenir, detectar, responder
+### 2.3 Tres capas de control
 
-Las medidas se agrupan en tres capas. Prevenir: MFA, parches, **least privilege**. Detectar: IDS, registros, monitoring. Responder: copias de seguridad y playbooks. Una capa sola no basta: el IDS avisa, pero sin un playbook nadie responde. La **defense in depth** combina capas para que una falla no abra todo.
+Las medidas se agrupan en tres capas. Prevenir: MFA, parches, **least privilege**. Detectar: IDS, registros, monitoring. Responder y recuperar: playbooks y copias de seguridad. Una capa sola no basta: el IDS avisa, pero sin un playbook nadie responde. La **defense in depth** combina capas para que una falla no abra todo.
 
 ### 2.4 Menos privilegio, más segmentación
 
@@ -44,17 +44,17 @@ Cada propuesta lleva dueño, plazo y coste. Empieza por el quick win, la medida 
 ## 3. Ejemplos
 
 1. **We recommend enforcing MFA on every remote session.** — *Recomendamos aplicar MFA en cada sesión remota.* — recommend + gerundio.
-2. **The quickest win is to disable the legacy portal.** — *La victoria más rápida es desactivar el portal antiguo.* — prioridad.
+2. **The quickest win is to disable the legacy portal.** — *La medida más rápida es desactivar el portal antiguo.* — prioridad.
 3. **Segment the network so one host cannot reach the database.** — *Segmenta la red para que un equipo no llegue a la base de datos.* — segmentación.
 4. **Apply least privilege: interns get read-only access.** — *Aplica mínimo privilegio: los becarios tienen acceso de solo lectura.* — permisos.
 5. **Patch management reduced the exposure window to seven days.** — *La gestión de parches redujo la ventana de exposición a siete días.* — proceso.
-6. **Backups are the last line of defence against ransomware.** — *Las copias son la última línea de defensa contra el ransomware.* — respuesta.
+6. **Backups are the last line of defence against ransomware.** — *Las copias son la última línea de defensa contra el ransomware.* — recuperación.
 7. **This control mitigates the risk but does not remove it.** — *Este control mitiga el riesgo pero no lo elimina.* — límite.
 8. **Residual risk is low after segmentation and monitoring.** — *El riesgo residual es bajo tras la segmentación y la monitorización.* — cierre.
 9. **We suggest rotating the keys and reviewing access monthly.** — *Sugerimos rotar las claves y revisar los accesos cada mes.* — suggest + gerundio.
 10. **Action owner: the platform team; due 30 June.** — *Responsable: el equipo de plataforma; fecha límite: 30 de junio.* — seguimiento.
 
-**Guion modelo (60 s).** *We recommend enforcing MFA first: it is the quickest win. Then we should segment the network and apply least privilege, so one compromised host cannot reach the database. Backups and monitoring cover detection and recovery. Residual risk is low, and the platform team owns the rollout by 30 June.*
+**Guion modelo (60 s).** *We recommend enforcing MFA first: it is the quickest win. Then we should segment the network and apply least privilege, so one compromised host cannot reach the database. Monitoring covers detection, and backups cover recovery. Residual risk is low, and the platform team owns the rollout by 30 June.*
 
 ## 4. Errores típicos de hispanohablantes
 
@@ -70,10 +70,10 @@ Cada propuesta lleva dueño, plazo y coste. Empieza por el quick win, la medida 
 |---|---|---|---|
 | mitigate | /ˈmɪtɪɡeɪt/ | mitigar | bajar probabilidad o impacto. |
 | remediate | /rɪˈmiːdieɪt/ | remediar | corregir la causa. |
-| harden | /ˈhɑːdn/ | endurecer | reducir superficie de ataque. |
+| harden | /ˈhɑːdn/ | endurecer | reducir la superficie de ataque. |
 | least privilege | /ˌliːst ˈprɪvəlɪdʒ/ | mínimo privilegio | acceso justo. |
 | segmentation | /ˌseɡmenˈteɪʃn/ | segmentación | separar redes. |
-| defense in depth | /dɪˈfens ɪn ˈdepθ/ | defensa en profundidad | capas de control. |
+| defense in depth | /dɪˈfens ɪn ˈdepθ/ | defensa en profundidad | término NIST; en británico, *defence*. |
 | residual risk | /rɪˈzɪdjuəl rɪsk/ | riesgo residual | lo que queda. |
 | patch management | /ˈpætʃ ˈmænɪdʒmənt/ | gestión de parches | ciclo de actualización. |
 | backup | /ˈbækʌp/ | copia de seguridad | recuperación. |
@@ -83,7 +83,7 @@ Cada propuesta lleva dueño, plazo y coste. Empieza por el quick win, la medida 
 
 ## Fuentes
 
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — funciones de prevenir, detectar y responder.
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — funciones de identificar, proteger, detectar y responder.
 - [CIS Controls](https://www.cisecurity.org/controls) — medidas concretas y priorizadas.
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — controles prácticos por tema.
 - [Cambridge Dictionary](https://dictionary.cambridge.org/) — *recommend* y *suggest* + gerundio.

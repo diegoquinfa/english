@@ -39,7 +39,7 @@ Distingue *detected*, *contained*, *eradicated* y *recovered*: son cuatro moment
 
 ### Contraste con el español
 
-El español usa «se detectó» para ocultar el agente; el inglés prefiere *was detected* o un sujeto claro. Las fechas inglesas no llevan artículo: *on 14 March*, no *the 14th of March* en registro técnico. «Dos días antes» exige *two days earlier* con pasado perfecto, no *before* suelto. Y *evidence* es incontable: *no evidence*, nunca *no evidences*.
+El español usa «se detectó» para ocultar el agente; el inglés prefiere *was detected* o un sujeto claro. En registro técnico, las fechas van sin artículo: *on 14 March* se prefiere a *the 14th of March*. «Dos días antes» es *two days earlier* o *two days before detection*, nunca *two days ago*. Y *evidence* es incontable: *no evidence*, nunca *no evidences*.
 
 ## 3. Ejemplos
 
@@ -58,7 +58,7 @@ El español usa «se detectó» para ocultar el agente; el inglés prefiere *was
 
 ## 4. Errores típicos de hispanohablantes
 
-1. ✗ *The incident was detected the 14th of March at the 09:14.* · ✓ **The incident was detected on 14 March at 09:14.** — sin artículo y con *at* para la hora.
+1. ✗ *The incident was detected in 14 March at 09:14.* · ✓ **The incident was detected on 14 March at 09:14.** — fecha con *on*, hora con *at*.
 2. ✗ *The account was compromised two days ago from the detection.* · ✓ **The account had been compromised two days before detection.** — anterioridad con pasado perfecto.
 3. ✗ *We detected the alert and after we locked the account.* · ✓ **We detected the alert; then we locked the account.** — *after* no une frases así.
 4. ✗ *The attacker accessed to the mailbox.* · ✓ **The attacker accessed the mailbox.** — *access* es transitivo.

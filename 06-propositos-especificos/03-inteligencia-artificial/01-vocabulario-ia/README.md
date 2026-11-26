@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Inglés para inteligencia artificial
 - **Clase:** 1 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** nombrar modelos, datos y métricas.
 

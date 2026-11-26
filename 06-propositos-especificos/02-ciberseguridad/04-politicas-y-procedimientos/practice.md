@@ -45,17 +45,17 @@
 
 **C. Elige la opción correcta.**
 
-1. «Only authorized staff ___ access the server room.» — a) must · b) may · c) should · d) will
-2. Una política responde sobre todo a… — a) cómo se hace · b) quién ejecuta los pasos · c) qué se exige y quién responde · d) qué herramienta se usa
-3. «The policy applies ___ all employees.» — a) for · b) on · c) to · d) with
-4. «Passwords must ___ changed every ninety days.» — a) to be · b) be · c) being · d) been
-5. «The CISO is responsible ___ the annual review.» — a) of · b) to · c) at · d) for
+1. «Only the data owner ___ approve exceptions.» — a) must · b) may · c) should · d) will
+2. «Managers ___ review access quarterly.» — a) should · b) must not · c) may not · d) will
+3. «The policy ___ to all contractors.» — a) applies · b) apply · c) applying · d) is apply
+4. Una política se escribe con… — a) futuro · b) modales · c) gerundios · d) condicionales
+5. «Requests without a ticket ___ at the service desk.» — a) reject · b) are rejected · c) rejecting · d) rejects
 
 <details><summary>Respuestas</summary>
 
 A1. must · A2. must not · A3. should · A4. may · A5. must not
 B1. All staff must use the VPN when working off-site. · B2. Contractors must not store data on personal laptops. · B3. Managers should review access every quarter. · B4. Only the data owner may approve exceptions. · B5. The service desk rejects requests without a ticket.
-C1. b · C2. c · C3. c · C4. b · C5. d
+C1. b · C2. a · C3. a · C4. b · C5. b
 
 </details>
 

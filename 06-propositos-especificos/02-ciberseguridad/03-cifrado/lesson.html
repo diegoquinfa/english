@@ -13,17 +13,17 @@
 <p class="lead">Cifrar es convertir <strong>plaintext</strong> en <strong>ciphertext</strong> con una <strong>key</strong>. En el cifrado simétrico hay una sola clave compartida; en el asimétrico hay dos, una pública y una privada. El primero es rápido; el segundo resuelve el problema de compartir la clave.</p>
 <h2>La explicación</h2>
 <h3>2.1 Las tres palabras del proceso</h3>
-<p><em>Plaintext</em> es el mensaje legible; <em>ciphertext</em>, el resultado ilegible; la <em>key</em> es el dato que permite cifrar y descifrar. El verbo es <em>encrypt</em> (<em>encrypt data with a key</em>) y su opuesto, <em>decrypt</em>. Sin clave no hay descifrado: eso separa el cifrado de la ocultación.</p>
+<p><em>Plaintext</em> es el mensaje legible; <em>ciphertext</em>, el resultado ilegible; la <em>key</em> es el dato que permite cifrar y descifrar. El verbo es <em>encrypt</em> (<em>encrypt data with a key</em>) y su opuesto, <em>decrypt</em>. Sin clave no hay descifrado: eso distingue cifrar de esconder.</p>
 <h3>2.2 Simétrico: una sola clave</h3>
-<p>En el cifrado <strong>symmetric</strong>, emisor y receptor usan la misma clave. Es rápido y sirve para volúmenes grandes: discos, backups, bases de datos. Su punto débil es el reparto: si la clave viaja por el mismo canal que los datos, cualquiera que escuche la obtiene.</p>
+<p>En el cifrado simétrico (<strong>symmetric</strong>), emisor y receptor usan la misma clave. Es rápido y sirve para volúmenes grandes: discos, backups, bases de datos. Su punto débil es el reparto: si la clave viaja por el mismo canal que los datos, cualquiera que escuche la obtiene.</p>
 <h3>2.3 Asimétrico: dos claves</h3>
-<p>En el cifrado <strong>asymmetric</strong> hay un par de claves. La pública se reparte sin miedo y cifra; la privada se guarda y descifra. Es más lento, así que se usa para intercambiar una clave de sesión y luego trabajar en simétrico. Un <strong>certificate</strong> demuestra que una clave pública pertenece a un dominio.</p>
+<p>En el cifrado asimétrico (<strong>asymmetric</strong>) hay un par de claves. La pública se reparte sin miedo y cifra; la privada se guarda y descifra. Es más lento, así que se usa para intercambiar una clave de sesión y luego trabajar en simétrico. Un <strong>certificate</strong> demuestra que una clave pública pertenece a un dominio.</p>
 <h3>2.4 En tránsito y en reposo</h3>
 <p><em>In transit</em> es lo que viaja por la red; <em>at rest</em>, lo que está guardado. TLS protege lo primero, el cifrado de disco protege lo segundo. En inglés técnico domina la pasiva: <em>data is encrypted at rest</em>, <em>traffic is encrypted in transit</em>.</p>
 <h3>2.5 Un hash no es cifrado</h3>
 <p>Un <strong>hash</strong> transforma datos en una huella de longitud fija y no se puede revertir: no se descifra, se compara. Por eso las contraseñas se guardan como hash y nunca como ciphertext. Si alguien te pide «descifrar el hash», está mezclando dos herramientas.</p>
 <h3>Contraste con el español</h3>
-<p>«Encriptar» es un calco frecuente; el verbo inglés estándar es <em>encrypt</em>, y el sustantivo es <em>encryption</em>, nunca <em>ciphering</em>. «Clave» cubre <em>key</em> y <em>password</em>: en un informe distingue <em>encryption key</em> de <em>password</em>. Y «en claro» es <em>in plaintext</em> o <em>in the clear</em>, no <em>in clear</em>.</p>
+<p>«Encriptar» circula en español técnico, pero el verbo inglés es <em>encrypt</em> y el sustantivo es <em>encryption</em>, nunca <em>ciphering</em>. «Clave» cubre <em>key</em> y <em>password</em>: en un informe distingue <em>encryption key</em> de <em>password</em>. Y «en claro» es <em>in plaintext</em> o <em>in the clear</em>, no <em>in clear</em>.</p>
 <h2>Ejemplos</h2>
 <ol><li><strong>The file is encrypted at rest with AES-256.</strong> — <em>El archivo está cifrado en reposo con AES-256.</em> — cifrado de disco.</li><li><strong>TLS encrypts traffic in transit between the browser and the server.</strong> — <em>TLS cifra el tráfico en tránsito entre el navegador y el servidor.</em> — red.</li><li><strong>Symmetric encryption is fast because both sides share one key.</strong> — <em>El cifrado simétrico es rápido porque ambos lados comparten una clave.</em> — ventaja.</li><li><strong>In asymmetric encryption, the public key encrypts and the private key decrypts.</strong> — <em>En el cifrado asimétrico, la clave pública cifra y la privada descifra.</em> — regla del par.</li><li><strong>The certificate proves that the public key belongs to the server.</strong> — <em>El certificado demuestra que la clave pública pertenece al servidor.</em> — confianza.</li></ol>
 
@@ -73,7 +73,7 @@
 <button data-opt="d">se comparte con el cliente</button>
 </div></div>
 <div class="quiz" data-quiz data-explain="El hash se compara, no se descifra.">
-<p class="q">4. «The password is stored as a ___ , not as ciphertext.»</p>
+<p class="q">4. «The password is stored as a ___, not as ciphertext.»</p>
 <div class="opts">
 <button data-opt="a">key</button>
 <button data-opt="b">certificate</button>

@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 5 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** negociar sin comprometerte.
 

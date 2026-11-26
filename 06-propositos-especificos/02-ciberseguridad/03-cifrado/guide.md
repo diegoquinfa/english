@@ -19,15 +19,15 @@ Cifrar es convertir **plaintext** en **ciphertext** con una **key**. En el cifra
 
 ### 2.1 Las tres palabras del proceso
 
-*Plaintext* es el mensaje legible; *ciphertext*, el resultado ilegible; la *key* es el dato que permite cifrar y descifrar. El verbo es *encrypt* (*encrypt data with a key*) y su opuesto, *decrypt*. Sin clave no hay descifrado: eso separa el cifrado de la ocultación.
+*Plaintext* es el mensaje legible; *ciphertext*, el resultado ilegible; la *key* es el dato que permite cifrar y descifrar. El verbo es *encrypt* (*encrypt data with a key*) y su opuesto, *decrypt*. Sin clave no hay descifrado: eso distingue cifrar de esconder.
 
 ### 2.2 Simétrico: una sola clave
 
-En el cifrado **symmetric**, emisor y receptor usan la misma clave. Es rápido y sirve para volúmenes grandes: discos, backups, bases de datos. Su punto débil es el reparto: si la clave viaja por el mismo canal que los datos, cualquiera que escuche la obtiene.
+En el cifrado simétrico (**symmetric**), emisor y receptor usan la misma clave. Es rápido y sirve para volúmenes grandes: discos, backups, bases de datos. Su punto débil es el reparto: si la clave viaja por el mismo canal que los datos, cualquiera que escuche la obtiene.
 
 ### 2.3 Asimétrico: dos claves
 
-En el cifrado **asymmetric** hay un par de claves. La pública se reparte sin miedo y cifra; la privada se guarda y descifra. Es más lento, así que se usa para intercambiar una clave de sesión y luego trabajar en simétrico. Un **certificate** demuestra que una clave pública pertenece a un dominio.
+En el cifrado asimétrico (**asymmetric**) hay un par de claves. La pública se reparte sin miedo y cifra; la privada se guarda y descifra. Es más lento, así que se usa para intercambiar una clave de sesión y luego trabajar en simétrico. Un **certificate** demuestra que una clave pública pertenece a un dominio.
 
 ### 2.4 En tránsito y en reposo
 
@@ -39,7 +39,7 @@ Un **hash** transforma datos en una huella de longitud fija y no se puede revert
 
 ### Contraste con el español
 
-«Encriptar» es un calco frecuente; el verbo inglés estándar es *encrypt*, y el sustantivo es *encryption*, nunca *ciphering*. «Clave» cubre *key* y *password*: en un informe distingue *encryption key* de *password*. Y «en claro» es *in plaintext* o *in the clear*, no *in clear*.
+«Encriptar» circula en español técnico, pero el verbo inglés es *encrypt* y el sustantivo es *encryption*, nunca *ciphering*. «Clave» cubre *key* y *password*: en un informe distingue *encryption key* de *password*. Y «en claro» es *in plaintext* o *in the clear*, no *in clear*.
 
 ## 3. Ejemplos
 

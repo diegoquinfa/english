@@ -10,7 +10,131 @@
 <h1>Cómo leer un paper en inglés</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para inteligencia artificial</span> <span class="badge">Clase 3 de 6</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> extraer problema, método y resultados.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un abstract tiene cuatro casillas: problema, método, resultados e implicación. No lo leas entero: lee el abstract, las contribuciones de la introducción y las tablas. Si puedes llenar las cuatro casillas, entendiste lo esencial.</p>
+<h2>La explicación</h2>
+<h3>2.1 Las cuatro casillas del abstract</h3>
+<p>Casi todo abstract responde cuatro preguntas en orden. ¿Qué problema o hueco existe? ¿Qué propone el autor? ¿Qué resultados obtuvo? ¿Por qué importa? Las palabras que marcan cada casilla son estables: <em>however</em> o <em>remains a challenge</em> abren el problema; <em>we propose</em> o <em>we introduce</em> abren el método; <em>we show</em> o <em>results</em> abren los resultados; <em>these results suggest</em> abre la implicación.</p>
+<table>
+<thead><tr>
+<th>Casilla</th>
+<th>Pregunta</th>
+<th>Señal</th>
+</tr></thead><tbody>
+<tr><td>problema</td><td>¿Qué falta?</td><td>however, remains a challenge</td></tr>
+<tr><td>método</td><td>¿Qué hicieron?</td><td>we propose, we introduce</td></tr>
+<tr><td>resultados</td><td>¿Qué obtuvieron?</td><td>we show, achieves, outperforms</td></tr>
+<tr><td>implicación</td><td>¿Por qué importa?</td><td>these results suggest</td></tr>
+</tbody></table>
+<h3>2.2 El mapa del paper</h3>
+<p>Las secciones se repiten: <em>Abstract</em>, <em>Introduction</em>, <em>Related Work</em>, <em>Method</em>, <em>Experiments</em>, <em>Results</em>, <em>Discussion</em> y <em>Conclusion</em>. Si tienes quince minutos, lee el abstract, el último párrafo de la introducción (donde están las <em>contributions</em>) y la conclusión. Las figuras y tablas suelen contener el resultado principal. <em>Related Work</em> se puede saltar en la primera lectura.</p>
+<h3>2.3 Verbos y señales de la comunidad</h3>
+<p>El inglés académico usa fórmulas fijas. <em>We propose</em> presenta una idea nueva; <em>we show that</em> presenta evidencia; <em>our method outperforms the baseline</em> compara. Un <em>ablation study</em> comprueba cuánto aporta cada componente. <em>State of the art</em> significa el mejor resultado conocido. Para no exagerar, los autores usan <em>hedging</em>: <em>the results suggest</em>, <em>may improve</em>, <em>to the best of our knowledge</em>.</p>
+<blockquote><p>We show that the proposed method outperforms the baseline by 3.2 points.</p></blockquote>
+<h3>2.4 Leer resultados sin perderse</h3>
+<p>Un resultado útil siempre trae tres datos: el <em>dataset</em>, la <em>metric</em> y el <em>baseline</em>. Si falta uno, el número no significa nada. Busca frases como <em>on the test set</em>, <em>compared with</em> y <em>an improvement of</em>. Distingue el resultado principal de los secundarios en las tablas.</p>
+<h3>Contraste con el español</h3>
+<p>El español académico abusa de la pasiva impersonal: "se propone", "se demuestra". El inglés prefiere <em>we propose</em> y <em>we show</em>, con sujeto explícito. "El artículo trata sobre" es <em>the paper is about</em>, no <em>treats about</em>. "Estado del arte" es <em>state of the art</em>, sin guiones cuando funciona como sustantivo. Y "limitación" del estudio es <em>limitation</em>, no <em>limitation of the study</em> traducido palabra por palabra.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>The dominant sequence transduction models are based on complex recurrent or convolutional neural networks.</strong> — <em>Los modelos dominantes de transducción de secuencias se basan en redes neuronales recurrentes o convolucionales complejas.</em> — problema, abstract real.</li><li><strong>We propose a new simple network architecture, the Transformer, based solely on attention mechanisms.</strong> — <em>Proponemos una arquitectura de red nueva y simple, el Transformer, basada solo en mecanismos de atención.</em> — método.</li><li><strong>We show that the Transformer generalizes well to other tasks.</strong> — <em>Mostramos que el Transformer generaliza bien a otras tareas.</em> — resultados.</li><li><strong>We introduce a new language representation model called BERT.</strong> — <em>Presentamos un nuevo modelo de representación del lenguaje llamado BERT.</em> — método, abstract real.</li><li><strong>Our model outperforms the baseline by 3.2 points on the test set.</strong> — <em>Nuestro modelo supera la referencia en 3,2 puntos en el conjunto de prueba.</em> — comparación.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>abstract</td><td>/ˈæbstrækt/</td><td>resumen</td><td>las cuatro casillas.</td></tr>
+<tr><td>paper</td><td>/ˈpeɪpə/</td><td>artículo científico</td><td>en informática, <em>paper</em>.</td></tr>
+<tr><td>claim</td><td>/kleɪm/</td><td>afirmación</td><td>lo que el autor defiende.</td></tr>
+<tr><td>gap</td><td>/ɡæp/</td><td>hueco</td><td>lo que falta investigar.</td></tr>
+<tr><td>baseline</td><td>/ˈbeɪslaɪn/</td><td>referencia</td><td>resultado que se supera.</td></tr>
+<tr><td>benchmark</td><td>/ˈbentʃmɑːk/</td><td>prueba estándar</td><td>conjunto de evaluación.</td></tr>
+<tr><td>ablation</td><td>/əˈbleɪʃn/</td><td>ablación</td><td>mide el aporte de cada parte.</td></tr>
+<tr><td>state of the art</td><td>/ˌsteɪt əv ði ˈɑːt/</td><td>estado del arte</td><td>el mejor resultado conocido.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="el orden del abstract.">
+<p class="q">1. ¿Qué cuatro casillas llena un abstract?</p>
+<div class="opts">
+<button data-opt="a" data-correct>problema, método, resultados, implicación</button>
+<button data-opt="b">autor, fecha, revista, páginas</button>
+<button data-opt="c">intro, método, related work, conclusión</button>
+<button data-opt="d">datos, código, demo, licencia</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="primero lo que resume.">
+<p class="q">2. ¿Qué lees primero si tienes quince minutos?</p>
+<div class="opts">
+<button data-opt="a">related work</button>
+<button data-opt="b" data-correct>abstract y conclusión</button>
+<button data-opt="c">los apéndices finales</button>
+<button data-opt="d">las referencias</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*we propose*, presente y sin *-s*.">
+<p class="q">3. "We ___ a new architecture."</p>
+<div class="opts">
+<button data-opt="a" data-correct>propose</button>
+<button data-opt="b">proposes</button>
+<button data-opt="c">proposing</button>
+<button data-opt="d">proposed</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="eso mide una ablación.">
+<p class="q">4. <em>ablation study</em> comprueba…</p>
+<div class="opts">
+<button data-opt="a">el coste del hardware</button>
+<button data-opt="b">el estilo de escritura</button>
+<button data-opt="c" data-correct>el efecto de cada componente</button>
+<button data-opt="d">la licencia del código</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*results* es plural.">
+<p class="q">5. "The results ___ that the model generalizes."</p>
+<div class="opts">
+<button data-opt="a">suggests</button>
+<button data-opt="b" data-correct>suggest</button>
+<button data-opt="c">suggesting</button>
+<button data-opt="d">suggested</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el mejor resultado conocido.">
+<p class="q">6. <em>state of the art</em> significa…</p>
+<div class="opts">
+<button data-opt="a" data-correct>lo mejor del momento</button>
+<button data-opt="b">una obra de museo</button>
+<button data-opt="c">el primer modelo</button>
+<button data-opt="d">un error común</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="el sustantivo.">
+<p class="q">7. "One ___ is the small dataset."</p>
+<div class="opts">
+<button data-opt="a">limit</button>
+<button data-opt="b">limited</button>
+<button data-opt="c">limiting</button>
+<button data-opt="d" data-correct>limitation</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*outperform the baseline*.">
+<p class="q">8. "Our model ___ the baseline."</p>
+<div class="opts">
+<button data-opt="a" data-correct>outperforms</button>
+<button data-opt="b">outruns</button>
+<button data-opt="c">beats up</button>
+<button data-opt="d">wins</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>a) problema, método, resultados, implicación — el orden del abstract.</li>
+<li>b) abstract y conclusión — primero lo que resume.</li>
+<li>a) propose — <em>we propose</em>, presente y sin <em>-s</em>.</li>
+<li>c) el efecto de cada componente — eso mide una ablación.</li>
+<li>b) suggest — <em>results</em> es plural.</li>
+<li>a) lo mejor del momento — el mejor resultado conocido.</li>
+<li>d) limitation — el sustantivo.</li>
+<li>a) outperforms — <em>outperform the baseline</em>.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

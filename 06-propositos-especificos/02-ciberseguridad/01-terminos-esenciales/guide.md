@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-Una **threat** es quien puede hacer daño; una **vulnerability** es la debilidad que lo permite; un **exploit** es la técnica que la aprovecha; y el **risk** es la probabilidad de daño por su impacto. Quien mezcla estas cuatro palabras escribe informes que nadie puede priorizar.
+Una **threat** es quien puede hacer daño; una **vulnerability** es la debilidad que lo permite; un **exploit** es la técnica que la aprovecha; y el **risk** combina la probabilidad con el impacto. Quien mezcla estas cuatro palabras escribe informes que nadie puede priorizar.
 
 ## 2. Explicación
 
@@ -25,7 +25,7 @@ Una **threat** es la persona, el grupo o el evento que puede causar daño. Una *
 |---|---|---|
 | threat | quien o qué puede hacer daño | a phishing campaign |
 | vulnerability | la debilidad que lo permite | an unpatched plugin |
-| exploit | la técnica que la aprovecha | a public proof of concept |
+| exploit | la técnica que la aprovecha | a script that abuses the bug |
 | risk | probabilidad por impacto | high risk of data loss |
 
 ### 2.2 Del activo al control
@@ -45,20 +45,20 @@ El ticket describe el hecho y separa la conclusión. *No evidence of a breach* e
 
 ### Contraste con el español
 
-El español usa «riesgo» para la amenaza, el peligro y la probabilidad; el inglés los separa. «Amenaza» es *threat*, y «explotar» como sustantivo es *exploit*, con acento en la primera sílaba. *Malware* es incontable: *a piece of malware*, nunca *a malware*. «Brecha» también es un hueco físico en español; en inglés *breach* vale para datos, contratos o confianza.
+El español usa «riesgo» para la amenaza, el peligro y la probabilidad; el inglés los separa. «Amenaza» es *threat*. El sustantivo *exploit* lleva el acento en la primera sílaba; el verbo, en la segunda. *Malware* es incontable: *a piece of malware*, nunca *a malware*. «Brecha» también es un hueco físico en español; en inglés *breach* vale para datos, contratos o confianza.
 
 ## 3. Ejemplos
 
 1. **The threat is a phishing campaign aimed at the finance team.** — *La amenaza es una campaña de phishing dirigida al equipo financiero.* — threat es el actor o la campaña.
 2. **The vulnerability is an unpatched plugin on the public site.** — *La vulnerabilidad es un plugin sin parchear en el sitio público.* — debilidad concreta.
-3. **Attackers used a public exploit two days after the patch.** — *Los atacantes usaron un exploit público dos días después del parche.* — exploit como técnica.
+3. **Attackers used a public exploit within two days.** — *Los atacantes usaron un exploit público en dos días.* — exploit como técnica.
 4. **The risk is high because the server holds customer records.** — *El riesgo es alto porque el servidor guarda datos de clientes.* — probabilidad más impacto.
 5. **This asset needs a stronger control than a password.** — *Este activo necesita un control más fuerte que una contraseña.* — asset y control.
 6. **Exposure dropped after we closed port 3389.** — *La exposición bajó tras cerrar el puerto 3389.* — exposure, lo alcanzable.
 7. **The incident was contained in twenty minutes.** — *El incidente se contuvo en veinte minutos.* — incident sin brecha.
 8. **No breach was confirmed; only two accounts were locked.** — *No se confirmó ninguna brecha; solo se bloquearon dos cuentas.* — breach confirmada.
 9. **Every new API increases the attack surface.** — *Cada API nueva aumenta la superficie de ataque.* — attack surface.
-10. **Their report calls the flaw critical but the risk low.** — *Su informe llama crítica a la falla pero bajo al riesgo.* — gravedad frente a riesgo.
+10. **Their report calls the flaw critical but the risk low.** — *Su informe considera la falla crítica, pero el riesgo bajo.* — gravedad frente a riesgo.
 
 **Guion modelo (60 s).** *The threat was a phishing campaign against finance. The vulnerability was an old plugin with no updates. Attackers had a public exploit, so the risk was high: the server holds customer data. We patched within 24 hours. There was no breach, only two locked accounts.*
 

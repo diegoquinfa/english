@@ -29,7 +29,7 @@
 
 **A. Completa con threat, vulnerability, exploit, risk o patch.**
 
-1. A phishing email is a ___ , not a weakness in the system.
+1. A phishing email is a ___, not a weakness in the system.
 2. The ___ is an old plugin with no security updates.
 3. The team applied a ___ within 24 hours.
 4. This server holds customer records, so the ___ is high.

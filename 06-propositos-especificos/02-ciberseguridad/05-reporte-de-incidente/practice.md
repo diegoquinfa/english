@@ -45,17 +45,17 @@
 
 **C. Elige la opción correcta.**
 
-1. «The incident was detected ___ 14 March.» — a) in · b) at · c) on · d) the
-2. «The account ___ compromised two days earlier.» — a) was · b) had been · c) is · d) has
-3. «We locked the account; ___ we rotated the tokens.» — a) after · b) then · c) later of · d) ago
-4. «The attacker ___ the mailbox.» — a) accessed to · b) accessed · c) accessed at · d) accessed in
-5. «There is no ___ of exfiltration.» — a) evidences · b) an evidence · c) evidence · d) the evidences
+1. «The mailbox was accessed ___ 09:22.» — a) in · b) on · c) at · d) by
+2. «The account had been compromised two days ___.» — a) ago · b) earlier · c) since · d) later
+3. «The session ___ at 09:30.» — a) terminated · b) was terminated · c) terminates · d) terminating
+4. «We need ___ before we close the ticket.» — a) evidences · b) an evidence · c) evidence · d) some evidences
+5. «The IDS ___ the first alert.» — a) raise · b) raised · c) raising · d) raises
 
 <details><summary>Respuestas</summary>
 
 A1. flagged · A2. had been · A3. was locked / was terminated · A4. had confirmed · A5. was found
 B1. 09:18 — The SOC confirmed the alert and opened INC-2291. · B2. 10:05 — The team patched the vulnerability before 11:40. · B3. The password had leaked two weeks before the login. · B4. 09:30 — The account was locked and the session was terminated. · B5. The mailbox was accessed at 09:22 from an unknown IP.
-C1. c · C2. b · C3. b · C4. b · C5. c
+C1. c · C2. b · C3. b · C4. c · C5. b
 
 </details>
 

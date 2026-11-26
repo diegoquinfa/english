@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 6 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** completar una entrevista de 20 minutos.
 

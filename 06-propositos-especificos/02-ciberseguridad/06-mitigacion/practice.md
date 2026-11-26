@@ -31,7 +31,7 @@
 
 1. The patch will ___ the flaw in the login form.
 2. MFA will ___ the risk of account takeover.
-3. Apply ___ : new staff start with read-only access.
+3. Apply ___: new staff start with read-only access.
 4. We accept a small ___ after the controls are in place.
 5. ___ the servers by removing unused services.
 
@@ -45,17 +45,17 @@
 
 **C. Elige la opción correcta.**
 
-1. «Apply ___ : interns get read-only access.» — a) defense in depth · b) patch management · c) least privilege · d) residual risk
-2. «___ data must be encrypted.» — a) Sensible · b) Sensational · c) Sensed · d) Sensitive
-3. «We should ___ the network.» — a) to segment · b) segment · c) segmenting · d) segmented
-4. ¿Qué control detecta actividad sospechosa? — a) MFA · b) backups · c) IDS · d) least privilege
-5. «___ risk is what remains after the controls.» — a) Sensitive · b) Segmented · c) Hardened · d) Residual
+1. «This control ___ the risk but does not remove it.» — a) remediates · b) mitigates · c) contains · d) monitors
+2. «We accept a small ___ after the controls.» — a) residual risk · b) defense in depth · c) patch · d) backup
+3. «Playbooks are a control for the ___ phase.» — a) prevent · b) detect · c) respond · d) harden
+4. «___ : read-only access for interns.» — a) Harden · b) Least privilege · c) Segmentation · d) Monitoring
+5. «One compromised host must not reach the database; use ___.» — a) least privilege · b) monitoring · c) segmentation · d) patch management
 
 <details><summary>Respuestas</summary>
 
 A1. remediate · A2. mitigate · A3. least privilege · A4. residual risk · A5. Harden
 B1. We recommend implementing MFA. · B2. I suggest rotating the keys. · B3. Consider disabling the old portal. · B4. We recommend segmenting the network. · B5. I suggest reviewing access monthly.
-C1. c · C2. d · C3. b · C4. c · C5. d
+C1. b · C2. a · C3. c · C4. a · C5. c
 
 </details>
 
@@ -63,7 +63,7 @@ C1. c · C2. d · C3. b · C4. c · C5. d
 
 1. «We recommend ___ MFA on every session.» — a) to enforce · b) enforcing · c) enforce · d) enforced
 2. Mitigar significa… — a) reducir probabilidad o impacto · b) eliminar la causa · c) detectar el ataque · d) documentar el incidente
-3. «Apply ___ : interns get read-only access.» — a) defense in depth · b) patch management · c) least privilege · d) residual risk
+3. «Apply ___: interns get read-only access.» — a) defense in depth · b) patch management · c) least privilege · d) residual risk
 4. «___ data must be encrypted.» — a) Sensible · b) Sensational · c) Sensed · d) Sensitive
 5. «We suggest ___ the keys monthly.» — a) rotating · b) to rotate · c) rotate · d) rotated
 6. ¿Qué control detecta? — a) MFA · b) backups · c) IDS · d) least privilege

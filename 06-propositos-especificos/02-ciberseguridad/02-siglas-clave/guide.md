@@ -30,7 +30,7 @@ La primera vez que aparece una sigla, escribe la forma completa y la sigla entre
 
 ### 2.2 Cómo se pronuncia
 
-Unas siglas se deletrean y otras se leen como palabra. **VPN** es /ˌviː piː ˈen/ y **IDS** es /ˌaɪ diː ˈes/: letra a letra. **SOC** se lee /sɒk/, como *sock*. **MFA** se deletrea /ˌem ef ˈeɪ/. En una llamada, decir *the VPN* deletreado evita malentendidos.
+Unas siglas se deletrean y otras se leen como palabra. **VPN** es /ˌviː piː ˈen/ y **IDS** es /ˌaɪ diː ˈes/: letra a letra. **SOC** se lee /sɒk/, como *sock*. **MFA** se deletrea /ˌem ef ˈeɪ/. En una llamada, deletrea *VPN* para evitar malentendidos.
 
 ### 2.3 El artículo va por el sonido
 
@@ -38,7 +38,7 @@ Se elige *a* o *an* por cómo suena la sigla, no por su primera letra: *a VPN* (
 
 ### 2.4 El plural
 
-El plural añade *-s* a la sigla: *two VPNs*, *three SOCs*. Se pronuncia según la sigla: /ˌviː piː ˈenz/. No cambies la sigla por el plural ni escribas *VPN's*: el apóstrofo marca posesión, no plural.
+El plural añade *-s* a la sigla: *two VPNs*, *three SOCs*. Se pronuncia según la sigla: /ˌviː piː ˈenz/. No escribas *VPN's* para el plural: el apóstrofo marca posesión.
 
 ### 2.5 En un ticket
 
@@ -60,7 +60,7 @@ Cada sigla aparece sin expandir porque el equipo ya la conoce. La expansión va 
 6. **The SIEM correlates logs from the firewall and the VPN.** — *El SIEM correlaciona registros del cortafuegos y de la VPN.* — lectura de logs.
 7. **Our IDS is signature-based, so it misses new variants.** — *Nuestro IDS se basa en firmas, así que no ve las variantes nuevas.* — límite técnico.
 8. **The SOC runs three shifts and hands over at 07:00.** — *El SOC trabaja en tres turnos y hace el relevo a las 07:00.* — operación.
-9. **A VPN without MFA leaves one factor standing.** — *Una VPN sin MFA deja en pie un solo factor.* — riesgo.
+9. **A VPN without MFA relies on a single factor.** — *Una VPN sin MFA depende de un solo factor.* — riesgo.
 10. **Ticket #4821: VPN latency up 30%; no IDS alerts.** — *Ticket 4821: latencia de VPN un 30% más alta; sin alertas del IDS.* — ticket real.
 
 **Guion modelo (60 s).** *We had an alert this morning. The IDS flagged traffic to an unusual port, and the SOC triaged it in four minutes. The user was connected to the VPN with MFA enabled, so we found no breach. I expanded the acronyms in the report for the client.*

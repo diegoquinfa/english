@@ -10,7 +10,133 @@
 <h1>Hablar de system design</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Entrevistas técnicas en inglés</span> <span class="badge">Clase 3 de 6</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> estructurar una respuesta técnica.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un <em>system design</em> hablado no se gana dibujando cajas: se gana con orden. Cinco pasos: aclarar requisitos, estimar escala, proponer un diseño de alto nivel, profundizar en un componente y cerrar con cuellos de botella y <em>trade-offs</em>. Habla mientras piensas; el silencio no demuestra nada.</p>
+<h2>La explicación</h2>
+<h3>2.1 Los cinco pasos</h3>
+<table>
+<thead><tr>
+<th>Paso</th>
+<th>Tiempo</th>
+<th>Qué haces</th>
+</tr></thead><tbody>
+<tr><td>Requisitos</td><td>5 min</td><td>Preguntas y supuestos.</td></tr>
+<tr><td>Escala</td><td>5 min</td><td>Cifras de tráfico y almacenamiento.</td></tr>
+<tr><td>Alto nivel</td><td>10 min</td><td>Cliente, API, servicio y datos.</td></tr>
+<tr><td>Profundización</td><td>15 min</td><td>Un componente a fondo.</td></tr>
+<tr><td>Cierre</td><td>10 min</td><td>Cuellos de botella y <em>trade-offs</em>.</td></tr>
+</tbody></table>
+<p>El orden importa. Si empiezas por la base de datos, defiendes una solución antes de entender el problema.</p>
+<h3>2.2 Aclarar antes de dibujar</h3>
+<p>Pregunta por el uso real: <em>How many daily users? Is the workload read-heavy or write-heavy? Do we need strong consistency?</em> Y declara tus supuestos en voz alta: <em>I'll assume a read-heavy workload, about ten to one.</em> Un supuesto explícito se puede corregir; uno silencioso se convierte en error.</p>
+<h3>2.3 Estimar en voz alta</h3>
+<p>Una cifra aproximada vale más que un adjetivo. <em>At ten thousand requests per second, one database is not enough.</em> Di la unidad: peticiones por segundo, gigabytes al día, milisegundos de latencia. No necesitas precisión: necesitas orden de magnitud.</p>
+<h3>2.4 Alto nivel y una profundización</h3>
+<p>Dibuja o nombra los bloques mínimos: <em>client</em>, <em>load balancer</em>, <em>API service</em>, <em>database</em>. Luego elige un componente y profundiza: <em>Let me deep-dive into the write path.</em> Ahí demuestras conocimiento técnico sin perder la estructura.</p>
+<h3>2.5 Cerrar con trade-offs</h3>
+<p>Todo diseño tiene un coste. Nómbralo: <em>The trade-off is consistency for availability</em>, <em>a cache speeds up reads but adds staleness</em>. Y señala el cuello de botella: <em>The bottleneck is the single writer; we could shard by user ID.</em></p>
+<h3>Contraste con el español</h3>
+<p><em>Depende de</em> es <em>it depends on</em>, no <em>of</em>. <em>Actualmente</em> es <em>currently</em>; <em>actually</em> significa "en realidad". <em>Asumir</em> en el sentido de dar por cierto es <em>assume</em>, y conviene decirlo: <em>I'll assume</em>. <em>Yo haría</em> es <em>I would do</em>, con verbo base: <em>I would add</em>, nunca <em>I would to add</em>.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>Let me clarify the requirements first.</strong> — <em>Déjame aclarar los requisitos primero.</em> — abre con orden.</li><li><strong>How many daily active users should we support?</strong> — <em>¿Cuántos usuarios activos diarios debemos soportar?</em> — requisito.</li><li><strong>I'll assume a read-heavy workload, around ten to one.</strong> — <em>Supongo una carga con más lecturas, alrededor de diez a uno.</em> — supuesto explícito.</li><li><strong>At ten thousand requests per second, one database is not enough.</strong> — <em>Con diez mil peticiones por segundo, una base de datos no basta.</em> — estimación.</li><li><strong>I'd start with a load balancer, an API service and a database.</strong> — <em>Empezaría con un balanceador, un servicio de API y una base de datos.</em> — alto nivel.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>requirements</td><td>/rɪˈkwaɪəmənts/</td><td>requisitos</td><td>qué debe cumplir.</td></tr>
+<tr><td>throughput</td><td>/ˈθruːpʊt/</td><td>rendimiento</td><td>trabajo por unidad de tiempo.</td></tr>
+<tr><td>latency</td><td>/ˈleɪtənsi/</td><td>latencia</td><td>tiempo de respuesta.</td></tr>
+<tr><td>cache</td><td>/kæʃ/</td><td>caché</td><td>copia rápida de datos.</td></tr>
+<tr><td>queue</td><td>/kjuː/</td><td>cola</td><td>trabajo pendiente ordenado.</td></tr>
+<tr><td>bottleneck</td><td>/ˈbɒtlnek/</td><td>cuello de botella</td><td>límite del sistema.</td></tr>
+<tr><td>trade-off</td><td>/ˈtreɪdɒf/</td><td>compensación</td><td>ganar algo perdiendo otro.</td></tr>
+<tr><td>assume</td><td>/əˈsjuːm/</td><td>suponer</td><td>dar por cierto.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="sin requisitos no hay diseño.">
+<p class="q">1. ¿Cuál es el primer paso?</p>
+<div class="opts">
+<button data-opt="a">Draw boxes.</button>
+<button data-opt="b">Choose a database.</button>
+<button data-opt="c" data-correct>Clarify requirements.</button>
+<button data-opt="d">Estimate the cost.</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*depend on*.">
+<p class="q">2. "It depends ___ the traffic."</p>
+<div class="opts">
+<button data-opt="a" data-correct>on</button>
+<button data-opt="b">of</button>
+<button data-opt="c">in</button>
+<button data-opt="d">at</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*would* más verbo base.">
+<p class="q">3. "I would ___ a cache."</p>
+<div class="opts">
+<button data-opt="a">to add</button>
+<button data-opt="b">adding</button>
+<button data-opt="c">added</button>
+<button data-opt="d" data-correct>add</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="trabajo por unidad de tiempo.">
+<p class="q">4. ¿Qué significa <em>throughput</em>?</p>
+<div class="opts">
+<button data-opt="a">latencia</button>
+<button data-opt="b" data-correct>rendimiento</button>
+<button data-opt="c">disponibilidad</button>
+<button data-opt="d">consistencia</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="modal más verbo base.">
+<p class="q">5. "We can ___ the database by user ID."</p>
+<div class="opts">
+<button data-opt="a">to shard</button>
+<button data-opt="b">sharding</button>
+<button data-opt="c" data-correct>shard</button>
+<button data-opt="d">sharded</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*actualmente*, no *actually*.">
+<p class="q">6. "___, the system has one database."</p>
+<div class="opts">
+<button data-opt="a" data-correct>Currently</button>
+<button data-opt="b">Actual</button>
+<button data-opt="c">Actually</button>
+<button data-opt="d">Current</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="cierre técnico.">
+<p class="q">7. ¿Qué cierra una respuesta de diseño?</p>
+<div class="opts">
+<button data-opt="a">más cajas</button>
+<button data-opt="b" data-correct>trade-offs y cuellos de botella</button>
+<button data-opt="c">el código completo</button>
+<button data-opt="d">el precio</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*consistency for availability*.">
+<p class="q">8. "The trade-off is consistency ___ availability."</p>
+<div class="opts">
+<button data-opt="a">with</button>
+<button data-opt="b">of</button>
+<button data-opt="c">to</button>
+<button data-opt="d" data-correct>for</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>c) Clarify requirements — sin requisitos no hay diseño.</li>
+<li>a) on — <em>depend on</em>.</li>
+<li>d) add — <em>would</em> más verbo base.</li>
+<li>b) rendimiento — trabajo por unidad de tiempo.</li>
+<li>c) shard — modal más verbo base.</li>
+<li>a) Currently — <em>actualmente</em>, no <em>actually</em>.</li>
+<li>b) trade-offs y cuellos de botella — cierre técnico.</li>
+<li>d) for — <em>consistency for availability</em>.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>

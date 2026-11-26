@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Curso:** Entrevistas técnicas en inglés
 - **Clase:** 1 de 6
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** construir un pitch de 90 segundos.
 

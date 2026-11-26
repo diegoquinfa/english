@@ -10,7 +10,132 @@
 <h1>Escribir prompts en inglés</h1>
 <p class="meta"><span class="badge">Propósitos específicos</span> <span class="badge">Inglés para inteligencia artificial</span> <span class="badge">Clase 4 de 6</span></p>
 <div class="goal"><p><strong>Objetivo:</strong> formular instrucciones claras y verificables.</p></div>
-<p>Esta lección todavía no tiene contenido. Se escribe en la fase de contenido.</p>
+<p class="lead">Un prompt útil tiene seis piezas: rol, tarea, contexto, restricciones, formato de salida y una regla de verificación. La prueba es simple: otra persona podría comprobar si el resultado cumple cada instrucción. Si una frase no se puede verificar, no es una instrucción: es un deseo.</p>
+<h2>La explicación</h2>
+<h3>2.1 Las seis piezas</h3>
+<p>Empieza por el <em>role</em>: <em>You are a senior data analyst.</em> Después la <em>task</em>, con un verbo en imperativo: <em>Summarize the report.</em> Añade <em>context</em>: el texto o los datos de referencia. Fija <em>constraints</em>: longitud, idioma, fuentes permitidas. Define el <em>output format</em>: viñetas, tabla o JSON. Y cierra con una regla de verificación: qué hacer si falta un dato.</p>
+<table>
+<thead><tr>
+<th>Pieza</th>
+<th>Ejemplo</th>
+</tr></thead><tbody>
+<tr><td>role</td><td>You are a senior data analyst.</td></tr>
+<tr><td>task</td><td>Summarize the report below.</td></tr>
+<tr><td>context</td><td>Use the reference text between tags.</td></tr>
+<tr><td>constraint</td><td>Keep it under 100 words.</td></tr>
+<tr><td>format</td><td>Return five bullet points.</td></tr>
+<tr><td>verification</td><td>If a fact is missing, reply "not found".</td></tr>
+</tbody></table>
+<h3>2.2 Imperativo, no ruego</h3>
+<p>El inglés de instrucciones usa el verbo base: <em>Summarize</em>, <em>Extract</em>, <em>Classify</em>, <em>Rewrite</em>. No necesitas <em>Could you please</em>. El imperativo es más corto y elimina la ambigüedad de si pides un favor o das una orden. Para suavizar, añade contexto, no fórmulas de cortesía: <em>Summarize this for a non-technical reader.</em></p>
+<h3>2.3 Verificable frente a vago</h3>
+<p><em>Be clear</em> no se puede comprobar. <em>Use three bullet points, one sentence each</em> sí. <em>Write a good summary</em> es un deseo; <em>Summarize the text in five bullet points and include one number per bullet</em> es una instrucción. Cada adjetivo debe convertirse en una cantidad, un formato o una condición. Si no puedes imaginar el resultado correcto, el modelo tampoco.</p>
+<h3>2.4 Anclar y limitar</h3>
+<p>Los modelos inventan cuando no tienen contexto. Ancla la respuesta: <em>Use only the information in the text below.</em> Limita lo que no quieres: <em>Do not invent citations.</em> Da ejemplos si el formato es nuevo: <em>Here are two examples of the output I expect.</em> Y pide incertidumbre: <em>If the task is ambiguous, ask one clarifying question.</em> Para tareas complejas, divide: primero extrae, después clasifica, después resume.</p>
+<blockquote><p>Write clear instructions: state the task, the format and the limit.</p></blockquote>
+<h3>Contraste con el español</h3>
+<p>El español pide con rodeos ("¿podrías hacerme un resumen?"); el inglés de prompts prefiere el imperativo: <em>Summarize</em>. "Explica sobre el modelo" se traduce como <em>explain the model</em>, sin <em>about</em>, y con <em>to me</em> si hace falta. "Realiza un resumen" es <em>summarize</em>, no <em>make a summary</em>. Y "de forma clara" no es una instrucción: es un adjetivo que hay que convertir en un formato.</p>
+<h2>Ejemplos</h2>
+<ol><li><strong>You are a senior data analyst. Summarize the report below in five bullet points.</strong> — <em>Eres analista de datos sénior. Resume el informe de abajo en cinco viñetas.</em> — rol, tarea y formato.</li><li><strong>Extract every company name from the text and return them as a JSON list.</strong> — <em>Extrae cada nombre de empresa del texto y devuélvelos como una lista JSON.</em> — extracción y formato.</li><li><strong>Use only the information in the reference text below.</strong> — <em>Usa solo la información del texto de referencia de abajo.</em> — anclaje.</li><li><strong>If the text does not contain the answer, reply "not found".</strong> — <em>Si el texto no contiene la respuesta, responde "not found".</em> — verificación.</li><li><strong>Keep the answer under 100 words.</strong> — <em>Mantén la respuesta por debajo de 100 palabras.</em> — restricción.</li></ol>
+
+<p><small>Los 5 ejemplos restantes están en la guía.</small></p>
+<h2>Vocabulario</h2>
+<table>
+<thead><tr>
+<th>Inglés</th>
+<th>IPA</th>
+<th>Español</th>
+<th>Nota</th>
+</tr></thead><tbody>
+<tr><td>prompt</td><td>/prɒmpt/</td><td>instrucción</td><td>el texto que le das al modelo.</td></tr>
+<tr><td>instruction</td><td>/ɪnˈstrʌkʃn/</td><td>instrucción</td><td>una orden concreta.</td></tr>
+<tr><td>constraint</td><td>/kənˈstreɪnt/</td><td>restricción</td><td>límite de longitud o fuente.</td></tr>
+<tr><td>output</td><td>/ˈaʊtpʊt/</td><td>salida</td><td>lo que devuelve el modelo.</td></tr>
+<tr><td>input</td><td>/ˈɪnpʊt/</td><td>entrada</td><td>lo que recibe el modelo.</td></tr>
+<tr><td>context</td><td>/ˈkɒntekst/</td><td>contexto</td><td>texto o datos de referencia.</td></tr>
+<tr><td>role</td><td>/rəʊl/</td><td>rol</td><td><em>You are a...</em></td></tr>
+<tr><td>format</td><td>/ˈfɔːmæt/</td><td>formato</td><td>viñetas, tabla o JSON.</td></tr>
+</tbody></table>
+<p><small>4 palabras más en la guía.</small></p>
+<h2>Autoevaluación</h2>
+<p class="meta"><span class="badge">8 preguntas</span> <span data-score>0 / 0 correctas</span></p>
+<div class="quiz" data-quiz data-explain="viñetas, tabla o JSON.">
+<p class="q">1. ¿Qué pieza fija el formato de salida?</p>
+<div class="opts">
+<button data-opt="a">el rol</button>
+<button data-opt="b">la tarea</button>
+<button data-opt="c" data-correct>el formato</button>
+<button data-opt="d">el ejemplo</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="imperativo.">
+<p class="q">2. "___ the report in five bullet points."</p>
+<div class="opts">
+<button data-opt="a" data-correct>Summarize</button>
+<button data-opt="b">Summarizes</button>
+<button data-opt="c">Summarizing</button>
+<button data-opt="d">Summary</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*explain something to someone*.">
+<p class="q">3. "Explain the model ___ me."</p>
+<div class="opts">
+<button data-opt="a">about</button>
+<button data-opt="b" data-correct>to</button>
+<button data-opt="c">for</button>
+<button data-opt="d">at</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="se puede comprobar.">
+<p class="q">4. ¿Qué instrucción es verificable?</p>
+<div class="opts">
+<button data-opt="a">"Be clear"</button>
+<button data-opt="b">"Write well"</button>
+<button data-opt="c" data-correct>"Use three bullet points"</button>
+<button data-opt="d">"Do a good job"</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*return as JSON*.">
+<p class="q">5. "Return the answer ___ JSON."</p>
+<div class="opts">
+<button data-opt="a">like</button>
+<button data-opt="b" data-correct>as</button>
+<button data-opt="c">in</button>
+<button data-opt="d">of</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*reply &quot;not found&quot;*.">
+<p class="q">6. "If the answer is missing, ___ 'not found'."</p>
+<div class="opts">
+<button data-opt="a" data-correct>reply</button>
+<button data-opt="b">answer</button>
+<button data-opt="c">tell</button>
+<button data-opt="d">say</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="ancla la respuesta.">
+<p class="q">7. ¿Para qué sirve "Use only the reference text below"?</p>
+<div class="opts">
+<button data-opt="a">para dar estilo</button>
+<button data-opt="b" data-correct>para evitar invenciones</button>
+<button data-opt="c">para acortar el prompt</button>
+<button data-opt="d">para traducir</button>
+</div></div>
+<div class="quiz" data-quiz data-explain="*under 100 words*.">
+<p class="q">8. "Keep the answer ___ 100 words."</p>
+<div class="opts">
+<button data-opt="a" data-correct>under</button>
+<button data-opt="b">below of</button>
+<button data-opt="c">down</button>
+<button data-opt="d">less</button>
+</div></div>
+<details><summary>Respuestas y por qué</summary><ol>
+<li>c) el formato — viñetas, tabla o JSON.</li>
+<li>a) Summarize — imperativo.</li>
+<li>b) to — <em>explain something to someone</em>.</li>
+<li>c) "Use three bullet points" — se puede comprobar.</li>
+<li>b) as — <em>return as JSON</em>.</li>
+<li>a) reply — <em>reply "not found"</em>.</li>
+<li>b) para evitar invenciones — ancla la respuesta.</li>
+<li>a) under — <em>under 100 words</em>.</li>
+</ol></details>
+<h2>Fuente principal</h2>
+<p>Para profundizar: <a href="https://dictionary.cambridge.org/">Cambridge Dictionary</a>.</p>
+<div class="ok"><p><strong>¿Algo no cuadra?</strong> Copia la frase que te confunde y pídele a tu tutor IA que te explique la regla y te ponga dos ejemplos nuevos. Las preguntas listas están en <a href="practice.md">practice.md</a>.</p></div>
 <nav class="lesson-nav">
 <a href="README.md">← Índice de la clase</a>
 <a href="guide.md">Guía</a>
