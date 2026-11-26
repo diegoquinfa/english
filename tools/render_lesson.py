@@ -89,19 +89,22 @@ def render(class_dir):
     expl_short, cut = mdlite.trim_words(expl, EXPL_WORDS)
     questions, answers = mdlite.parse_quiz(quiz_body)
 
+    title = re.search(r"^#\s+(.+)$", header, re.M)
+    title_text = title.group(1).strip() if title else ""
+    title_text = re.sub(r"\s*·\s*guía\s*$", "", title_text)
+
     parts = [
         "<!doctype html>",
         '<html lang="es">',
         "<head>",
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
-        f"<title>{mdlite.inline(m.get('title') or os.path.basename(class_dir))}</title>",
+        f"<title>{mdlite.inline(title_text)}</title>",
         '<link rel="stylesheet" href="../../../assets/lesson.css">',
         "</head>",
         "<body>",
     ]
-    title = re.search(r"^#\s+(.+)$", header, re.M)
-    parts.append(f"<h1>{mdlite.inline(title.group(1).strip() if title else '')}</h1>")
+    parts.append(f"<h1>{mdlite.inline(title_text)}</h1>")
     parts.append(f'<p class="meta"><span class="badge">{m["level"]}</span> '
                  f'<span class="badge">{m["course"]}</span> '
                  f'<span class="badge">Clase {m["idx"]} de {m["total"]}</span></p>')

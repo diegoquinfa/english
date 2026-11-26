@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Pronunciación: los sonidos del inglés
 - **Clase:** 3 de 11
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** producir y reconocer los diptongos del inglés.
 

@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Inglés para viajar y situaciones cotidianas
 - **Clase:** 9 de 14
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** comprar ropa: talla, color, probar y cambiar.
 

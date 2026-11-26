@@ -42,7 +42,7 @@ En la tienda:
 - *Where are the fitting rooms?* — en EE. UU. se llaman *dressing rooms*.
 - *It's too big.* / *It's too small.* / *It's too tight.* — *tight* es ajustado; *loose*, holgado.
 
-Dos verbos se confunden: **fit** habla de la talla (*This shirt fits me*) y **suit** del estilo o el color (*Blue suits you*). Si no encuentras tu talla, pregunta al **shop assistant**. Al final, si algo no vale: *Can I exchange it for a larger size?* o *I'd like a refund, please* (visto en la clase 8).
+Dos verbos se confunden: **fit** habla de la talla (*This shirt fits me*) y **suit** del estilo o el color (*Blue suits you*). Si no encuentras tu talla, pregunta al **shop assistant**. Si algo no te vale: *Can I exchange it for a larger size?* o *I'd like a refund, please* (visto en la clase 8).
 
 ### Contraste con el español
 

@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Inglés para viajar y situaciones cotidianas
 - **Clase:** 14 de 14
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** disfrutar una visita y sostener charla trivial.
 
