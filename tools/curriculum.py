@@ -405,7 +405,7 @@ LEVELS = [
                     ("relative-con-preposicion", "Relativos con preposición", "colocar la preposición de forma natural"),
                     ("reduced-relatives", "Relativas reducidas con -ing y -ed", "comprimir cláusulas en escritura formal"),
                     ("participle-clauses", "Cláusulas de participio", "conectar acciones y causas sin conector"),
-                    ("cleft-sentences", "Cleft sentences:enfatizar con what y it", "destacar la información importante"),
+                    ("cleft-sentences", "Cleft sentences: enfatizar con what y it", "destacar la información importante"),
                     ("repaso-relativos", "Repaso: combina oraciones y gana fluidez", "producir textos con relativos variados"),
                 ],
             },
