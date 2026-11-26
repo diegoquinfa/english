@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Voz pasiva
 - **Clase:** 6 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** leer y escribir titulares con pasiva.
 

@@ -60,14 +60,14 @@ C1. b · C2. c · C3. a · C4. a · C5. a
 
 ## 7. Autoevaluación
 
-1. *If you heat water to 100 °C, it ___.* — a) will boil · b) boils · c) boiled · d) is boiling
+1. *If you heat water to 100 °C, it always ___.* — a) will boil · b) boils · c) boiled · d) is boiling
 2. *Plants die if they ___ enough water.* — a) don't get · b) won't get · c) didn't get · d) aren't getting
 3. *When I ___ late, I eat at the office.* — a) will work · b) worked · c) work · d) am working
-4. *If you press this button, the machine ___.* — a) will stop · b) stopped · c) is stopping · d) stops
+4. *If you press this button, the machine always ___.* — a) will stop · b) stopped · c) is stopping · d) stops
 5. *___ you feel tired, take a short break.* — a) If · b) Will · c) Would · d) Did
 6. *If it ___, the streets get wet.* — a) will rain · b) rains · c) rained · d) raining
 7. *If you don't hurry, you always ___ the train.* — a) miss · b) misses · c) missed · d) missing
-8. *Ice ___ when it gets warm.* — a) will melt · b) melted · c) melts · d) melting
+8. *Ice always ___ when it gets warm.* — a) will melt · b) melted · c) melts · d) melting
 
 <details><summary>Respuestas y por qué</summary>
 

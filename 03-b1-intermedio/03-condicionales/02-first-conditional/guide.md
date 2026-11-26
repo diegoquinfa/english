@@ -40,7 +40,7 @@ El resultado admite otros futuros y modales. *Can* expresa posibilidad o permiso
 |---|---|
 | If you finish early, | we can go for a walk. |
 | If she doesn't come, | we might leave. |
-| If we take a taxi, | we're going to arrive faster. |
+| If we take a taxi, | we're going to get there faster. |
 | If you need help, | call me. |
 
 ### 2.4 If no es when

@@ -38,6 +38,10 @@ El resultado puede ser otro presente simple (*If it rains, the streets get wet*)
 
 El condicional cero habla de lo que pasa siempre, no de un plan concreto. Por eso no lleva *will*: *If you heat ice, it melts*, nunca *If you will heat ice*. Si hablas de una situación futura concreta, necesitas el primer condicional: *If it rains tomorrow, we'll stay at home*. La diferencia está en el significado: verdad general frente a posibilidad futura.
 
+### 2.5 El orden no cambia la verdad
+
+*If you heat ice, it melts* y *Ice melts if you heat it* significan lo mismo. La coma solo separa la condición cuando va delante; no cambia el tiempo ni el sentido.
+
 ### Contraste con el español
 
 El español también usa presente en las dos partes: «Si calientas el hielo, se derrite». La trampa es que el español emplea «si» tanto para verdades generales como para planes futuros. El inglés separa los dos casos: presente + presente para lo general, presente + *will* para lo futuro. «Si llueve mañana, nos quedamos» es un plan: *If it rains tomorrow, we'll stay*. Sin *mañana* y como norma, sería cero: *If it rains, the streets get wet*.
