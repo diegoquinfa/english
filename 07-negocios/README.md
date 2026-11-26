@@ -1,21 +1,14 @@
 # Inglés de negocios
 
-Nivel BIZ del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Trabajar en entornos profesionales: correos, reuniones, liderazgo y búsqueda de empleo.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Vocabulario para el trabajo](01-vocabulario-para-el-trabajo/README.md) | 9 |
-| 2 | [Desarrollo profesional y búsqueda de empleo](02-desarrollo-profesional-y-busqueda-de-empleo/README.md) | 11 |
-| 3 | [Gestión, liderazgo y reuniones](03-gestion-liderazgo-y-reuniones/README.md) | 14 |
-| 4 | [Entrevistas de trabajo](04-entrevistas-de-trabajo/README.md) | 12 |
+4 cursos · 32 clases.
 
 ## Cursos
 
-- [01. Vocabulario para el trabajo](01-vocabulario-para-el-trabajo/README.md) · 9 clases
-- [02. Desarrollo profesional y búsqueda de empleo](02-desarrollo-profesional-y-busqueda-de-empleo/README.md) · 11 clases
-- [03. Gestión, liderazgo y reuniones](03-gestion-liderazgo-y-reuniones/README.md) · 14 clases
-- [04. Entrevistas de trabajo](04-entrevistas-de-trabajo/README.md) · 12 clases
-- **El trabajo: vocabulario y presentaciones** — ya incluido en *A1 · Básico*.
-- **Viajes de negocios** — ya incluido en *B1 · Intermedio*.
-- **Conversaciones de trabajo** — ya incluido en *B2 · Intermedio alto*.
-- **Idioms y phrasal verbs de negocios** — ya incluido en *C1 · Avanzado*.
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [Vocabulario y comunicación de trabajo](01-vocabulario-trabajo/README.md) | 7 | Nombrar la empresa, los roles y comunicarte por correo y en reuniones. |
+| 2 | [Búsqueda de empleo](02-busqueda-empleo/README.md) | 8 | Conseguir el puesto: CV, cover letter, LinkedIn y entrevistas. |
+| 3 | [Liderazgo, reuniones y negociación](03-liderazgo-reuniones/README.md) | 7 | Liderar equipos y negociar en inglés. |
+| 4 | [Ventas, marketing y atención al cliente](04-ventas-marketing/README.md) | 10 | Vender, comunicar marca y atender clientes en inglés. |

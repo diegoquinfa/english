@@ -1,27 +1,15 @@
 # Propósitos específicos
 
-Nivel ESP del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Aplicar el inglés a tu trabajo técnico y a exámenes internacionales.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Inglés para programadores](01-ingles-para-programadores/README.md) | 8 |
-| 2 | [Inglés para ciberseguridad](02-ingles-para-ciberseguridad/README.md) | 7 |
-| 3 | [Inglés para atención al cliente](03-ingles-para-atencion-al-cliente/README.md) | 5 |
-| 4 | [Inglés para marketing](04-ingles-para-marketing/README.md) | 12 |
-| 5 | [Inglés para ventas](05-ingles-para-ventas/README.md) | 20 |
-| 6 | [Inglés para startups](06-ingles-para-startups/README.md) | 4 |
-| 7 | [Preparación TOEFL](07-preparacion-toefl/README.md) | 12 |
-| 8 | [Preparación IELTS](08-preparacion-ielts/README.md) | 12 |
-| 9 | [Inglés para inteligencia artificial](09-ingles-para-inteligencia-artificial/README.md) | 7 |
+5 cursos · 35 clases.
 
 ## Cursos
 
-- [01. Inglés para programadores](01-ingles-para-programadores/README.md) · 8 clases
-- [02. Inglés para ciberseguridad](02-ingles-para-ciberseguridad/README.md) · 7 clases
-- [03. Inglés para atención al cliente](03-ingles-para-atencion-al-cliente/README.md) · 5 clases
-- [04. Inglés para marketing](04-ingles-para-marketing/README.md) · 12 clases
-- [05. Inglés para ventas](05-ingles-para-ventas/README.md) · 20 clases
-- [06. Inglés para startups](06-ingles-para-startups/README.md) · 4 clases
-- [07. Preparación TOEFL](07-preparacion-toefl/README.md) · 12 clases
-- [08. Preparación IELTS](08-preparacion-ielts/README.md) · 12 clases
-- [09. Inglés para inteligencia artificial](09-ingles-para-inteligencia-artificial/README.md) · 7 clases
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [Inglés para programadores](01-programadores/README.md) | 8 | Trabajar en inglés: leer código y documentación, escribir y hablar en equipo técnico. |
+| 2 | [Inglés para ciberseguridad](02-ciberseguridad/README.md) | 6 | Leer certificaciones, escribir reportes de incidentes y hablar de riesgos. |
+| 3 | [Inglés para inteligencia artificial](03-inteligencia-artificial/README.md) | 6 | Leer papers, escribir prompts y hablar de sistemas de IA. |
+| 4 | [Entrevistas técnicas en inglés](04-entrevistas-tecnicas/README.md) | 6 | Preparar y ejecutar entrevistas técnicas con estructura y confianza. |
+| 5 | [Preparación de exámenes: TOEFL e IELTS](05-examenes/README.md) | 9 | Conocer el formato y las estrategias de TOEFL iBT e IELTS académico. |

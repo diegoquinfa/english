@@ -1,59 +1,53 @@
 # Guía de inglés · A1 a C1
 
-79 cursos y 948 clases organizadas por nivel y por orden de avance.
+Un temario para aprender inglés desde las bases, con contenido real para
+estudiar en cada clase: explicación, ejemplos, errores típicos, práctica con
+respuestas y preguntas para tu tutor IA.
+
+## Empieza aquí
+
+- [MISSION.md](MISSION.md) — por qué estudias inglés y qué quieres lograr.
+- [PLAN.md](PLAN.md) — orden de estudio y cómo usar la guía.
+- [GLOSSARY.md](GLOSSARY.md) — glosario de términos gramaticales.
+- [RESOURCES.md](RESOURCES.md) — fuentes de confianza y comunidades.
+- [reference/](reference/README.md) — hojas de referencia para imprimir.
+- [lessons/](lessons/README.md) — lecciones interactivas en HTML.
 
 ## Estructura
 
 ```
-guia-ingles/
-├── 01-a1-basico/
-│   └── 01-<curso>/
-│       ├── README.md            índice del curso
-│       └── 01-<clase>/
-│           ├── README.md        tema, apuntes y práctica
-│           └── ...              tus ejemplos y ejercicios
-└── 02-a2-basico/ ...
+01-a1-basico/
+└── 01-fundamentos/
+    ├── README.md                 índice del curso
+    └── el-alfabeto-y-deletrear/
+        └── README.md             la clase completa
 ```
-
-Un nivel es una carpeta, un curso es una subcarpeta y cada clase tiene la suya.
-Dentro de la carpeta de una clase puedes agregar los markdowns que quieras:
-ejemplos, ejercicios, vocabulario propio, transcripciones.
-
-Los prefijos numéricos fijan el orden: primero gramática, después destrezas
-(vocabulario, pronunciación, escritura) y al final práctica, audio y temas
-específicos. Cuando un tema aparece en varios cursos, se desarrolla una sola vez
-y en el resto se referencia.
-
-## Cómo usarla
-
-- Avanza nivel por nivel, en el orden de las carpetas. No saltes al siguiente
-  hasta poder escribir de memoria lo que enseña el actual.
-- En cada clase, completa `Tema` con una frase tuya antes de mirar los apuntes.
-  Si no puedes escribirla, no entendiste la clase.
-- Apuntes y vocabulario son para ti, no para copiar: escribe lo que te costó.
-- Las clases de práctica se fueron a propósito: practicar es lo que haces tú en
-  la carpeta de cada clase, no lo que lees.
 
 ## Mapa de progreso
 
 | Nivel | Cursos | Clases |
 |---|---:|---:|
-| A1 · Básico | 15 | 181 |
-| A2 · Básico | 13 | 141 |
-| B1 · Intermedio | 16 | 236 |
-| B2 · Intermedio alto | 12 | 150 |
-| C1 · Avanzado | 10 | 107 |
-| Propósitos específicos | 9 | 87 |
-| Inglés de negocios | 4 | 46 |
+| [A1 · Básico](01-a1-basico/README.md) | 10 | 94 |
+| [A2 · Básico](02-a2-basico/README.md) | 9 | 78 |
+| [B1 · Intermedio](03-b1-intermedio/README.md) | 11 | 95 |
+| [B2 · Intermedio alto](04-b2-intermedio-alto/README.md) | 7 | 55 |
+| [C1 · Avanzado](05-c1-avanzado/README.md) | 5 | 39 |
+| [Propósitos específicos](06-propositos-especificos/README.md) | 5 | 35 |
+| [Inglés de negocios](07-negocios/README.md) | 4 | 32 |
+| **Total** | **51** | **428** |
 
-**Total: 79 cursos · 948 clases.**
+## Cómo estudiar
 
-## Niveles
+1. Lee `PLAN.md` y elige tu punto de partida. Si vuelves después de un tiempo,
+   empieza por el repaso del nivel anterior.
+2. En cada clase: lee el objetivo, intenta el diagnóstico **antes** de la
+   explicación, y escribe tus respuestas en un archivo aparte.
+3. Haz la práctica y la autoevaluación sin mirar las respuestas.
+4. Cierra con la tarea de producción y las preguntas para tu tutor IA.
+5. Marca la clase como completada solo cuando puedas explicarla sin mirar.
 
-- [A1 · Básico](01-a1-basico/README.md)
-- [A2 · Básico](02-a2-basico/README.md)
-- [B1 · Intermedio](03-b1-intermedio/README.md)
-- [B2 · Intermedio alto](04-b2-intermedio-alto/README.md)
-- [C1 · Avanzado](05-c1-avanzado/README.md)
-- [Propósitos específicos](06-propositos-especificos/README.md)
-- [Inglés de negocios](07-negocios/README.md)
+## Estado del temario
+
+Cada clase indica su estado en el encabezado: `pendiente`, `en progreso` o
+`completada`. Los índices de curso y nivel se regeneran con
+`python3 tools/build.py --indexes`.

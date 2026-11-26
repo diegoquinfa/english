@@ -1,41 +1,21 @@
 # B1 · Intermedio
 
-Nivel B1 del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Narrar, argumentar y matizar: usar todos los tiempos, voz pasiva, condicionales y relativos para comunicarte con fluidez razonable.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Tiempo, cantidad y presente perfecto](01-tiempo-cantidad-y-presente-perfecto/README.md) | 16 |
-| 2 | [Conectores, narración y preferencias](02-conectores-narracion-y-preferencias/README.md) | 17 |
-| 3 | [Primer condicional y pasado continuo](03-primer-condicional-y-pasado-continuo/README.md) | 17 |
-| 4 | [Presente perfecto y preposiciones](04-presente-perfecto-y-preposiciones/README.md) | 15 |
-| 5 | [Pronombres y cláusulas relativas](05-pronombres-y-clausulas-relativas/README.md) | 19 |
-| 6 | [Adjetivos, voz pasiva y preguntas indirectas](06-adjetivos-voz-pasiva-y-preguntas-indirectas/README.md) | 12 |
-| 7 | [Prefijos, sufijos y question tags](07-prefijos-sufijos-y-question-tags/README.md) | 16 |
-| 8 | [Solicitudes, modales y phrasal verbs](08-solicitudes-modales-y-phrasal-verbs/README.md) | 17 |
-| 9 | [Palabras interrogativas y propósito](09-palabras-interrogativas-y-proposito/README.md) | 17 |
-| 10 | [Comparativos, modales perfectos y discurso reportado](10-comparativos-modales-perfectos-y-discurso-reportado/README.md) | 15 |
-| 11 | [Voz pasiva y condicionales](11-voz-pasiva-y-condicionales/README.md) | 14 |
-| 12 | [Estructuras paralelas y escritura formal](12-estructuras-paralelas-y-escritura-formal/README.md) | 15 |
-| 13 | [Música, cine y arte](13-musica-cine-y-arte/README.md) | 10 |
-| 14 | [Viajes de negocios](14-viajes-de-negocios/README.md) | 9 |
-| 15 | [Salud: consulta médica](15-salud-consulta-medica/README.md) | 17 |
-| 16 | [Nutrición y fitness](16-nutricion-y-fitness/README.md) | 10 |
+11 cursos · 95 clases.
 
 ## Cursos
 
-- [01. Tiempo, cantidad y presente perfecto](01-tiempo-cantidad-y-presente-perfecto/README.md) · 16 clases
-- [02. Conectores, narración y preferencias](02-conectores-narracion-y-preferencias/README.md) · 17 clases
-- [03. Primer condicional y pasado continuo](03-primer-condicional-y-pasado-continuo/README.md) · 17 clases
-- [04. Presente perfecto y preposiciones](04-presente-perfecto-y-preposiciones/README.md) · 15 clases
-- [05. Pronombres y cláusulas relativas](05-pronombres-y-clausulas-relativas/README.md) · 19 clases
-- [06. Adjetivos, voz pasiva y preguntas indirectas](06-adjetivos-voz-pasiva-y-preguntas-indirectas/README.md) · 12 clases
-- [07. Prefijos, sufijos y question tags](07-prefijos-sufijos-y-question-tags/README.md) · 16 clases
-- [08. Solicitudes, modales y phrasal verbs](08-solicitudes-modales-y-phrasal-verbs/README.md) · 17 clases
-- [09. Palabras interrogativas y propósito](09-palabras-interrogativas-y-proposito/README.md) · 17 clases
-- [10. Comparativos, modales perfectos y discurso reportado](10-comparativos-modales-perfectos-y-discurso-reportado/README.md) · 15 clases
-- [11. Voz pasiva y condicionales](11-voz-pasiva-y-condicionales/README.md) · 14 clases
-- [12. Estructuras paralelas y escritura formal](12-estructuras-paralelas-y-escritura-formal/README.md) · 15 clases
-- [13. Música, cine y arte](13-musica-cine-y-arte/README.md) · 10 clases
-- [14. Viajes de negocios](14-viajes-de-negocios/README.md) · 9 clases
-- [15. Salud: consulta médica](15-salud-consulta-medica/README.md) · 17 clases
-- [16. Nutrición y fitness](16-nutricion-y-fitness/README.md) · 10 clases
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [Presente perfecto en profundidad](01-present-perfect-deep/README.md) | 9 | Dominar el presente perfecto simple y continuo, sus marcadores y su contraste con el pasado. |
+| 2 | [Narración: pasado perfecto y discurso reportado](02-narracion/README.md) | 9 | Contar historias complejas y reportar lo que otros dijeron. |
+| 3 | [Condicionales y deseos](03-condicionales/README.md) | 9 | Usar los cuatro condicionales, unless y wish/if only con precisión. |
+| 4 | [Voz pasiva](04-pasiva/README.md) | 8 | Usar la voz pasiva en presente, pasado, futuro y con modales, y decidir cuándo conviene. |
+| 5 | [Relativos y cláusulas complejas](05-relativos-clausulas/README.md) | 8 | Añadir información con relativos, reducir cláusulas y usar estructuras enfáticas. |
+| 6 | [Modales avanzados y deducción](06-modales-avanzados/README.md) | 9 | Deducir, especular, criticar y expresar necesidad con matices. |
+| 7 | [Phrasal verbs esenciales](07-phrasal-verbs/README.md) | 9 | Entender y usar phrasal verbs frecuentes, separables y de tres palabras. |
+| 8 | [Formación de palabras: prefijos y sufijos](08-prefijos-sufijos/README.md) | 8 | Deducir el significado de palabras nuevas y formar familias léxicas. |
+| 9 | [Escritura B1: textos que se entienden](09-escritura-b1/README.md) | 9 | Escribir ensayos de opinión, correos, relatos y reseñas con estructura clara. |
+| 10 | [Conversación: opinar, negociar y resolver](10-conversacion/README.md) | 10 | Sostener conversaciones B1: opinar, discrepar, interrumpir, aclarar y resolver situaciones. |
+| 11 | [Salud y bienestar](11-salud-bienestar/README.md) | 7 | Resolver una consulta médica y hablar de hábitos saludables con vocabulario preciso. |

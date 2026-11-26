@@ -1,33 +1,17 @@
 # B2 · Intermedio alto
 
-Nivel B2 del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Argumentar con precisión, escribir textos académicos y profesionales, y entender matices de registro.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Oraciones relativas e infinitivos](01-oraciones-relativas-e-infinitivos/README.md) | 12 |
-| 2 | [Opiniones, comparaciones y verbos de reporte](02-opiniones-comparaciones-y-verbos-de-reporte/README.md) | 17 |
-| 3 | [Pasado perfecto y frases adverbiales](03-pasado-perfecto-y-frases-adverbiales/README.md) | 14 |
-| 4 | [Condicionales y situaciones hipotéticas](04-condicionales-y-situaciones-hipoteticas/README.md) | 14 |
-| 5 | [Hábitos, colocaciones y matices](05-habitos-colocaciones-y-matices/README.md) | 11 |
-| 6 | [Vocabulario intermedio por temas](06-vocabulario-intermedio-por-temas/README.md) | 18 |
-| 7 | [Pronunciación: fonemas, acento y entonación](07-pronunciacion-fonemas-acento-y-entonacion/README.md) | 19 |
-| 8 | [Escritura: párrafos y textos académicos](08-escritura-parrafos-y-textos-academicos/README.md) | 12 |
-| 9 | [Ortografía y puntuación](09-ortografia-y-puntuacion/README.md) | 14 |
-| 10 | [Phrasal verbs e idioms](10-phrasal-verbs-e-idioms/README.md) | 7 |
-| 11 | [Conversación: cuantificadores y pronombres](11-conversacion-cuantificadores-y-pronombres/README.md) | 7 |
-| 12 | [Conversaciones de trabajo](12-conversaciones-de-trabajo/README.md) | 5 |
+7 cursos · 55 clases.
 
 ## Cursos
 
-- [01. Oraciones relativas e infinitivos](01-oraciones-relativas-e-infinitivos/README.md) · 12 clases
-- [02. Opiniones, comparaciones y verbos de reporte](02-opiniones-comparaciones-y-verbos-de-reporte/README.md) · 17 clases
-- [03. Pasado perfecto y frases adverbiales](03-pasado-perfecto-y-frases-adverbiales/README.md) · 14 clases
-- [04. Condicionales y situaciones hipotéticas](04-condicionales-y-situaciones-hipoteticas/README.md) · 14 clases
-- [05. Hábitos, colocaciones y matices](05-habitos-colocaciones-y-matices/README.md) · 11 clases
-- [06. Vocabulario intermedio por temas](06-vocabulario-intermedio-por-temas/README.md) · 18 clases
-- [07. Pronunciación: fonemas, acento y entonación](07-pronunciacion-fonemas-acento-y-entonacion/README.md) · 19 clases
-- [08. Escritura: párrafos y textos académicos](08-escritura-parrafos-y-textos-academicos/README.md) · 12 clases
-- [09. Ortografía y puntuación](09-ortografia-y-puntuacion/README.md) · 14 clases
-- [10. Phrasal verbs e idioms](10-phrasal-verbs-e-idioms/README.md) · 7 clases
-- [11. Conversación: cuantificadores y pronombres](11-conversacion-cuantificadores-y-pronombres/README.md) · 7 clases
-- [12. Conversaciones de trabajo](12-conversaciones-de-trabajo/README.md) · 5 clases
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [Condicionales avanzados e hipótesis](01-condicionales-avanzados/README.md) | 8 | Manejar condicionales mixtos, inversión y estructuras hipotéticas formales. |
+| 2 | [Discurso reportado avanzado](02-reported-speech/README.md) | 7 | Reportar, resumir y distanciarse de lo dicho con verbos y estructuras variadas. |
+| 3 | [Pasiva avanzada y nominalización](03-pasiva-avanzada/README.md) | 7 | Escribir con estilo impersonal, nominal y denso propio del inglés académico y profesional. |
+| 4 | [Escritura académica](04-escritura-academica/README.md) | 9 | Escribir párrafos y ensayos académicos con unidad, cohesión y fuentes citadas. |
+| 5 | [Léxico avanzado: colocaciones, idioms y registro](05-lexico-avanzado/README.md) | 9 | Sonar natural con colocaciones, idioms y elecciones léxicas precisas. |
+| 6 | [Pronunciación avanzada y discurso conectado](06-pronunciacion-avanzada/README.md) | 8 | Entender y producir habla conectada: enlaces, reducciones, acento y entonación con significado. |
+| 7 | [Debate, discurso y presentaciones](07-debate-discurso/README.md) | 7 | Argumentar en público, rebatir y presentar con estructura. |

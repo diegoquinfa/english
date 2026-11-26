@@ -1,39 +1,20 @@
 # A1 · Básico
 
-Nivel A1 del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Construir las bases: presentarte, describir, hablar de tu rutina y sobrevivir situaciones cotidianas con frases completas.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Primeros pasos: presentaciones y descripciones](01-primeros-pasos-presentaciones-y-descripciones/README.md) | 9 |
-| 2 | [Verbo to be](02-verbo-to-be/README.md) | 11 |
-| 3 | [Presente simple](03-presente-simple/README.md) | 12 |
-| 4 | [Verbos comunes: have, can e imperativo](04-verbos-comunes-have-can-e-imperativo/README.md) | 10 |
-| 5 | [Fechas, horas y descripciones](05-fechas-horas-y-descripciones/README.md) | 9 |
-| 6 | [Preferencias y habilidades](06-preferencias-y-habilidades/README.md) | 10 |
-| 7 | [Fechas, horas y expresiones de uso diario](07-fechas-horas-y-expresiones-de-uso-diario/README.md) | 12 |
-| 8 | [Vocabulario por situaciones: viajes, hotel, comida y salud](08-vocabulario-por-situaciones-viajes-hotel-comida-y-salud/README.md) | 15 |
-| 9 | [Pronunciación: vocales y consonantes](09-pronunciacion-vocales-y-consonantes/README.md) | 16 |
-| 10 | [Escritura: oraciones, párrafos y correos](10-escritura-oraciones-parrafos-y-correos/README.md) | 19 |
-| 11 | [Construcción de oraciones: partes de la oración](11-construccion-de-oraciones-partes-de-la-oracion/README.md) | 17 |
-| 12 | [La familia y las rutinas](12-la-familia-y-las-rutinas/README.md) | 8 |
-| 13 | [El trabajo: vocabulario y presentaciones](13-el-trabajo-vocabulario-y-presentaciones/README.md) | 9 |
-| 14 | [Preposiciones de tiempo, lugar y movimiento](14-preposiciones-de-tiempo-lugar-y-movimiento/README.md) | 14 |
-| 15 | [Viajes: aeropuerto, hotel y turismo](15-viajes-aeropuerto-hotel-y-turismo/README.md) | 10 |
+10 cursos · 94 clases.
 
 ## Cursos
 
-- [01. Primeros pasos: presentaciones y descripciones](01-primeros-pasos-presentaciones-y-descripciones/README.md) · 9 clases
-- [02. Verbo to be](02-verbo-to-be/README.md) · 11 clases
-- [03. Presente simple](03-presente-simple/README.md) · 12 clases
-- [04. Verbos comunes: have, can e imperativo](04-verbos-comunes-have-can-e-imperativo/README.md) · 10 clases
-- [05. Fechas, horas y descripciones](05-fechas-horas-y-descripciones/README.md) · 9 clases
-- [06. Preferencias y habilidades](06-preferencias-y-habilidades/README.md) · 10 clases
-- [07. Fechas, horas y expresiones de uso diario](07-fechas-horas-y-expresiones-de-uso-diario/README.md) · 12 clases
-- [08. Vocabulario por situaciones: viajes, hotel, comida y salud](08-vocabulario-por-situaciones-viajes-hotel-comida-y-salud/README.md) · 15 clases
-- [09. Pronunciación: vocales y consonantes](09-pronunciacion-vocales-y-consonantes/README.md) · 16 clases
-- [10. Escritura: oraciones, párrafos y correos](10-escritura-oraciones-parrafos-y-correos/README.md) · 19 clases
-- [11. Construcción de oraciones: partes de la oración](11-construccion-de-oraciones-partes-de-la-oracion/README.md) · 17 clases
-- [12. La familia y las rutinas](12-la-familia-y-las-rutinas/README.md) · 8 clases
-- [13. El trabajo: vocabulario y presentaciones](13-el-trabajo-vocabulario-y-presentaciones/README.md) · 9 clases
-- [14. Preposiciones de tiempo, lugar y movimiento](14-preposiciones-de-tiempo-lugar-y-movimiento/README.md) · 14 clases
-- [15. Viajes: aeropuerto, hotel y turismo](15-viajes-aeropuerto-hotel-y-turismo/README.md) · 10 clases
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [Fundamentos: to be, alfabeto y datos personales](01-fundamentos/README.md) | 12 | Presentarte con claridad: deletrear tu nombre, dar tus datos, usar to be y los artículos sin pensar. |
+| 2 | [Presente simple: rutinas y hábitos](02-presente-simple/README.md) | 9 | Contar tu día, tus gustos y tus costumbres con el presente simple, incluyendo preguntas y negaciones. |
+| 3 | [Have, can, there is y el imperativo](03-have-can-imperativo/README.md) | 7 | Expresar posesión, habilidad, permiso, existencia e instrucciones con las estructuras más frecuentes del inglés. |
+| 4 | [Descripciones: personas, lugares y familia](04-descripciones/README.md) | 8 | Describir a personas y lugares con adjetivos, orden correcto y vocabulario de familia y casa. |
+| 5 | [Preferencias, habilidades y presente continuo](05-preferencias-habilidades/README.md) | 7 | Hablar de lo que te gusta, lo que quieres y lo que está pasando ahora, distinguiendo presente simple y continuo. |
+| 6 | [Inglés para viajar y situaciones cotidianas](06-situaciones/README.md) | 14 | Resolver con autonomía aeropuerto, hotel, restaurante, compras, salud y transporte. |
+| 7 | [Pronunciación: los sonidos del inglés](07-pronunciacion/README.md) | 11 | Distinguir y producir los sonidos que separan al hispanohablante del inglés natural, con práctica de pares mínimos. |
+| 8 | [Escritura: de la oración al correo](08-escritura/README.md) | 10 | Escribir oraciones correctas, párrafos claros y correos que se entiendan a la primera. |
+| 9 | [Gramática de la oración: piezas y preposiciones](09-gramatica-oracion/README.md) | 10 | Entender las piezas del inglés y usar preposiciones y cuantificadores sin traducir del español. |
+| 10 | [La vida diaria: casa, tareas y obligaciones](10-vida-diaria/README.md) | 6 | Hablar de tu casa, tus tareas y tus obligaciones con vocabulario preciso. |

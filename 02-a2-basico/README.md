@@ -1,35 +1,19 @@
 # A2 · Básico
 
-Nivel A2 del Marco Común Europeo de Referencia.
+**Objetivo del nivel:** Contar el pasado, planear el futuro, comparar, expresar cantidad y conectar ideas en textos y conversaciones sencillas.
 
-| # | Curso | Clases |
-|---:|---|---:|
-| 1 | [Preguntas y respuestas comunes](01-preguntas-y-respuestas-comunes/README.md) | 15 |
-| 2 | [Adverbios y expresiones de tiempo](02-adverbios-y-expresiones-de-tiempo/README.md) | 12 |
-| 3 | [Propuestas, permisos y peticiones](03-propuestas-permisos-y-peticiones/README.md) | 9 |
-| 4 | [Sustantivos, artículos y planes futuros](04-sustantivos-articulos-y-planes-futuros/README.md) | 10 |
-| 5 | [Cuantificadores, comparativos y superlativos](05-cuantificadores-comparativos-y-superlativos/README.md) | 17 |
-| 6 | [Conjunciones y tipos de verbos](06-conjunciones-y-tipos-de-verbos/README.md) | 13 |
-| 7 | [Infinitivos, futuro y presente continuo](07-infinitivos-futuro-y-presente-continuo/README.md) | 14 |
-| 8 | [Experiencias pasadas y planes](08-experiencias-pasadas-y-planes/README.md) | 14 |
-| 9 | [Descripciones y comparaciones](09-descripciones-y-comparaciones/README.md) | 7 |
-| 10 | [Cocina y compras de comida](10-cocina-y-compras-de-comida/README.md) | 6 |
-| 11 | [Compras](11-compras/README.md) | 8 |
-| 12 | [Turismo](12-turismo/README.md) | 8 |
-| 13 | [El cuerpo, la salud y el deporte](13-el-cuerpo-la-salud-y-el-deporte/README.md) | 8 |
+9 cursos · 78 clases.
 
 ## Cursos
 
-- [01. Preguntas y respuestas comunes](01-preguntas-y-respuestas-comunes/README.md) · 15 clases
-- [02. Adverbios y expresiones de tiempo](02-adverbios-y-expresiones-de-tiempo/README.md) · 12 clases
-- [03. Propuestas, permisos y peticiones](03-propuestas-permisos-y-peticiones/README.md) · 9 clases
-- [04. Sustantivos, artículos y planes futuros](04-sustantivos-articulos-y-planes-futuros/README.md) · 10 clases
-- [05. Cuantificadores, comparativos y superlativos](05-cuantificadores-comparativos-y-superlativos/README.md) · 17 clases
-- [06. Conjunciones y tipos de verbos](06-conjunciones-y-tipos-de-verbos/README.md) · 13 clases
-- [07. Infinitivos, futuro y presente continuo](07-infinitivos-futuro-y-presente-continuo/README.md) · 14 clases
-- [08. Experiencias pasadas y planes](08-experiencias-pasadas-y-planes/README.md) · 14 clases
-- [09. Descripciones y comparaciones](09-descripciones-y-comparaciones/README.md) · 7 clases
-- [10. Cocina y compras de comida](10-cocina-y-compras-de-comida/README.md) · 6 clases
-- [11. Compras](11-compras/README.md) · 8 clases
-- [12. Turismo](12-turismo/README.md) · 8 clases
-- [13. El cuerpo, la salud y el deporte](13-el-cuerpo-la-salud-y-el-deporte/README.md) · 8 clases
+| # | Curso | Clases | Objetivo |
+|---:|---|---:|---|
+| 1 | [El pasado: contar lo que pasó](01-pasado/README.md) | 9 | Narrar experiencias pasadas con past simple y past continuous, y elegir el tiempo correcto. |
+| 2 | [El futuro: planes, decisiones y predicciones](02-futuro-planes/README.md) | 9 | Elegir entre will, going to y presente continuo según intención, plan o predicción. |
+| 3 | [Comparaciones: comparativos, superlativos y adverbios](03-comparaciones/README.md) | 9 | Comparar personas, cosas y acciones con precisión, y usar adjetivos y adverbios sin confundirlos. |
+| 4 | [Cantidad: cuantificadores y sustantivos](04-cantidad/README.md) | 8 | Cuantificar con precisión contables e incontables en afirmativa, negativa y pregunta. |
+| 5 | [Modales: permiso, consejo, obligación y posibilidad](05-modales/README.md) | 9 | Usar can, could, should, must, have to, may y might según la función comunicativa. |
+| 6 | [Presente perfecto: experiencias y resultados](06-present-perfect/README.md) | 8 | Hablar de experiencias y resultados presentes sin confundir el presente perfecto con el pasado simple. |
+| 7 | [Patrones verbales: gerundio, infinitivo y propósito](07-verb-patterns/README.md) | 8 | Elegir entre -ing y to + infinitivo según el verbo y expresar propósito. |
+| 8 | [Conectores y oraciones relativas](08-conectores-relativos/README.md) | 8 | Unir ideas con conectores y añadir información con relative clauses. |
+| 9 | [Vocabulario temático A2](09-vocabulario-tematico/README.md) | 10 | Ampliar vocabulario funcional por temas con colocaciones y frases listas para usar. |
