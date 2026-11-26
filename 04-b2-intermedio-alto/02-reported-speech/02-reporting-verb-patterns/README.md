@@ -3,7 +3,7 @@
 - **Nivel:** B2 · Intermedio alto
 - **Curso:** Discurso reportado avanzado
 - **Clase:** 2 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** usar advise, accuse, insist, offer con su estructura.
 

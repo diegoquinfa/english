@@ -3,7 +3,7 @@
 - **Nivel:** B2 · Intermedio alto
 - **Curso:** Discurso reportado avanzado
 - **Clase:** 7 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** producir un resumen atribuido.
 

@@ -3,7 +3,7 @@
 - **Nivel:** B2 · Intermedio alto
 - **Curso:** Condicionales avanzados e hipótesis
 - **Clase:** 6 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** variar condicionales en escritura.
 
