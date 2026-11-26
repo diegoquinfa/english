@@ -58,7 +58,7 @@ C1. My family is small. · C2. She has long curly hair. · C3. He is very kind. 
 
 1. «Mi hermana es alta y delgada.» — a) My sister has tall and slim. · b) My sister is tall and slim. · c) My sister is tall and slimly. · d) My sister are tall and slim.
 2. «Tiene el pelo largo y rizado.» — a) She has long curly hair. · b) She has curly long hair. · c) She is long curly hair. · d) She has a long curly hair.
-3. «Es una persona amable y trabajadora.» — a) She is a person kind and hard-working. · b) She has a kind and hard-working person. · c) She is a kind and hard-working person. · d) She is a kind person and hard-working.
+3. «Es una persona amable y trabajadora.» — a) She is a person kind and hard-working. · b) She has a kind and hard-working person. · c) She is a kind and hard-working person. · d) She is a kind person and hard work.
 4. «Vivimos en un piso pequeño cerca del centro.» — a) We live in a flat small near the centre. · b) We live in small flat near the centre. · c) We live in a small flat next the centre. · d) We live in a small flat near the centre.
 5. «La casa de mis padres está al lado de un parque.» — a) My parents' house is next to a park. · b) My parents house is next to a park. · c) My parent's house is next to a park. · d) The house of my parents' is next to a park.
 6. «Hay cuatro personas en mi familia.» — a) My family have four people. · b) There are four people in my family. · c) There is four people in my family. · d) My family are four people.

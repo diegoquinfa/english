@@ -61,7 +61,7 @@ C1. b) These · C2. c) That · C3. b) this · C4. c) Those · C5. a) this
 2. ___ is my car, over there. — a) These · b) That · c) This · d) Those
 3. *Are ___ your glasses?* — *Yes, they are.* — a) these · b) this · c) that · d) it
 4. Look at ___ photos here in my hand. — a) that · b) this · c) those · d) these
-5. ___ are her children, next to her. — a) This · b) That · c) Those · d) It
+5. ___ are her children, over there next to her. — a) This · b) That · c) Those · d) It
 6. *Hi, ___ is Ana.* (por teléfono) — a) these · b) those · c) this · d) that
 7. ___ book on my desk is very old. — a) This · b) These · c) Those · d) They
 8. I don't like ___ shoes in the window over there. — a) this · b) that · c) these · d) those

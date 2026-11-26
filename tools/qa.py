@@ -24,6 +24,8 @@ import statistics
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import mdlite  # noqa: E402
 
 GUIDE_SECTIONS = ["## 1. La idea", "## 2. Explicación", "## 3. Ejemplos",
                   "## 4. Errores", "## 5. Vocabulario", "## Fuentes"]
@@ -143,6 +145,15 @@ def metrics(base):
                 if "data-correct" in b:
                     positions.append("abcd"[i] if i < 4 else "?")
         m["answer_positions"] = positions
+        if practice:
+            _, psec = mdlite.parse(practice)
+            pqs, pans = mdlite.parse_quiz(mdlite.by_prefix(psec, "7."))
+            m["practice_answers"] = [pans.get(q["num"], ("", ""))[0] for q in pqs]
+            m["practice_questions"] = [q["q"] for q in pqs]
+            m["lesson_questions"] = [
+                re.sub(r"^\d+\.\s*", "", strip_html(q))
+                for q in re.findall(r'<p class="q">(.*?)</p>', lesson, re.S)
+            ]
         m["lesson_contrast_es"] = "contraste con el español" in strip_html(lesson).lower()
         # vocabulario de la lección (la sesión), no de la guía (referencia)
         vsec = re.search(r"<h2>Vocabulario</h2>(.*?)</table>", lesson, re.S)
@@ -195,7 +206,10 @@ def structural(m):
             p.append(("!!", f"lesson.html con {m['quizzes']}/8 quizzes"))
         if "**" in strip_html(m["lesson"]) or re.search(r"(?<!\*)\*[A-Za-zÁÉÍÓÚáéíóúÑñ]", strip_html(m["lesson"])):
             p.append(("!!", "lesson.html conserva asteriscos de Markdown sin convertir"))
-        if m["correct"] != m["quizzes"]:
+        if m.get("practice_answers") and m["answer_positions"] != m["practice_answers"]:
+            p.append(("!!", "lesson.html desincronizada: las respuestas correctas no "
+                            "coinciden con practice.md (re-renderiza)"))
+        if m.get("correct") != m["quizzes"]:
             p.append(("!!", f"{m['correct']} data-correct para {m['quizzes']} quizzes"))
     return p
 

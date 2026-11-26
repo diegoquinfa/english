@@ -67,7 +67,7 @@ C1. a · C2. b · C3. a · C4. b · C5. b
 5. «He ___ coffee after dinner.» (70 %) — a) often drinks · b) drinks often · c) often drink · d) drink often
 6. ¿Cuál es incorrecta? — a) I am always happy. · b) She never eats fish. · c) We usually go out. · d) I drink always tea.
 7. «My brother ___ late.» (never) — a) never is · b) is never · c) doesn't never · d) never be
-8. «We ___ watch TV in the morning.» (normalmente no) — a) don't usually · b) usually don't · c) not usually · d) don't never
+8. «We ___ watch TV in the morning.» (normalmente no) — a) don't usually · b) usually not · c) not usually · d) don't never
 
 <details><summary>Respuestas y por qué</summary>
 

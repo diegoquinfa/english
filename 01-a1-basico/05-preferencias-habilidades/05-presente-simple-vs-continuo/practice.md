@@ -48,7 +48,7 @@
 - 2. She ___ coffee now. a) drinks b) drink c) is drinking d) drinking
 - 3. They ___ TV at the moment. a) watch b) watching c) are watching d) watches
 - 4. He ___ like coffee. a) isn't b) doesn't c) don't d) not
-- 5. «Vivo en Madrid» (permanente) es… a) I live in Madrid. b) I am living in Madrid. c) I living in Madrid. d) I do live in Madrid.
+- 5. «Vivo en Madrid» (permanente) es… a) I live in Madrid. b) I am living in Madrid. c) I living in Madrid. d) I am live in Madrid.
 
 <details><summary>Respuestas</summary>
 
@@ -64,7 +64,7 @@ C1. b · C2. c · C3. c · C4. b · C5. a
 2. She ___ coffee now. — a) drinks · b) drink · c) is drinking · d) drinking
 3. They ___ TV at the moment. — a) watch · b) watching · c) are watching · d) watches
 4. He ___ like coffee. — a) isn't · b) doesn't · c) don't · d) not
-5. «Vivo en Madrid» (permanente) es… — a) I live in Madrid. · b) I am living in Madrid. · c) I living in Madrid. · d) I do live in Madrid.
+5. «Vivo en Madrid» (permanente) es… — a) I live in Madrid. · b) I am living in Madrid. · c) I living in Madrid. · d) I am live in Madrid.
 6. We ___ to the gym on Mondays. — a) go · b) are going · c) going · d) goes
 7. Look! It ___ now. — a) rains · b) raining · c) is raining · d) rain
 8. My parents ___ in a hotel this week. — a) stay · b) are staying · c) staying · d) stays

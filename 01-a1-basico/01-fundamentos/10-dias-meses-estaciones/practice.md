@@ -50,7 +50,7 @@ C1. b · C2. b · C3. b · C4. a · C5. b
 
 1. *The concert is ___ Friday.* — a) in · b) on · c) at · d) of
 2. *My birthday is ___ April.* — a) on · b) at · c) in · d) of
-3. «el 3 de mayo», en británico — a) three of May · b) third of May · c) May the three · d) May three day
+3. «el 3 de mayo», en británico — a) three of May · b) the third of May · c) May the three · d) May three day
 4. ¿Qué fecha está bien escrita en británico? — a) May 5, 2026 · b) 5 May 2026 · c) 2026 May 5 · d) 5, May 2026
 5. *The course starts ___ September.* — a) on · b) at · c) in · d) of
 6. *___ is the date today?* — a) What · b) When · c) Which · d) How
@@ -61,7 +61,7 @@ C1. b · C2. b · C3. b · C4. a · C5. b
 
 1. b) on — los días llevan *on*.
 2. c) in — los meses llevan *in*.
-3. b) third of May — la fecha hablada usa ordinal.
+3. b) the third of May — la fecha hablada usa ordinal.
 4. b) 5 May 2026 — el británico ordena día, mes, año.
 5. c) in — mes con *in*.
 6. a) What — la fórmula fija es *What's the date?*

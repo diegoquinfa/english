@@ -66,7 +66,7 @@ C1. b · C2. b · C3. b · C4. b · C5. a
 4. I'd like ___ the menu. — a) see · b) seeing · c) to see · d) sees
 5. «Quiero ir a casa» (directo) es… — a) I want to go home. · b) I want go home. · c) I'd like going home. · d) I want that go home.
 6. ¿Cuál es la forma cortés? — a) I want a table. · b) Give me a table. · c) I'd like a table. · d) I like a table.
-7. ___ she like to come? — a) Do · b) Does · c) Is · d) Would
+7. ___ she like to come? — a) Do · b) Are · c) Is · d) Would
 8. He doesn't ___ to go out. — a) wants · b) want · c) wanting · d) would
 
 <details><summary>Respuestas y por qué</summary>

@@ -48,7 +48,7 @@ Dos piezas y un verbo: *I'm from* + país, o *I'm* + nacionalidad. Las dos son c
 2. **She's Japanese, and her first language is Japanese.** — Es japonesa y su primera lengua es el japonés. → El adjetivo sirve para país, nacionalidad e idioma.
 3. **We're from the Netherlands. We're Dutch.** — Somos de los Países Bajos. Somos neerlandeses. → País con *the*, nacionalidad irregular.
 4. **Where are you from?** — ¿De dónde eres? → *from* al final.
-5. **He's British, but he's from Scotland.** — Es británico, pero es de Escocia. → Nacionalidad amplia, origen concreto.
+5. **He's British, and he's from Scotland.** — Es británico y es de Escocia. → Nacionalidad amplia, origen concreto.
 6. **My parents are Peruvian. They're from Lima.** — Mis padres son peruanos. Son de Lima. → Sin *s* aunque sean dos.
 7. **Are you Brazilian?** — *No, I'm not. I'm Portuguese.* → Pregunta de sí/no y respuesta corta.
 8. **Is Spanish your first language?** — *Yes, it is.* → Preguntar por el idioma con *to be*.

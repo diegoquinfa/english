@@ -41,7 +41,7 @@
 5. Their house is big. (we) → …
 
 **C. Elige la opción correcta.**
-1. Tom is in ___ office. → a) her · b) his · c) their
+1. Tom is in ___ own office. → a) her · b) his · c) their
 2. ___ very hot today. → a) Its · b) It's · c) His
 3. The children love ___ school. → a) their · b) his · c) its
 4. I wash ___ hands. → a) the · b) my · c) its
@@ -59,7 +59,7 @@ C1. b) his · C2. b) It's · C3. a) their · C4. b) my · C5. b) her
 
 1. María is at home with ___ children. — a) his · b) her · c) its · d) their
 2. ___ car is in the garage. (de nosotros) — a) Our · b) Your · c) Their · d) His
-3. The dog is in ___ bed. — a) it's · b) his · c) its · d) her
+3. The dog is in ___ bed. — a) it's · b) he's · c) its · d) they's
 4. Peter and ___ wife work here. — a) her · b) his · c) their · d) its
 5. *Is this your phone?* — *Yes, it's ___ phone.* — a) my · b) our · c) his · d) me
 6. ___ hands are cold. (de ti) — a) His · b) Its · c) Your · d) Their

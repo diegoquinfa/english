@@ -64,7 +64,7 @@ El español distingue *ser* y *estar*: «es simpático» describe su carácter, 
 6. **My brother is a patient person.** — *Mi hermano es una persona paciente.* Adjetivo + sustantivo.
 7. **Our teacher is serious but polite.** — *Nuestro profesor es serio pero educado.* Contraste con *but*.
 8. **I am quite outgoing with my friends.** — *Soy bastante extrovertido con mis amigos.* *Quite* + adjetivo.
-9. **My aunt is never lazy.** — *Mi tía nunca es perezosa.* *Never* antes de *be*.
+9. **My aunt is never lazy.** — *Mi tía nunca es perezosa.* *Never* después de *be*.
 10. **He is an honest man.** — *Él es un hombre honesto.* *An* ante sonido vocal.
 
 ## 4. Errores típicos de hispanohablantes

@@ -58,7 +58,7 @@ C1. b) are · C2. b) the · C3. a) Colombian · C4. b) What · C5. c) British
 ## 7. Autoevaluación
 
 1. Where ___ she from? — a) are · b) am · c) is · d) be
-2. They're from Brazil. They're ___. — a) Brazil · b) Brazilians · c) Brazilian · d) Brasileño
+2. They're from Brazil. They're ___. — a) Brazil · b) Brazilean · c) Brazilian · d) Brasileño
 3. My first language ___ Spanish. — a) are · b) am · c) be · d) is
 4. ___ United States is a big country. — a) A · b) An · c) The · d) sin artículo
 5. He's from ___. — a) the Japan · b) Japan · c) Japanese · d) a Japan

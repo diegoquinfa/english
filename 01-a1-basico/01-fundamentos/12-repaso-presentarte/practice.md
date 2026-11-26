@@ -63,7 +63,7 @@ C1. b · C2. a · C3. a · C4. b · C5. b
 1. *I ___ a student.* — a) is · b) am · c) are · d) be
 2. *She's from Japan. She's ___ .* — a) Japan · b) the Japan · c) Japanese · d) a Japanese
 3. *I'm thirty ___ old.* — a) years · b) year · c) age · d) ages
-4. *Tom is in ___ office.* — a) her · b) his · c) their · d) its
+4. *Tom is in ___ own office.* — a) her · b) his · c) their · d) its
 5. *The meeting is ___ Monday.* — a) in · b) at · c) on · d) of
 6. *___ is your job?* — a) What · b) Who · c) Where · d) Whose
 7. *It's half ___ six.* — a) to · b) and · c) of · d) past

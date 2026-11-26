@@ -37,7 +37,7 @@ El presente simple describe lo que haces siempre o casi siempre: rutinas, costum
 
 1. Orden fijo: **sujeto + verbo + complemento.** *I work in an office.*
 2. El verbo va en forma base: *work*, *live*, *study*, *play*.
-3. No se usa auxiliar: *I work*, nunca *I do work*.
+3. No se usa auxiliar en la afirmación neutra: *I work*.
 4. El sujeto es obligatorio: el español dice «Trabajo aquí», el inglés necesita *I work here*.
 5. *You* vale para una persona y para varias; el verbo no cambia.
 

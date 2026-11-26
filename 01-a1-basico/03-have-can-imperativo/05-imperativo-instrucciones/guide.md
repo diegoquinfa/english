@@ -23,7 +23,7 @@ El imperativo usa el verbo en forma base y no lleva sujeto: *Open the door.* La 
 | Afirmativa | verbo base | *Open the window.* |
 | Negativa | don't + verbo base | *Don't open the window.* |
 
-En inglés no hay formas distintas para tú, usted o vosotros: *Sit down* sirve para una persona, para varias y para cualquier nivel de cortesía. Lo que cambia el tono no es la forma verbal, sino *please* y el contexto.
+En inglés no hay formas distintas para tú, usted o vosotros: *Sit down* sirve para una persona o para varias. Lo que cambia el tono no es la forma verbal, sino *please* y el contexto.
 
 ### 2.2 Instrucciones
 
