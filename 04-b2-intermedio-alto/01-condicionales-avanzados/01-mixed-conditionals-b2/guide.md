@@ -12,7 +12,7 @@
 
 ## 1. La idea en 60 segundos
 
-En B1 aprendiste dos patrones mixtos. En B2 el patrón deja de ser lo importante: manda el tiempo de cada cláusula. Si la condición es pasada y el resultado es presente, la condición lleva pasado perfecto y el resultado, *would* + base. Si es al revés, el pasado perfecto pasa al resultado. La pregunta útil no es «¿qué tipo es?», sino «¿cuándo ocurre cada mitad?».
+En B1 aprendiste dos patrones mixtos. En B2 el patrón deja de ser lo importante: manda el tiempo de cada cláusula. Si la condición es pasada y el resultado es presente, la condición lleva pasado perfecto y el resultado, *would* + base. Si es al revés, el resultado lleva *would have* + participio. La pregunta útil no es «¿qué tipo es?», sino «¿cuándo ocurre cada mitad?».
 
 ## 2. Explicación
 

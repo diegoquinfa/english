@@ -16,7 +16,7 @@
 | [practice.md](practice.md) | Diagnóstico, ejercicios, autoevaluación y producción libre. |
 | [notes.md](notes.md) | Tus apuntes, dudas y errores de esta clase. |
 
-## Cómo estudiarla (35 min)
+## Cómo estudiarla (30–45 min)
 
 1. Abre `lesson.html` y haz el quiz del final **antes** de leer la guía.
 2. Lee `guide.md` y subraya lo que te sorprenda.

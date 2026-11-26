@@ -3,7 +3,7 @@
 - **Nivel:** B2 · Intermedio alto
 - **Curso:** Pasiva avanzada y nominalización
 - **Clase:** 1 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** expresar juicios sobre acciones pasadas.
 
@@ -16,7 +16,7 @@
 | [practice.md](practice.md) | Diagnóstico, ejercicios, autoevaluación y producción libre. |
 | [notes.md](notes.md) | Tus apuntes, dudas y errores de esta clase. |
 
-## Cómo estudiarla (35 min)
+## Cómo estudiarla (30–45 min)
 
 1. Abre `lesson.html` y haz el quiz del final sin mirar la guía.
 2. Lee `guide.md` y subraya lo que te sorprenda.
