@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Vocabulario y comunicación de trabajo
 - **Clase:** 7 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** simular correos y reuniones.
 

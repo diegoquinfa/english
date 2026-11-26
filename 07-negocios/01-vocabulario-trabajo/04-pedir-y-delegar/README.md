@@ -3,7 +3,7 @@
 - **Nivel:** Inglés de negocios
 - **Curso:** Vocabulario y comunicación de trabajo
 - **Clase:** 4 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** asignar trabajo con cortesía.
 
