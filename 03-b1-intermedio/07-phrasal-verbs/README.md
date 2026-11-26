@@ -11,7 +11,7 @@
 |---:|---|---|
 | 1 | [Qué es un phrasal verb y cómo estudiarlo](01-phrasal-verbs-intro/README.md) | reconocer tipos y aprender por contexto |
 | 2 | [Separables e inseparables](02-separables-inseparables/README.md) | colocar el objeto sin romper el verbo |
-| 3 | [Phrasal verbs del día a día](03-phrasal-verbs-cotidianos/README.md) | usar get up, turn on, look for y similares |
+| 3 | [Phrasal verbs del día a día](03-phrasal-verbs-cotidianos/README.md) | hablar de tu rutina diaria con phrasal verbs cotidianos |
 | 4 | [Phrasal verbs de trabajo y estudio](04-phrasal-verbs-trabajo/README.md) | hablar de tareas, plazos y equipos |
 | 5 | [Phrasal verbs de viajes](05-phrasal-verbs-viajes/README.md) | resolver check-in, transporte y equipaje |
 | 6 | [Phrasal verbs de tecnología](06-phrasal-verbs-tecnologia/README.md) | hablar de dispositivos, apps y redes |

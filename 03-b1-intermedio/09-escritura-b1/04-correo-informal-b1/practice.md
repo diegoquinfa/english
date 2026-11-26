@@ -65,7 +65,7 @@ C1. b · C2. a · C3. b · C4. c · C5. b
 1. ¿Cuántos temas trata cada párrafo? — a) Todos los temas del correo · b) Un solo tema · c) Dos o tres temas · d) Ningún tema concreto
 2. *Sorry I haven't written ___ ages.* — a) for · b) since · c) from · d) during
 3. ¿Qué contracción es correcta? — a) I'ave · b) I've · c) I'am · d) I's
-4. *Do you ___ coming to the party?* — a) want · b) like · c) fancy · d) mind
+4. *Do you ___ coming to the party?* — a) want · b) likes · c) fancy · d) minds
 5. ¿Qué expresión cierra pidiendo una respuesta? — a) Let me know. · b) Take care. · c) Speak soon. · d) Best wishes.
 6. *That café ___ you recommended is great.* — a) who · b) which · c) what · d) whose
 7. ¿Qué frase es demasiado formal para un amigo? — a) Hi Sam, I've moved! · b) I am writing to inform you that I have moved. · c) Guess what? I've moved! · d) Some news: I've moved!

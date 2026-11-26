@@ -48,13 +48,13 @@ El español mezcla igual: «Si hubiera aceptado el ascenso, ahora viviría en Be
 ## 3. Ejemplos
 
 1. **If I had taken the promotion, I would be living in Berlin now.** — *Si hubiera aceptado el ascenso, ahora viviría en Berlín.* — pasado hacia presente.
-2. **If she weren't so organised, she would have missed the deadline.** — *Si no fuera tan organizada, habría perdido el plazo.* — presente hacia pasado.
+2. **If she weren't so organised, she would have missed the deadline last month.** — *Si no fuera tan organizada, habría perdido el plazo el mes pasado.* — presente hacia pasado.
 3. **If we hadn't invested in the flat, we would still be renting.** — *Si no hubiéramos invertido en el piso, todavía estaríamos alquilando.* — resultado en curso.
 4. **If he had learned German at school, he would know the market better.** — *Si hubiera aprendido alemán en el colegio, conocería mejor el mercado.* — estado presente.
 5. **If I weren't exhausted, I could have finished the report last night.** — *Si no estuviera agotado, podría haber terminado el informe anoche.* — posibilidad pasada.
 6. **If the company hadn't expanded, it might be struggling today.** — *Si la empresa no se hubiera expandido, quizá hoy estaría en dificultades.* — resultado con *might*.
 7. **If you had read the email, you would know what to do.** — *Si hubieras leído el correo, sabrías qué hacer.* — conocimiento presente.
-8. **If they didn't trust her, they wouldn't have offered her the job.** — *Si no confiaran en ella, no le habrían ofrecido el puesto.* — confianza actual, hecho pasado.
+8. **If they didn't trust her, they wouldn't have offered her the job last year.** — *Si no confiaran en ella, no le habrían ofrecido el puesto el año pasado.* — confianza actual, hecho pasado.
 9. **If I hadn't been working late all week, I wouldn't be so tired now.** — *Si no hubiera estado trabajando hasta tarde toda la semana, no estaría tan cansado ahora.* — condición continua.
 10. **If the weather were better, we would have gone hiking yesterday.** — *Si el tiempo fuera mejor, habríamos ido de excursión ayer.* — clima actual, excursión pasada.
 

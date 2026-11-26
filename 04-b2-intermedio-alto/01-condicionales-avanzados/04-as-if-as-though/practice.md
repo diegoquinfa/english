@@ -44,10 +44,10 @@
 
 **C. Elige la opción correcta.**
 
-1. He acts as if he ___ the boss. — a) is · b) were · c) had been · d) will be
+1. He acts as if he ___ the boss, but he isn't. — a) is · b) were · c) had been · d) will be
 2. She looked as if she ___ a ghost. — a) saw · b) sees · c) had seen · d) will see
 3. It looks as if it ___ to rain. — a) would go · b) is going · c) went · d) had gone
-4. They behaved as though nothing ___. — a) happens · b) happened · c) had happened · d) would happen
+4. They behaved as though nothing ___. — a) happens · b) happen · c) had happened · d) would happen
 5. You look as if you ___ for days. — a) didn't sleep · b) hadn't slept · c) don't sleep · d) won't sleep
 
 <details><summary>Respuestas</summary>
@@ -60,12 +60,12 @@ C1. b · C2. c · C3. b · C4. c · C5. b
 
 ## 7. Autoevaluación
 
-1. *He acts as if he ___ the boss.* — a) is · b) were · c) had been · d) will be
+1. *He acts as if he ___ the boss, but he isn't.* — a) is · b) were · c) had been · d) will be
 2. *She looked as if she ___ a ghost.* — a) saw · b) sees · c) had seen · d) will see
 3. *It looks as if it ___ to rain.* — a) would go · b) is going · c) went · d) had gone
-4. *They behaved as though nothing ___.* — a) happens · b) happened · c) had happened · d) would happen
+4. *They behaved as though nothing ___.* — a) happens · b) happen · c) had happened · d) would happen
 5. *You look as if you ___ for days.* — a) didn't sleep · b) hadn't slept · c) don't sleep · d) won't sleep
-6. *It's not as if we ___ short of money.* — a) are · b) were · c) had been · d) would be
+6. *It's not as if we ___ short of money.* — a) are · b) been · c) be · d) being
 7. *It looks ___ rain.* — a) as · b) like · c) though · d) as if
 8. *She sings as if she ___ a bird.* — a) is · b) was · c) were · d) had been
 

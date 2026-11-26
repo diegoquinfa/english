@@ -6,7 +6,7 @@
 - **Estado:** escrita
 - **Prerrequisitos:** [Deducción: must y can't](../01-deduccion-must-cant/README.md) · [Deducción: might, may y could](../02-deduccion-might-may-could/README.md) · [Modales perfectos](../08-modal-perfects/README.md)
 - **Tiempo estimado:** 45 min
-> **Al terminar esta clase deberías poder:** elegir el modal perfecto adecuado.
+> **Al terminar esta clase deberías poder:** elegir el modal adecuado según la situación.
 
 > Referencia comprimida de la clase. Para estudiar, abre [lesson.html](lesson.html); para practicar, [practice.md](practice.md).
 

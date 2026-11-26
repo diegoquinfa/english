@@ -5,7 +5,7 @@
 - **Clase:** 3 de 9
 - **Estado:** escrita
 
-> **Al terminar esta clase deberías poder:** usar get up, turn on, look for y similares.
+> **Al terminar esta clase deberías poder:** hablar de tu rutina diaria con phrasal verbs cotidianos.
 
 ## Qué hay en esta carpeta
 

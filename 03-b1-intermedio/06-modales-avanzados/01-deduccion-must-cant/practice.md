@@ -66,7 +66,7 @@ C1. b · C2. c · C3. a · C4. b · C5. a
 4. *That ___ be John's car; he sold it last year.* — a) must · b) can · c) mustn't · d) can't
 5. *«It ___ be true. I don't believe it.»* — a) must · b) can't · c) can · d) mustn't
 6. *She ___ working; her car is outside.* — a) must be · b) can be · c) mustn't be · d) can't be
-7. *«You ___ joking!»* — a) can be · b) must · c) can't be · d) must be
+7. *«You ___ joking!»* — a) can be · b) must · c) can't · d) must be
 8. ¿Qué frase es una deducción y no una obligación? — a) You must wear a seatbelt. · b) You must pay at the desk. · c) You must be exhausted. · d) You must sign here.
 
 <details><summary>Respuestas y por qué</summary>

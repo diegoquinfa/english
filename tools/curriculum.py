@@ -432,7 +432,7 @@ LEVELS = [
                 "classes": [
                     ("phrasal-verbs-intro", "Qué es un phrasal verb y cómo estudiarlo", "reconocer tipos y aprender por contexto"),
                     ("separables-inseparables", "Separables e inseparables", "colocar el objeto sin romper el verbo"),
-                    ("phrasal-verbs-cotidianos", "Phrasal verbs del día a día", "usar get up, turn on, look for y similares"),
+                    ("phrasal-verbs-cotidianos", "Phrasal verbs del día a día", "hablar de tu rutina diaria con phrasal verbs cotidianos"),
                     ("phrasal-verbs-trabajo", "Phrasal verbs de trabajo y estudio", "hablar de tareas, plazos y equipos"),
                     ("phrasal-verbs-viajes", "Phrasal verbs de viajes", "resolver check-in, transporte y equipaje"),
                     ("phrasal-verbs-tecnologia", "Phrasal verbs de tecnología", "hablar de dispositivos, apps y redes"),
@@ -477,7 +477,7 @@ LEVELS = [
                 "title": "Conversación: opinar, negociar y resolver",
                 "goal": "Sostener conversaciones B1: opinar, discrepar, interrumpir, aclarar y resolver situaciones.",
                 "classes": [
-                    ("dar-opinion", "Dar tu opinión con matices", "expresar acuerdo, duda y desacuerdo"),
+                    ("dar-opinion", "Dar tu opinión con matices", "dar tu opinión con distintos grados de seguridad"),
                     ("acuerdo-desacuerdo", "Acuerdo y desacuerdo", "discrepar sin sonar agresivo"),
                     ("interrumpir-cortesmente", "Interrumpir y retomar la palabra", "entrar en una conversación con cortesía"),
                     ("pedir-aclaracion", "Pedir aclaración y reformular", "resolver malentendidos en tiempo real"),

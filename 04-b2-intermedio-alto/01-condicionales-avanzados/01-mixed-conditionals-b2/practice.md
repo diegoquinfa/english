@@ -29,7 +29,7 @@
 **A. Completa** con la forma correcta del verbo entre paréntesis.
 
 1. If I ___ (take) the promotion, I ___ (live) in Berlin now.
-2. If she ___ (not / be) so organised, she ___ (miss) the deadline.
+2. If she ___ (not / be) so organised, she ___ (miss) the deadline last month.
 3. If we ___ (not / invest) in the flat, we ___ (still / rent).
 4. If he ___ (learn) German, he ___ (know) the market.
 5. If I ___ (not / be) exhausted, I ___ (finish) the report last night.
@@ -45,7 +45,7 @@
 **C. Elige la opción correcta.**
 
 1. If I had taken the promotion, I ___ in Berlin now. — a) would live · b) would have lived · c) lived · d) will live
-2. If she weren't so organised, she ___ the deadline. — a) would miss · b) would have missed · c) missed · d) will miss
+2. If she weren't so organised, she ___ the deadline last month. — a) would miss · b) would have missed · c) missed · d) will miss
 3. If we hadn't invested, we ___ now. — a) would still rent · b) would still have rented · c) still rent · d) will still rent
 4. If he had learned German, he ___ the market. — a) would know · b) would have known · c) knew · d) will know
 5. If I weren't exhausted, I ___ the report last night. — a) would finish · b) would have finished · c) finished · d) will finish
@@ -61,12 +61,12 @@ C1. a · C2. b · C3. a · C4. a · C5. b
 ## 7. Autoevaluación
 
 1. *If I had accepted the job, I ___ in London now.* — a) would live · b) would have lived · c) lived · d) will live
-2. *If she weren't so organised, she ___ the deadline.* — a) would miss · b) would have missed · c) missed · d) will miss
+2. *If she weren't so organised, she ___ the deadline last month.* — a) would miss · b) would have missed · c) missed · d) will miss
 3. *If we hadn't invested, we ___ now.* — a) would still have rented · b) still rent · c) would still rent · d) will still rent
 4. *If he had learned German, he ___ the market.* — a) would have known · b) knew · c) will know · d) would know
 5. *If I weren't exhausted, I ___ the report last night.* — a) would finish · b) would have finished · c) finished · d) will finish
 6. *If you had read the email, you ___ what to do.* — a) would know · b) would have known · c) knew · d) will know
-7. *If they didn't trust her, they ___ her the job.* — a) wouldn't offer · b) wouldn't have offered · c) didn't offer · d) won't offer
+7. *If they didn't trust her, they ___ her the job last year.* — a) wouldn't offer · b) wouldn't have offered · c) didn't offer · d) won't offer
 8. *If I hadn't been working late, I ___ so tired now.* — a) wouldn't be · b) wouldn't have been · c) weren't · d) won't be
 
 <details><summary>Respuestas y por qué</summary>

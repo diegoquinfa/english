@@ -52,7 +52,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. need to show · A2. needs to rest · A3. don't need to bring · A4. needn't book · A5. Need I say
+A1. need to show · A2. needs to rest · A3. don't need to bring · A4. needn't book (o don't need to book) · A5. Need I say
 B1. You needn't book a table. · B2. She needn't work on Saturday. · B3. We needn't leave yet. · B4. You needn't worry. · B5. He needn't pay.
 C1. b · C2. a · C3. a · C4. a · C5. c
 

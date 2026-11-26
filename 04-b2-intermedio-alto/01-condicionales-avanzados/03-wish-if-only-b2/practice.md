@@ -46,13 +46,13 @@
 
 1. I wish I ___ for that scholarship. — a) applied · b) had applied · c) would apply · d) apply
 2. I wish I ___ more patient with my team. — a) were · b) had been · c) would be · d) am
-3. I wish you ___ checking your phone. — a) stop · b) stopped · c) would stop · d) will stop
+3. I wish you ___ checking your phone. — a) stop · b) stopping · c) would stop · d) will stop
 4. I wish I ___ speak Japanese. — a) can · b) could · c) would · d) will
-5. If only I ___ to your advice! — a) listen · b) listened · c) had listened · d) would listen
+5. If only I ___ to your advice back then! — a) listen · b) listened · c) had listened · d) would listen
 
 <details><summary>Respuestas</summary>
 
-A1. had applied · A2. were · A3. would stop · A4. could · A5. hadn't been
+A1. had applied · A2. were · A3. would stop (o stopped) · A4. could · A5. hadn't been
 B1. I wish I had applied for the scholarship. · B2. I wish I were more patient with my team. · B3. I wish you would stop checking your phone at dinner. · B4. I wish I could speak Japanese. · B5. I wish I hadn't been so rude at the meeting.
 C1. b · C2. a · C3. c · C4. b · C5. c
 
@@ -62,9 +62,9 @@ C1. b · C2. a · C3. c · C4. b · C5. c
 
 1. *I wish I ___ for that scholarship.* — a) applied · b) had applied · c) would apply · d) apply
 2. *I wish I ___ more patient with my team.* — a) were · b) had been · c) would be · d) am
-3. *I wish you ___ checking your phone.* — a) stop · b) stopped · c) would stop · d) will stop
+3. *I wish you ___ checking your phone.* — a) stop · b) stopping · c) would stop · d) will stop
 4. *I wish I ___ speak Japanese.* — a) can · b) could · c) would · d) will
-5. *If only I ___ to your advice!* — a) listen · b) listened · c) had listened · d) would listen
+5. *If only I ___ to your advice back then!* — a) listen · b) listened · c) had listened · d) would listen
 6. *I wish I ___ so rude at the meeting.* — a) weren't · b) hadn't been · c) wouldn't be · d) am not
 7. *I hope you ___ the exam.* — a) pass · b) passed · c) had passed · d) would pass
 8. *I wish you ___ in your new role.* — a) success · b) succeed · c) will succeed · d) succeeded

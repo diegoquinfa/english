@@ -7,7 +7,7 @@
 - **Prerrequisitos:** [Separables e inseparables](../02-separables-inseparables/README.md)
 - **Tiempo estimado:** 40 min
 
-> **Al terminar esta clase deberías poder:** usar get up, turn on, look for y similares.
+> **Al terminar esta clase deberías poder:** hablar de tu rutina diaria con phrasal verbs cotidianos.
 
 > Ejercicios y autoevaluación. La explicación está en [guide.md](guide.md) y la lección en [lesson.html](lesson.html).
 

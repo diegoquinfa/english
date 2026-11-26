@@ -6,7 +6,7 @@
 - **Estado:** escrita
 - **Prerrequisitos:** [Deducción: must y can't](../01-deduccion-must-cant/README.md) · [Deducción: might, may y could](../02-deduccion-might-may-could/README.md) · [Modales perfectos](../08-modal-perfects/README.md)
 - **Tiempo estimado:** 45 min
-> **Al terminar esta clase deberías poder:** elegir el modal perfecto adecuado.
+> **Al terminar esta clase deberías poder:** elegir el modal adecuado según la situación.
 
 > Ejercicios y autoevaluación. La explicación está en [guide.md](guide.md) y la lección en [lesson.html](lesson.html).
 
@@ -28,7 +28,7 @@
 
 **A. Interpreta cinco situaciones presentes.** Elige el modal y completa con el verbo entre paréntesis.
 
-1. The phone is ringing at 3 a.m. It ___ (be) bad news.
+1. The phone is ringing at 3 a.m. It ___ (be) good news.
 2. You look exhausted. You ___ (rest).
 3. The train ___ (arrive) at six; that's the timetable.
 4. We ___ (not / park) here; it's a no-parking zone.
@@ -60,7 +60,7 @@ C1. b · C2. b · C3. a · C4. c · C5. a
 
 ## 7. Autoevaluación
 
-1. *The phone is ringing at 3 a.m. It ___ bad news.* — a) must be · b) can't be · c) mustn't be · d) can be
+1. *The phone is ringing at 3 a.m. It ___ good news.* — a) must be · b) can't be · c) mustn't be · d) can be
 2. *You look exhausted. You ___ rest.* — a) should to · b) shoulds · c) are should · d) should
 3. *The ground is wet. It ___ last night.* — a) must have rained · b) must rained · c) must has rained · d) must to rain
 4. *She's in Paris. You ___ her here.* — a) mustn't have seen · b) might not have seen · c) can't have seen · d) shouldn't have seen

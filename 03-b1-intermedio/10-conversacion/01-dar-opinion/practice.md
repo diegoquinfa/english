@@ -6,7 +6,7 @@
 - **Estado:** escrita
 - **Prerrequisitos:** [Ensayo de opinión: tesis y argumentos](../../09-escritura-b1/01-ensayo-de-opinion/README.md)
 - **Tiempo estimado:** 35 min
-> **Al terminar esta clase deberías poder:** expresar acuerdo, duda y desacuerdo.
+> **Al terminar esta clase deberías poder:** dar tu opinión con distintos grados de seguridad.
 
 > Ejercicios y autoevaluación. La explicación está en [guide.md](guide.md) y la lección en [lesson.html](lesson.html).
 

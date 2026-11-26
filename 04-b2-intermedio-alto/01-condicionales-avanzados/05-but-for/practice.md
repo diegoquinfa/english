@@ -28,13 +28,13 @@
 
 **A. Completa** con el sustantivo del recuadro.
 
-> *help · traffic · funding · advice · delay*
+> *advice · traffic · funding · typo · delay*
 
-1. But for your ___, I would have failed the exam.
-2. But for the ___, we would have arrived on time.
-3. But for the ___, the project might have collapsed.
-4. But for her ___, I would still be stuck.
-5. But for the ___, we would be in Paris now.
+1. But for your ___ about the course, I would have applied for the wrong one.
+2. But for the heavy ___, we would have arrived on time.
+3. But for the ___ we secured in March, the project might have collapsed.
+4. But for a ___ in the contract, we would have lost the client.
+5. But for the two-hour ___, we would be in Paris now.
 
 **B. Transforma** la condición con *if it weren't / hadn't been for* en una frase con *but for*.
 
@@ -54,7 +54,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. help · A2. traffic · A3. funding · A4. advice · A5. delay
+A1. advice · A2. traffic · A3. funding · A4. typo · A5. delay
 B1. But for your help, I would have failed the exam. · B2. But for the traffic, we would have arrived on time. · B3. But for the funding, the project might have collapsed. · B4. But for her advice, I would still be stuck. · B5. But for the delay, we would be in Paris now.
 C1. b · C2. b · C3. a · C4. a · C5. c
 

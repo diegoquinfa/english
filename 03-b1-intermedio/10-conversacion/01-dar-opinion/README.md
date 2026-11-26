@@ -5,7 +5,7 @@
 - **Clase:** 1 de 10
 - **Estado:** escrita
 
-> **Al terminar esta clase deberías poder:** expresar acuerdo, duda y desacuerdo.
+> **Al terminar esta clase deberías poder:** dar tu opinión con distintos grados de seguridad.
 
 ## Qué hay en esta carpeta
 

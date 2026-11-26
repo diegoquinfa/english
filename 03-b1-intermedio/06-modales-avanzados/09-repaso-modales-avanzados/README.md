@@ -5,7 +5,7 @@
 - **Clase:** 9 de 9
 - **Estado:** escrita
 
-> **Al terminar esta clase deberías poder:** elegir el modal perfecto adecuado.
+> **Al terminar esta clase deberías poder:** elegir el modal adecuado según la situación.
 
 ## Qué hay en esta carpeta
 

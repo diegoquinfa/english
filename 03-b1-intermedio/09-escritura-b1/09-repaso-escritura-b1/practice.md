@@ -28,13 +28,13 @@
 
 **A. Ordena** el plan de un ensayo de 180–220 palabras con las piezas del recuadro.
 
-> *tesis · tres ideas · género · cierre*
+> *tesis · tres ideas · género · cierre · extensión*
 
 1. Decidir el ___: ensayo de opinión.
 2. Escribir la ___ en una frase.
 3. Anotar ___ con un ejemplo cada una.
 4. Elegir el ___: repetir, recomendar o pedir.
-5. Calcular palabras: introducción 40, cuerpos 60, conclusión 30.
+5. Fijar la ___: entre 180 y 220 palabras.
 
 **B. Corrige** los errores de estos borradores.
 
@@ -54,7 +54,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. género · A2. tesis · A3. tres ideas · A4. cierre · A5. (comprobación de palabras)
+A1. género · A2. tesis · A3. tres ideas · A4. cierre · A5. extensión
 B1. In my opinion, remote work is good. · B2. I agree with the second reason. · B3. The text talks about two sides. · B4. In conclusion, the benefits are clear. · B5. It's a very useful idea.
 C1. b · C2. a · C3. b · C4. b · C5. c
 
@@ -68,7 +68,7 @@ C1. b · C2. a · C3. b · C4. b · C5. c
 4. *___ my opinion, coding is useful.* — a) On · b) In · c) At · d) For
 5. ¿Qué frase es correcta? — a) I am agree. · b) I agree. · c) I am agreeing. · d) I agrees.
 6. ¿Qué cierre repite la tesis? — a) First, coding is useful. · b) However, coding is hard. · c) For example, games. · d) In conclusion, coding is a basic skill.
-7. ¿Qué texto pide una acción? — a) El ensayo de opinión · b) El correo formal · c) La reseña descriptiva · d) El resumen
+7. ¿Qué texto incluye asunto, propósito y una petición con plazo? — a) El ensayo de opinión · b) El correo formal · c) La reseña descriptiva · d) El resumen
 8. ¿Qué hace un borrador? — a) Cierra el texto · b) Es la primera versión · c) Es la corrección final · d) Es el título
 
 <details><summary>Respuestas y por qué</summary>
@@ -79,7 +79,7 @@ C1. b · C2. a · C3. b · C4. b · C5. c
 4. b) In — *in my opinion* es fijo.
 5. b) I agree — *agree* es verbo.
 6. d) In conclusion, coding is a basic skill — repite y cierra.
-7. b) El correo formal — pide una acción concreta.
+7. b) El correo formal — incluye asunto, propósito y una petición concreta.
 8. b) Es la primera versión — se revisa después.
 
 </details>

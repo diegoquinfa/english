@@ -9,7 +9,7 @@
 
 | # | Clase | Al terminar podrás |
 |---:|---|---|
-| 1 | [Dar tu opinión con matices](01-dar-opinion/README.md) | expresar acuerdo, duda y desacuerdo |
+| 1 | [Dar tu opinión con matices](01-dar-opinion/README.md) | dar tu opinión con distintos grados de seguridad |
 | 2 | [Acuerdo y desacuerdo](02-acuerdo-desacuerdo/README.md) | discrepar sin sonar agresivo |
 | 3 | [Interrumpir y retomar la palabra](03-interrumpir-cortesmente/README.md) | entrar en una conversación con cortesía |
 | 4 | [Pedir aclaración y reformular](04-pedir-aclaracion/README.md) | resolver malentendidos en tiempo real |

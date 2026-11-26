@@ -65,9 +65,9 @@ C1. b · C2. c · C3. d · C4. b · C5. a
 3. *Suppose they ___ in 2010. They would be rich today, but they didn't.* — a) would have invested · b) invested · c) have invested · d) had invested
 4. *The talks were to have resumed on Monday* means they ___. — a) resumed · b) didn't resume · c) may resume · d) resume weekly
 5. *In hindsight, we ___ another week.* — a) should have waited · b) would wait · c) waited · d) will wait
-6. *As it turned out, the delay ___ us.* — a) would save · b) saved · c) had saved · d) would have saved
+6. *As it turned out, the delay ___ us.* — a) would save · b) saved · c) saves · d) would have saved
 7. *She was to have ___ in April, but the contract fell through.* — a) start · b) started · c) have started · d) starting
-8. *With hindsight, I ___ it differently.* — a) would have handled · b) would handle · c) handled · d) will handle
+8. *With hindsight, I ___ it differently that day.* — a) would have handled · b) would handle · c) handled · d) will handle
 
 <details><summary>Respuestas y por qué</summary>
 
