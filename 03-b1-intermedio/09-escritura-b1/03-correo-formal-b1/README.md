@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Escritura B1: textos que se entienden
 - **Clase:** 3 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** escribir solicitudes y quejas formales.
 

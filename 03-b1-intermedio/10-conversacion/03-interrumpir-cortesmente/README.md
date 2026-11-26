@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Conversación: opinar, negociar y resolver
 - **Clase:** 3 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** entrar en una conversación con cortesía.
 

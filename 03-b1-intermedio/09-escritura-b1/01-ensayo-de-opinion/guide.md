@@ -41,7 +41,7 @@ La tesis es una oración discutible y concreta. *Uniforms are common* describe u
 
 > In conclusion, uniforms save time and reduce pressure. Schools should consider them seriously.
 
-Cien palabras, cuatro párrafos, una tesis. La introducción presenta el debate; cada cuerpo abre con una razón y la aterriza con un ejemplo; la conclusión repite la tesis y recomienda.
+Ochenta palabras, cuatro párrafos, una tesis. La introducción presenta el debate; cada cuerpo abre con una razón y la aterriza con un ejemplo; la conclusión repite la tesis y recomienda.
 
 | Párrafo | Qué hace | Señal lingüística |
 |---|---|---|
