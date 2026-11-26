@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Patrones verbales: gerundio, infinitivo y propósito
 - **Clase:** 1 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** decidir entre -ing y to según el verbo principal.
 

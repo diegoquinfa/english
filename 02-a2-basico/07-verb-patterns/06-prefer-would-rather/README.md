@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Patrones verbales: gerundio, infinitivo y propósito
 - **Clase:** 6 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** expresar preferencias entre dos opciones.
 

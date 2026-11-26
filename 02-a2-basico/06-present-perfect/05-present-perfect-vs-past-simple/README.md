@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Presente perfecto: experiencias y resultados
 - **Clase:** 5 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** elegir el tiempo según si hay momento concreto.
 
