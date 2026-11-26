@@ -21,4 +21,4 @@ y enlaza a la clase de Markdown que la respalda.
 
 Para abrir una lección: `xdg-open lessons/0001-to-be.html`.
 
-Estado: en construcción.
+Abre [index.html](index.html) para el índice navegable. Cada clase tiene su propia `lesson.html`.
