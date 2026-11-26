@@ -1,14 +1,25 @@
 # -*- coding: utf-8 -*-
-"""Control de calidad del contenido de las clases (estructura de 5 archivos).
+"""QA del temario: estructura + pedagogía + carga cognitiva.
 
-    python3 tools/qa.py                  # resumen global
-    python3 tools/qa.py --level 01       # un nivel
-    python3 tools/qa.py --errors         # problemas clase por clase
+    python3 tools/qa.py                   # resumen global
+    python3 tools/qa.py --level 01        # un nivel
     python3 tools/qa.py --batch 01-c01-b1
+    python3 tools/qa.py --errors          # detalle clase por clase
+    python3 tools/qa.py --pedagogy        # solo avisos pedagógicos
+    python3 tools/qa.py --metrics         # tabla de métricas (CSV)
+
+Cada problema lleva severidad:
+    !!  bloqueante: incumple el spec o impide estudiar la clase
+    !   aviso: probable problema de diseño didáctico o de carga cognitiva
+
+Los umbrales no son estéticos: salen del método (una sesión de 30–45 min, memoria
+de trabajo limitada, recuperación antes de exposición). Están documentados en
+tools/PEDAGOGY.md.
 """
 import json
 import os
 import re
+import statistics
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +29,25 @@ GUIDE_SECTIONS = ["## 1. La idea", "## 2. Explicación", "## 3. Ejemplos",
 PRACTICE_SECTIONS = ["## 0. Diagnóstico", "## 6. Práctica guiada",
                      "## 7. Autoevaluación", "## 8. Producción libre",
                      "## 9. Preguntas para tu tutor", "## 10. Repaso espaciado"]
+
+# Umbrales pedagógicos (ver tools/PEDAGOGY.md para la justificación)
+LIMITS = {
+    "lesson_words_max": 900,
+    "lesson_words_hard": 1150,
+    "guide_words_max": 1400,
+    "guide_words_hard": 1750,
+    "practice_words_max": 1000,
+    "explanation_words_max": 700,
+    "vocab_max": 12,
+    "vocab_hard": 15,
+    "vocab_min": 8,
+    "examples_min": 8,
+    "examples_max": 12,
+    "sentence_words_max": 26,
+    "bold_density_min_words": 45,
+    "practice_theory_ratio": 0.45,
+    "max_same_answer": 4,
+}
 
 
 def classes():
@@ -36,64 +66,202 @@ def read(path):
         return None
 
 
-def check(base):
-    problems = []
+def strip_html(text):
+    text = re.sub(r"<script.*?</script>", " ", text, flags=re.S)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return text
+
+
+def words(text):
+    return len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’/-]+", text))
+
+
+def prose_words(text):
+    return words(strip_html(text))
+
+
+def section(text, prefix):
+    m = re.search(rf"^## {re.escape(prefix)}.*?$", text, re.M)
+    if not m:
+        return ""
+    rest = text[m.end():]
+    n = re.search(r"^## ", rest, re.M)
+    return rest[:n.start()] if n else rest
+
+
+def metrics(base):
     readme = read(os.path.join(base, "README.md"))
     guide = read(os.path.join(base, "guide.md"))
     practice = read(os.path.join(base, "practice.md"))
     lesson = read(os.path.join(base, "lesson.html"))
     notes = read(os.path.join(base, "notes.md"))
 
-    for name, text in [("README.md", readme), ("guide.md", guide),
-                       ("practice.md", practice), ("lesson.html", lesson),
-                       ("notes.md", notes)]:
-        if text is None:
-            problems.append(f"falta {name}")
-
-    if readme:
-        if "Estado:** escrita" not in readme and "Estado:** completada" not in readme:
-            problems.append("README sin Estado: escrita")
-        for f in ("lesson.html", "guide.md", "practice.md", "notes.md"):
-            if f"]({f})" not in readme:
-                problems.append(f"README no enlaza {f}")
-        if "README.md)" not in readme:
-            problems.append("README sin navegación")
-
+    m = {
+        "readme": readme, "guide": guide, "practice": practice,
+        "lesson": lesson, "notes": notes,
+        "guide_words": words(guide) if guide else 0,
+        "practice_words": words(practice) if practice else 0,
+        "lesson_words": prose_words(lesson) if lesson else 0,
+    }
     if guide:
-        for s in GUIDE_SECTIONS:
-            if s not in guide:
-                problems.append(f"guide falta: {s}")
-        rows = re.findall(r"^\|\s*[^|]+\|\s*/[^|]+/\s*\|", guide, re.M)
-        if len(rows) < 10:
-            problems.append(f"vocabulario con IPA insuficiente ({len(rows)})")
-        if len(re.findall(r"^\d+\.\s", guide, re.M)) < 10:
-            problems.append("menos de 10 ejemplos numerados")
-        if guide.count("✗") < 5 or guide.count("✓") < 5:
-            problems.append("menos de 5 pares ✗/✓")
-
+        expl = section(guide, "2. Explicación")
+        m["explanation_words"] = words(expl)
+        m["bold_terms"] = len(re.findall(r"\*\*[^*]+\*\*", expl))
+        m["contrast_es"] = "contraste con el español" in expl.lower()
+        m["examples"] = len(re.findall(r"^\d+\.\s+", section(guide, "3. Ejemplos"), re.M))
+        m["vocab_rows"] = len(re.findall(r"^\|\s*[^|]+\|\s*/[^|]+/\s*\|",
+                                         section(guide, "5. Vocabulario"), re.M))
+        m["guide_sentences"] = 0
+        sentences = [s for s in re.split(r"[.!?]\s", strip_html(guide)) if words(s) > 2]
+        if sentences:
+            m["guide_sentences"] = round(statistics.mean(words(s) for s in sentences), 1)
     if practice:
-        for s in PRACTICE_SECTIONS:
-            if s not in practice:
-                problems.append(f"practice falta: {s}")
-        if practice.count("<details>") < 2:
-            problems.append("practice con menos de 2 bloques de respuestas")
-        qs = re.findall(r"^\d+\.\s+.*a\).*b\).*c\).*d\)", practice, re.M)
-        if len(qs) < 8:
-            problems.append(f"autoevaluación incompleta ({len(qs)}/8)")
-
+        m["details"] = practice.count("<details>")
+        a = section(practice, "6. Práctica guiada")
+        m["items_a"] = len(re.findall(r"^1\.\s", section(a, "A."), re.M)) or \
+            len(re.findall(r"^[-*]\s", section(a, "A."), re.M))
+        m["items_b"] = len(re.findall(r"^[-*]\s", section(a, "B."), re.M))
+        m["items_c"] = len(re.findall(r"^[-*]\s", section(a, "C."), re.M))
+        m["mcq"] = len(re.findall(r"^\d+\.\s+.*a\).*b\).*c\).*d\)",
+                                  section(practice, "7. Autoevaluación"), re.M))
     if lesson:
+        m["quizzes"] = lesson.count('class="quiz"')
+        m["correct"] = lesson.count("data-correct")
+        positions = []
+        for block in re.findall(r'<div class="quiz"[^>]*>(.*?)</div>\s*</div>',
+                                lesson, re.S):
+            buttons = re.findall(r"<button[^>]*>", block)
+            for i, b in enumerate(buttons):
+                if "data-correct" in b:
+                    positions.append("abcd"[i] if i < 4 else "?")
+        m["answer_positions"] = positions
+        m["lesson_contrast_es"] = "contraste con el español" in strip_html(lesson).lower()
+        opt_lengths = []
+        for block in re.findall(r"<button[^>]*>(.*?)</button>", lesson, re.S):
+            opt_lengths.append(words(block))
+        if opt_lengths:
+            m["option_len_ratio"] = round(max(opt_lengths) / max(1, min(opt_lengths)), 1)
+    return m
+
+
+def structural(m):
+    p = []
+    for name in ("readme", "guide", "practice", "lesson", "notes"):
+        if m[name] is None:
+            p.append(("!!", f"falta {name}"))
+    if m["readme"]:
+        if "Estado:** escrita" not in m["readme"] and "Estado:** completada" not in m["readme"]:
+            p.append(("!!", "README sin Estado: escrita"))
+        for f in ("lesson.html", "guide.md", "practice.md", "notes.md"):
+            if f"]({f})" not in m["readme"]:
+                p.append(("!!", f"README no enlaza {f}"))
+    if m["guide"]:
+        for s in GUIDE_SECTIONS:
+            if s not in m["guide"]:
+                p.append(("!!", f"guide falta: {s}"))
+        if m["vocab_rows"] < LIMITS["vocab_min"]:
+            p.append(("!!", f"vocabulario insuficiente ({m['vocab_rows']})"))
+        if m["examples"] < LIMITS["examples_min"]:
+            p.append(("!!", f"pocos ejemplos ({m['examples']})"))
+        if m["guide"].count("✗") < 5:
+            p.append(("!!", "menos de 5 errores ✗/✓"))
+    if m["practice"]:
+        for s in PRACTICE_SECTIONS:
+            if s not in m["practice"]:
+                p.append(("!!", f"practice falta: {s}"))
+        if m["details"] < 2:
+            p.append(("!!", "menos de 2 bloques de respuestas"))
+        if m["mcq"] < 8:
+            p.append(("!!", f"autoevaluación incompleta ({m['mcq']}/8)"))
+    if m["lesson"]:
         for needle in ('lang="es"', "assets/lesson.css", "assets/quiz.js",
                        'class="quiz"', "data-correct", "lesson-nav"):
-            if needle not in lesson:
-                problems.append(f"lesson.html sin {needle}")
-        quizzes = lesson.count('class="quiz"')
-        correct = lesson.count("data-correct")
-        if quizzes < 8:
-            problems.append(f"lesson.html con {quizzes}/8 quizzes")
-        if correct != quizzes:
-            problems.append(f"lesson.html: {correct} data-correct para {quizzes} quizzes")
+            if needle not in m["lesson"]:
+                p.append(("!!", f"lesson.html sin {needle}"))
+        if m["quizzes"] < 8:
+            p.append(("!!", f"lesson.html con {m['quizzes']}/8 quizzes"))
+        if m["correct"] != m["quizzes"]:
+            p.append(("!!", f"{m['correct']} data-correct para {m['quizzes']} quizzes"))
+    return p
 
-    return problems, len(guide.splitlines()) if guide else 0
+
+def pedagogical(m):
+    p = []
+    if m["lesson_words"] > LIMITS["lesson_words_hard"]:
+        p.append(("!!", f"lección demasiado larga ({m['lesson_words']} palabras): "
+                        "no cabe en una sesión; mueve detalle a guide.md"))
+    elif m["lesson_words"] > LIMITS["lesson_words_max"]:
+        p.append(("!", f"lección larga ({m['lesson_words']} palabras): "
+                       "candidata a recortar o dividir"))
+
+    if m["guide_words"] > LIMITS["guide_words_hard"]:
+        p.append(("!!", f"guía demasiado larga ({m['guide_words']} palabras): "
+                        "divide la clase o mueve tablas a reference/"))
+    elif m["guide_words"] > LIMITS["guide_words_max"]:
+        p.append(("!", f"guía densa ({m['guide_words']} palabras)"))
+
+    if m["practice_words"] > LIMITS["practice_words_max"]:
+        p.append(("!", f"práctica larga ({m['practice_words']} palabras): "
+                       "probablemente hay ejercicios de más"))
+
+    if m.get("explanation_words", 0) > LIMITS["explanation_words_max"]:
+        p.append(("!", f"explicación densa ({m['explanation_words']} palabras): "
+                       "trocea en subsecciones o divide la clase"))
+
+    if m.get("vocab_rows", 0) > LIMITS["vocab_hard"]:
+        p.append(("!!", f"{m['vocab_rows']} palabras nuevas: excede la memoria de trabajo; "
+                        "deja 10–12 activas y mueve el resto a reference/"))
+    elif m.get("vocab_rows", 0) > LIMITS["vocab_max"]:
+        p.append(("!", f"{m['vocab_rows']} palabras nuevas: roza el límite de una sesión"))
+
+    if m.get("examples", 0) > LIMITS["examples_max"]:
+        p.append(("!", f"{m['examples']} ejemplos: más de 12 diluye la atención"))
+
+    if not m.get("contrast_es"):
+        p.append(("!!", "la explicación no tiene contraste con el español"))
+
+    if m.get("bold_terms", 0) and m.get("explanation_words", 1):
+        density = m["explanation_words"] / max(1, m["bold_terms"])
+        if density < LIMITS["bold_density_min_words"]:
+            p.append(("!", f"{m['bold_terms']} términos en negrita: "
+                           "demasiados conceptos destacados compiten por la atención"))
+
+    if m.get("guide_sentences") and m["guide_sentences"] > LIMITS["sentence_words_max"]:
+        p.append(("!", f"frases de {m['guide_sentences']} palabras de media: "
+                       "difíciles de procesar; divide"))
+
+    if m.get("guide_words") and m.get("practice_words"):
+        ratio = m["practice_words"] / m["guide_words"]
+        if ratio < LIMITS["practice_theory_ratio"]:
+            p.append(("!", f"práctica/teoría = {ratio:.2f}: hay teoría sin suficiente "
+                           "recuperación activa"))
+
+    positions = m.get("answer_positions") or []
+    if positions:
+        from collections import Counter
+        common = Counter(positions).most_common(1)[0]
+        if common[1] > LIMITS["max_same_answer"]:
+            p.append(("!", f"la respuesta correcta cae {common[1]}/8 veces en "
+                           f"'{common[0]}': el patrón delata la respuesta"))
+
+    if m.get("option_len_ratio", 1) > 3:
+        p.append(("!", f"opciones de longitud desigual ({m['option_len_ratio']}x): "
+                       "la más larga suele ser la correcta"))
+
+    for k in ("items_a", "items_b", "items_c"):
+        if m.get(k) and abs(m[k] - 5) > 0:
+            p.append(("!", f"{k} = {m[k]} ítems (esperado 5)"))
+
+    return p
+
+
+def verdict(problems):
+    if any(s == "!!" for s, _ in problems):
+        return "bloqueante"
+    if problems:
+        return "revisar"
+    return "ok"
 
 
 def main():
@@ -101,6 +269,8 @@ def main():
     level_filter = args[args.index("--level") + 1] if "--level" in args else None
     batch_filter = args[args.index("--batch") + 1] if "--batch" in args else None
     only_errors = "--errors" in args
+    only_pedagogy = "--pedagogy" in args
+    show_metrics = "--metrics" in args
 
     todo = list(classes())
     if level_filter:
@@ -112,28 +282,44 @@ def main():
         keys = {(b["course"]["dir"], c["slug"]) for c in b["classes"]}
         todo = [t for t in todo if (t[1]["dir"], t[2]["slug"]) in keys]
 
-    total = ok = 0
-    bad = []
+    rows = []
     for level, course, c in todo:
         base = os.path.join(ROOT, level["dir"], course["dir"], c["dir"])
-        problems, lines = check(base)
-        total += 1
-        if problems:
-            bad.append((level["dir"], course["dir"], c["dir"], problems, lines))
-        else:
-            ok += 1
+        m = metrics(base)
+        problems = structural(m) if only_pedagogy else structural(m) + pedagogical(m)
+        rows.append((f"{level['dir']}/{course['dir']}/{c['dir']}", m, problems))
 
-    print(f"clases: {total} · completas: {ok} · con problemas: {len(bad)}")
+    ok = sum(1 for _, _, p in rows if not p)
+    blockers = sum(1 for _, _, p in rows if any(s == "!!" for s, _ in p))
+    warnings = sum(1 for _, _, p in rows if p and not any(s == "!!" for s, _ in p))
+
+    print(f"clases: {len(rows)} · ok: {ok} · con avisos: {warnings} · bloqueantes: {blockers}")
+
+    if show_metrics:
+        print("clase,guia_palabras,explicacion_palabras,leccion_palabras,"
+              "practica_palabras,vocabulario,ejemplos,mcq,ratio_practica")
+        for name, m, _ in rows:
+            ratio = (m["practice_words"] / m["guide_words"]) if m.get("guide_words") else 0
+            print(f"{name},{m['guide_words']},{m.get('explanation_words', 0)},"
+                  f"{m['lesson_words']},{m['practice_words']},{m.get('vocab_rows', 0)},"
+                  f"{m.get('examples', 0)},{m.get('mcq', 0)},{ratio:.2f}")
+        return
+
     if only_errors:
-        for lvl, crs, slug, problems, lines in bad:
-            print(f"\n{lvl}/{crs}/{slug} (guía {lines} líneas)")
-            for p in problems:
-                print(f"  - {p}")
-    elif bad:
+        for name, m, problems in rows:
+            if not problems:
+                continue
+            print(f"\n{name} — {verdict(problems)}")
+            print(f"  guía {m['guide_words']}w · lección {m['lesson_words']}w · "
+                  f"práctica {m['practice_words']}w · vocab {m.get('vocab_rows', 0)} · "
+                  f"ejemplos {m.get('examples', 0)}")
+            for sev, text in problems:
+                print(f"  {sev} {text}")
+    elif not only_pedagogy:
         from collections import Counter
-        counter = Counter(p.split(" (")[0] for *_, problems, _ in bad for p in problems)
-        for k, v in counter.most_common():
-            print(f"  {v:4d}  {k}")
+        counter = Counter(text.split(" (")[0] for _, _, p in rows for _, text in p)
+        for text, n in counter.most_common(15):
+            print(f"  {n:4d}  {text}")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # Guía de inglés · A1 a C1
 
 Un temario para aprender inglés desde las bases, con contenido real para
-estudiar en cada clase: explicación, ejemplos, errores típicos, práctica con
-respuestas y preguntas para tu tutor IA.
+estudiar en cada clase: lección interactiva, guía de referencia, práctica con
+respuestas y espacio para tus notas.
 
 ## Empieza aquí
 
@@ -11,16 +11,20 @@ respuestas y preguntas para tu tutor IA.
 - [GLOSSARY.md](GLOSSARY.md) — glosario de términos gramaticales.
 - [RESOURCES.md](RESOURCES.md) — fuentes de confianza y comunidades.
 - [reference/](reference/README.md) — hojas de referencia para imprimir.
-- [lessons/](lessons/README.md) — lecciones interactivas en HTML.
+- [learning-records/](learning-records/) — lo que ya sabes y lo que aprendiste.
 
-## Estructura
+## Estructura de una clase
 
 ```
 01-a1-basico/
 └── 01-fundamentos/
     ├── README.md                 índice del curso
-    └── el-alfabeto-y-deletrear/
-        └── README.md             la clase completa
+    └── 01-el-alfabeto-y-deletrear/
+        ├── README.md             índice y ruta de estudio de la clase
+        ├── lesson.html           lección interactiva con quiz
+        ├── guide.md              referencia: reglas, ejemplos, vocabulario
+        ├── practice.md           ejercicios, autoevaluación, producción
+        └── notes.md              tus apuntes y errores
 ```
 
 ## Mapa de progreso
@@ -40,14 +44,13 @@ respuestas y preguntas para tu tutor IA.
 
 1. Lee `PLAN.md` y elige tu punto de partida. Si vuelves después de un tiempo,
    empieza por el repaso del nivel anterior.
-2. En cada clase: lee el objetivo, intenta el diagnóstico **antes** de la
-   explicación, y escribe tus respuestas en un archivo aparte.
-3. Haz la práctica y la autoevaluación sin mirar las respuestas.
-4. Cierra con la tarea de producción y las preguntas para tu tutor IA.
-5. Marca la clase como completada solo cuando puedas explicarla sin mirar.
+2. En cada clase: abre `lesson.html`, haz el quiz, lee `guide.md` y completa
+   `practice.md` sin mirar las respuestas.
+3. Anota en `notes.md` lo que te costó y las dudas para tu tutor IA.
+4. Marca la clase como completada solo cuando puedas explicarla sin mirar.
 
 ## Estado del temario
 
-Cada clase indica su estado en el encabezado: `pendiente`, `en progreso` o
-`completada`. Los índices de curso y nivel se regeneran con
-`python3 tools/build.py --indexes`.
+Cada clase indica su estado: `pendiente`, `escrita` (contenido listo) o
+`completada` (estudiada). Los índices se regeneran con
+`python3 tools/build.py`.

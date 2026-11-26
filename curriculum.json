@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "levels": [
   {
    "dir": "01-a1-basico",
@@ -14,62 +14,74 @@
       {
        "slug": "el-alfabeto-y-deletrear",
        "title": "El alfabeto inglés y cómo deletrear tu nombre",
-       "focus": "nombrar cada letra, deletrear nombres, correos y teléfonos en voz alta"
+       "focus": "nombrar cada letra, deletrear nombres, correos y teléfonos en voz alta",
+       "dir": "01-el-alfabeto-y-deletrear"
       },
       {
        "slug": "numeros-edad-telefono-precios",
        "title": "Números, edad, teléfonos y precios",
-       "focus": "decir y entender números del 0 al 1000 en edad, teléfono, direcciones y precios"
+       "focus": "decir y entender números del 0 al 1000 en edad, teléfono, direcciones y precios",
+       "dir": "02-numeros-edad-telefono-precios"
       },
       {
        "slug": "verbo-to-be-afirmativo",
        "title": "El verbo to be: afirmativo y contracciones",
-       "focus": "usar am/is/are con pronombres sujeto y contracciones en frases propias"
+       "focus": "usar am/is/are con pronombres sujeto y contracciones en frases propias",
+       "dir": "03-verbo-to-be-afirmativo"
       },
       {
        "slug": "verbo-to-be-negativo-preguntas",
        "title": "To be en negativo, preguntas y respuestas cortas",
-       "focus": "negar, preguntar y responder corto con to be sin dudar"
+       "focus": "negar, preguntar y responder corto con to be sin dudar",
+       "dir": "04-verbo-to-be-negativo-preguntas"
       },
       {
        "slug": "articulos-a-an-the",
        "title": "A, an y the: los artículos en inglés",
-       "focus": "elegir a/an/the según sonido y contexto, y notar dónde el español no usa artículo"
+       "focus": "elegir a/an/the según sonido y contexto, y notar dónde el español no usa artículo",
+       "dir": "05-articulos-a-an-the"
       },
       {
        "slug": "paises-nacionalidades-origen",
        "title": "Países, nacionalidades y de dónde eres",
-       "focus": "hablar de origen, nacionalidad e idiomas con to be"
+       "focus": "hablar de origen, nacionalidad e idiomas con to be",
+       "dir": "06-paises-nacionalidades-origen"
       },
       {
        "slug": "posesivos-my-your-his-her",
        "title": "Posesivos: my, your, his, her, its, our, their",
-       "focus": "atribuir objetos y personas a su dueño sin confundir his/her"
+       "focus": "atribuir objetos y personas a su dueño sin confundir his/her",
+       "dir": "07-posesivos-my-your-his-her"
       },
       {
        "slug": "this-that-these-those",
        "title": "This, that, these, those: señalar y presentar",
-       "focus": "señalar objetos cercanos y lejanos en singular y plural"
+       "focus": "señalar objetos cercanos y lejanos en singular y plural",
+       "dir": "08-this-that-these-those"
       },
       {
        "slug": "preguntas-personas-who-what",
        "title": "Preguntas sobre personas: who, what, where",
-       "focus": "preguntar y responder por identidad, ocupación y ubicación"
+       "focus": "preguntar y responder por identidad, ocupación y ubicación",
+       "dir": "09-preguntas-personas-who-what"
       },
       {
        "slug": "dias-meses-estaciones",
        "title": "Días, meses, estaciones y fechas",
-       "focus": "decir la fecha completa y situar eventos en el calendario"
+       "focus": "decir la fecha completa y situar eventos en el calendario",
+       "dir": "10-dias-meses-estaciones"
       },
       {
        "slug": "la-hora",
        "title": "La hora: o'clock, half past y quarter",
-       "focus": "decir y entender la hora en formato analógico y digital"
+       "focus": "decir y entender la hora en formato analógico y digital",
+       "dir": "11-la-hora"
       },
       {
        "slug": "repaso-presentarte",
        "title": "Repaso: preséntate en 90 segundos",
-       "focus": "integrar alfabeto, números, to be, artículos y posesivos en una presentación oral"
+       "focus": "integrar alfabeto, números, to be, artículos y posesivos en una presentación oral",
+       "dir": "12-repaso-presentarte"
       }
      ]
     },
@@ -81,47 +93,56 @@
       {
        "slug": "presente-simple-forma-usos",
        "title": "Presente simple: forma y usos",
-       "focus": "reconocer cuándo se usa el presente simple y conjugarlo con I/you/we/they"
+       "focus": "reconocer cuándo se usa el presente simple y conjugarlo con I/you/we/they",
+       "dir": "01-presente-simple-forma-usos"
       },
       {
        "slug": "tercera-persona-s-es-ies",
        "title": "Tercera persona: -s, -es, -ies y excepciones",
-       "focus": "conjugar he/she/it sin olvidar la -s ni equivocar la terminación"
+       "focus": "conjugar he/she/it sin olvidar la -s ni equivocar la terminación",
+       "dir": "02-tercera-persona-s-es-ies"
       },
       {
        "slug": "negativas-dont-doesnt",
        "title": "Negativas con don't y doesn't",
-       "focus": "negar rutinas y hábitos con el auxiliar correcto"
+       "focus": "negar rutinas y hábitos con el auxiliar correcto",
+       "dir": "03-negativas-dont-doesnt"
       },
       {
        "slug": "preguntas-do-does",
        "title": "Preguntas de sí/no con do y does",
-       "focus": "preguntar y responder corto sobre rutinas"
+       "focus": "preguntar y responder corto sobre rutinas",
+       "dir": "04-preguntas-do-does"
       },
       {
        "slug": "wh-questions-presente-simple",
        "title": "Wh-questions: what, where, when, who, why, how often",
-       "focus": "formar preguntas abiertas y ordenar bien el auxiliar y el sujeto"
+       "focus": "formar preguntas abiertas y ordenar bien el auxiliar y el sujeto",
+       "dir": "05-wh-questions-presente-simple"
       },
       {
        "slug": "adverbios-de-frecuencia",
        "title": "Adverbios de frecuencia y su posición",
-       "focus": "colocar always, usually, sometimes, never en el lugar correcto"
+       "focus": "colocar always, usually, sometimes, never en el lugar correcto",
+       "dir": "06-adverbios-de-frecuencia"
       },
       {
        "slug": "rutinas-diarias",
        "title": "Rutinas diarias: verbos y expresiones de tiempo",
-       "focus": "describir un día completo con verbos y marcadores temporales"
+       "focus": "describir un día completo con verbos y marcadores temporales",
+       "dir": "07-rutinas-diarias"
       },
       {
        "slug": "respuestas-cortas-conversacion",
        "title": "Respuestas cortas y conversación natural",
-       "focus": "responder con auxiliares y mantener una conversación corta sobre rutinas"
+       "focus": "responder con auxiliares y mantener una conversación corta sobre rutinas",
+       "dir": "08-respuestas-cortas-conversacion"
       },
       {
        "slug": "repaso-describe-tu-rutina",
        "title": "Repaso: describe tu rutina y la de otra persona",
-       "focus": "producir un texto oral y escrito sobre dos rutinas distintas"
+       "focus": "producir un texto oral y escrito sobre dos rutinas distintas",
+       "dir": "09-repaso-describe-tu-rutina"
       }
      ]
     },
@@ -133,37 +154,44 @@
       {
        "slug": "have-has-posesion",
        "title": "Have y has: posesión y vínculos",
-       "focus": "usar have/has para posesiones, familia y características"
+       "focus": "usar have/has para posesiones, familia y características",
+       "dir": "01-have-has-posesion"
       },
       {
        "slug": "have-got",
        "title": "Have got: la variante británica",
-       "focus": "reconocer y usar have got en afirmativa, negativa y pregunta"
+       "focus": "reconocer y usar have got en afirmativa, negativa y pregunta",
+       "dir": "02-have-got"
       },
       {
        "slug": "there-is-there-are",
        "title": "There is / There are: decir qué hay",
-       "focus": "describir existencia y cantidad en un lugar"
+       "focus": "describir existencia y cantidad en un lugar",
+       "dir": "03-there-is-there-are"
       },
       {
        "slug": "can-habilidad-permiso-peticiones",
        "title": "Can: habilidad, permiso y peticiones",
-       "focus": "distinguir los tres usos de can y responder con can/can't"
+       "focus": "distinguir los tres usos de can y responder con can/can't",
+       "dir": "04-can-habilidad-permiso-peticiones"
       },
       {
        "slug": "imperativo-instrucciones",
        "title": "El imperativo: instrucciones y consejos",
-       "focus": "dar instrucciones y consejos sin sonar grosero"
+       "focus": "dar instrucciones y consejos sin sonar grosero",
+       "dir": "05-imperativo-instrucciones"
       },
       {
        "slug": "let-s-sugerencias",
        "title": "Let's: sugerencias e invitaciones",
-       "focus": "proponer planes con let's y responder aceptando o rechazando"
+       "focus": "proponer planes con let's y responder aceptando o rechazando",
+       "dir": "06-let-s-sugerencias"
       },
       {
        "slug": "conectores-and-but-or-because",
        "title": "Conectores básicos: and, but, or, because",
-       "focus": "unir ideas y dar razones con cuatro conectores"
+       "focus": "unir ideas y dar razones con cuatro conectores",
+       "dir": "07-conectores-and-but-or-because"
       }
      ]
     },
@@ -175,42 +203,50 @@
       {
        "slug": "adjetivos-basicos",
        "title": "Adjetivos básicos: tamaño, color, forma y opinión",
-       "focus": "usar un repertorio sólido de adjetivos frecuentes"
+       "focus": "usar un repertorio sólido de adjetivos frecuentes",
+       "dir": "01-adjetivos-basicos"
       },
       {
        "slug": "orden-de-adjetivos",
        "title": "El orden de los adjetivos en inglés",
-       "focus": "ordenar varios adjetivos antes de un sustantivo"
+       "focus": "ordenar varios adjetivos antes de un sustantivo",
+       "dir": "02-orden-de-adjetivos"
       },
       {
        "slug": "describir-personas-apariencia",
        "title": "Describir personas: apariencia física",
-       "focus": "describir rasgos físicos con precisión y respeto"
+       "focus": "describir rasgos físicos con precisión y respeto",
+       "dir": "03-describir-personas-apariencia"
       },
       {
        "slug": "describir-personas-personalidad",
        "title": "Describir personas: personalidad y carácter",
-       "focus": "hablar de carácter con adjetivos y ejemplos"
+       "focus": "hablar de carácter con adjetivos y ejemplos",
+       "dir": "04-describir-personas-personalidad"
       },
       {
        "slug": "describir-lugares",
        "title": "Describir lugares y espacios",
-       "focus": "describir un lugar con there is/are, adjetivos y preposiciones"
+       "focus": "describir un lugar con there is/are, adjetivos y preposiciones",
+       "dir": "05-describir-lugares"
       },
       {
        "slug": "familia-vocabulario",
        "title": "La familia: vocabulario y relaciones",
-       "focus": "nombrar relaciones familiares y explicarlas"
+       "focus": "nombrar relaciones familiares y explicarlas",
+       "dir": "06-familia-vocabulario"
       },
       {
        "slug": "apostrophe-s-posesivo",
        "title": "El posesivo 's y sus trampas",
-       "focus": "usar 's, s' y of correctamente"
+       "focus": "usar 's, s' y of correctamente",
+       "dir": "07-apostrophe-s-posesivo"
       },
       {
        "slug": "repaso-presenta-a-tu-familia",
        "title": "Repaso: presenta a tu familia",
-       "focus": "producir una descripción escrita y oral de tu familia"
+       "focus": "producir una descripción escrita y oral de tu familia",
+       "dir": "08-repaso-presenta-a-tu-familia"
       }
      ]
     },
@@ -222,37 +258,44 @@
       {
        "slug": "like-love-hate-ing",
        "title": "Like, love, hate + -ing",
-       "focus": "expresar gustos con la estructura correcta y matices de intensidad"
+       "focus": "expresar gustos con la estructura correcta y matices de intensidad",
+       "dir": "01-like-love-hate-ing"
       },
       {
        "slug": "want-vs-would-like",
        "title": "Want vs would like: deseo y cortesía",
-       "focus": "elegir entre want y would like según registro"
+       "focus": "elegir entre want y would like según registro",
+       "dir": "02-want-vs-would-like"
       },
       {
        "slug": "present-continuous-forma",
        "title": "Presente continuo: forma y usos",
-       "focus": "describir acciones en curso con be + -ing"
+       "focus": "describir acciones en curso con be + -ing",
+       "dir": "03-present-continuous-forma"
       },
       {
        "slug": "present-continuous-preguntas",
        "title": "Presente continuo: preguntas y respuestas",
-       "focus": "preguntar qué está pasando y responder con precisión"
+       "focus": "preguntar qué está pasando y responder con precisión",
+       "dir": "04-present-continuous-preguntas"
       },
       {
        "slug": "presente-simple-vs-continuo",
        "title": "Presente simple vs presente continuo",
-       "focus": "elegir el tiempo correcto según hábito o momento"
+       "focus": "elegir el tiempo correcto según hábito o momento",
+       "dir": "05-presente-simple-vs-continuo"
       },
       {
        "slug": "pronombres-de-objeto",
        "title": "Pronombres de objeto: me, you, him, her, it, us, them",
-       "focus": "sustituir objetos sin repetir sustantivos"
+       "focus": "sustituir objetos sin repetir sustantivos",
+       "dir": "06-pronombres-de-objeto"
       },
       {
        "slug": "hobbies-y-tiempo-libre",
        "title": "Hobbies y tiempo libre",
-       "focus": "hablar de aficiones con vocabulario y estructuras propias"
+       "focus": "hablar de aficiones con vocabulario y estructuras propias",
+       "dir": "07-hobbies-y-tiempo-libre"
       }
      ]
     },
@@ -264,72 +307,86 @@
       {
        "slug": "aeropuerto-vocabulario",
        "title": "Aeropuerto: vocabulario esencial",
-       "focus": "entender y usar el vocabulario de un aeropuerto"
+       "focus": "entender y usar el vocabulario de un aeropuerto",
+       "dir": "01-aeropuerto-vocabulario"
       },
       {
        "slug": "check-in-embarque",
        "title": "Check-in, seguridad y embarque",
-       "focus": "seguir y dar instrucciones en el aeropuerto"
+       "focus": "seguir y dar instrucciones en el aeropuerto",
+       "dir": "02-check-in-embarque"
       },
       {
        "slug": "inmigracion-aduanas",
        "title": "Inmigración y aduanas: preguntas frecuentes",
-       "focus": "responder con seguridad a un oficial de inmigración"
+       "focus": "responder con seguridad a un oficial de inmigración",
+       "dir": "03-inmigracion-aduanas"
       },
       {
        "slug": "hotel-check-in",
        "title": "Hotel: reservar y hacer check-in",
-       "focus": "reservar, confirmar y resolver el check-in"
+       "focus": "reservar, confirmar y resolver el check-in",
+       "dir": "04-hotel-check-in"
       },
       {
        "slug": "hotel-checkout-problemas",
        "title": "Hotel: check-out, quejas y problemas",
-       "focus": "pedir ayuda y quejarse con cortesía"
+       "focus": "pedir ayuda y quejarse con cortesía",
+       "dir": "05-hotel-checkout-problemas"
       },
       {
        "slug": "restaurante-menu",
        "title": "Restaurante: leer el menú y preguntar",
-       "focus": "entender un menú y preguntar por ingredientes y opciones"
+       "focus": "entender un menú y preguntar por ingredientes y opciones",
+       "dir": "06-restaurante-menu"
       },
       {
        "slug": "ordenar-comida",
        "title": "Restaurante: ordenar comida y bebida",
-       "focus": "pedir con fórmulas naturales y confirmar el pedido"
+       "focus": "pedir con fórmulas naturales y confirmar el pedido",
+       "dir": "07-ordenar-comida"
       },
       {
        "slug": "pedir-la-cuenta-pagar",
        "title": "Restaurante: pedir la cuenta y pagar",
-       "focus": "cerrar la experiencia: cuenta, propina y pago"
+       "focus": "cerrar la experiencia: cuenta, propina y pago",
+       "dir": "08-pedir-la-cuenta-pagar"
       },
       {
        "slug": "ropa-colores-comprar",
        "title": "Ropa, colores y probadores",
-       "focus": "comprar ropa: talla, color, probar y cambiar"
+       "focus": "comprar ropa: talla, color, probar y cambiar",
+       "dir": "09-ropa-colores-comprar"
       },
       {
        "slug": "supermercado",
        "title": "Supermercado: secciones, cantidades y caja",
-       "focus": "hacer la compra y preguntar por productos"
+       "focus": "hacer la compra y preguntar por productos",
+       "dir": "10-supermercado"
       },
       {
        "slug": "salud-sintomas-medico",
        "title": "Salud: síntomas y consulta médica",
-       "focus": "describir síntomas y entender al médico"
+       "focus": "describir síntomas y entender al médico",
+       "dir": "11-salud-sintomas-medico"
       },
       {
        "slug": "farmacia-consejos",
        "title": "Farmacia: pedir algo y entender consejos",
-       "focus": "pedir medicamentos y comprender indicaciones"
+       "focus": "pedir medicamentos y comprender indicaciones",
+       "dir": "12-farmacia-consejos"
       },
       {
        "slug": "transporte-direcciones",
        "title": "Transporte y direcciones",
-       "focus": "preguntar y dar direcciones; usar bus, metro y taxi"
+       "focus": "preguntar y dar direcciones; usar bus, metro y taxi",
+       "dir": "13-transporte-direcciones"
       },
       {
        "slug": "museos-turismo-small-talk",
        "title": "Turismo, museos y small talk",
-       "focus": "disfrutar una visita y sostener charla trivial"
+       "focus": "disfrutar una visita y sostener charla trivial",
+       "dir": "14-museos-turismo-small-talk"
       }
      ]
     },
@@ -341,57 +398,68 @@
       {
        "slug": "letras-vs-sonidos-ipa",
        "title": "Letras vs sonidos: qué es el IPA",
-       "focus": "leer transcripciones básicas y entender que la ortografía engaña"
+       "focus": "leer transcripciones básicas y entender que la ortografía engaña",
+       "dir": "01-letras-vs-sonidos-ipa"
       },
       {
        "slug": "vocales-cortas-largas",
        "title": "Vocales cortas y largas",
-       "focus": "distinguir /ɪ/ /iː/, /ʊ/ /uː/, /æ/ /e/ y producirlas"
+       "focus": "distinguir /ɪ/ /iː/, /ʊ/ /uː/, /æ/ /e/ y producirlas",
+       "dir": "02-vocales-cortas-largas"
       },
       {
        "slug": "diptongos",
        "title": "Diptongos: /eɪ/ /aɪ/ /ɔɪ/ /aʊ/ /əʊ/",
-       "focus": "producir y reconocer los diptongos del inglés"
+       "focus": "producir y reconocer los diptongos del inglés",
+       "dir": "03-diptongos"
       },
       {
        "slug": "schwa-y-r",
        "title": "La schwa /ə/ y el sonido /r/",
-       "focus": "usar la schwa en sílabas átonas y pronunciar /r/ correctamente"
+       "focus": "usar la schwa en sílabas átonas y pronunciar /r/ correctamente",
+       "dir": "04-schwa-y-r"
       },
       {
        "slug": "consonantes-th",
        "title": "El sonido /θ/ y /ð/ (th)",
-       "focus": "producir th sordo y sonoro sin sustituirlo por t/d/s"
+       "focus": "producir th sordo y sonoro sin sustituirlo por t/d/s",
+       "dir": "05-consonantes-th"
       },
       {
        "slug": "v-b-w-y",
        "title": "Los sonidos /v/, /b/, /w/ y /j/",
-       "focus": "separar v de b y w de v, errores típicos del español"
+       "focus": "separar v de b y w de v, errores típicos del español",
+       "dir": "06-v-b-w-y"
       },
       {
        "slug": "sh-ch-j-s",
        "title": "Los sonidos /ʃ/, /tʃ/, /dʒ/ y /s/",
-       "focus": "distinguir sh, ch, j y s en palabras frecuentes"
+       "focus": "distinguir sh, ch, j y s en palabras frecuentes",
+       "dir": "07-sh-ch-j-s"
       },
       {
        "slug": "s-final",
        "title": "La -s final: /s/, /z/ e /ɪz/",
-       "focus": "pronunciar plurales y terceras personas con la regla correcta"
+       "focus": "pronunciar plurales y terceras personas con la regla correcta",
+       "dir": "08-s-final"
       },
       {
        "slug": "ed-final",
        "title": "La -ed final: /t/, /d/ e /ɪd/",
-       "focus": "pronunciar el pasado regular con la regla correcta"
+       "focus": "pronunciar el pasado regular con la regla correcta",
+       "dir": "09-ed-final"
       },
       {
        "slug": "contracciones",
        "title": "Contracciones: I'm, don't, we'll, they've",
-       "focus": "usar contracciones naturales en habla y escritura informal"
+       "focus": "usar contracciones naturales en habla y escritura informal",
+       "dir": "10-contracciones"
       },
       {
        "slug": "acento-de-palabra-entonacion",
        "title": "Acento de palabra y entonación básica",
-       "focus": "acentuar la sílaba correcta y usar entonación de pregunta"
+       "focus": "acentuar la sílaba correcta y usar entonación de pregunta",
+       "dir": "11-acento-de-palabra-entonacion"
       }
      ]
     },
@@ -403,52 +471,62 @@
       {
        "slug": "la-oracion-simple",
        "title": "La oración simple: sujeto, verbo y complemento",
-       "focus": "escribir oraciones completas y detectar las incompletas"
+       "focus": "escribir oraciones completas y detectar las incompletas",
+       "dir": "01-la-oracion-simple"
       },
       {
        "slug": "mayusculas-puntuacion",
        "title": "Mayúsculas y puntuación básica",
-       "focus": "aplicar las reglas de mayúscula, punto, coma y apóstrofo"
+       "focus": "aplicar las reglas de mayúscula, punto, coma y apóstrofo",
+       "dir": "02-mayusculas-puntuacion"
       },
       {
        "slug": "tipos-de-oracion",
        "title": "Tipos de oración: declarativa, interrogativa, imperativa y exclamativa",
-       "focus": "escribir cada tipo con su puntuación"
+       "focus": "escribir cada tipo con su puntuación",
+       "dir": "03-tipos-de-oracion"
       },
       {
        "slug": "el-parrafo",
        "title": "El párrafo: idea principal y oraciones de apoyo",
-       "focus": "construir un párrafo con unidad y coherencia"
+       "focus": "construir un párrafo con unidad y coherencia",
+       "dir": "04-el-parrafo"
       },
       {
        "slug": "conectores-basicos",
        "title": "Conectores para escribir: añadir, contrastar y explicar",
-       "focus": "enlazar oraciones con conectores adecuados"
+       "focus": "enlazar oraciones con conectores adecuados",
+       "dir": "05-conectores-basicos"
       },
       {
        "slug": "perfil-personal",
        "title": "Escribe tu perfil personal",
-       "focus": "producir un perfil de 100 palabras bien estructurado"
+       "focus": "producir un perfil de 100 palabras bien estructurado",
+       "dir": "06-perfil-personal"
       },
       {
        "slug": "describir-rutinas",
        "title": "Describe tu rutina por escrito",
-       "focus": "escribir una rutina con marcadores temporales y adverbios"
+       "focus": "escribir una rutina con marcadores temporales y adverbios",
+       "dir": "07-describir-rutinas"
       },
       {
        "slug": "correo-informal",
        "title": "Correo informal: estructura y fórmulas",
-       "focus": "escribir un correo informal claro y natural"
+       "focus": "escribir un correo informal claro y natural",
+       "dir": "08-correo-informal"
       },
       {
        "slug": "correo-formal",
        "title": "Correo formal: estructura y fórmulas",
-       "focus": "escribir un correo formal con saludo, propósito y cierre"
+       "focus": "escribir un correo formal con saludo, propósito y cierre",
+       "dir": "09-correo-formal"
       },
       {
        "slug": "resena-simple",
        "title": "Escribe una reseña simple",
-       "focus": "opinar por escrito sobre una película o producto con argumentos"
+       "focus": "opinar por escrito sobre una película o producto con argumentos",
+       "dir": "10-resena-simple"
       }
      ]
     },
@@ -460,52 +538,62 @@
       {
        "slug": "partes-de-la-oracion",
        "title": "Las partes de la oración en inglés",
-       "focus": "identificar sustantivo, verbo, adjetivo, adverbio y preposición"
+       "focus": "identificar sustantivo, verbo, adjetivo, adverbio y preposición",
+       "dir": "01-partes-de-la-oracion"
       },
       {
        "slug": "sustantivos-plurales",
        "title": "Sustantivos y plurales regulares e irregulares",
-       "focus": "formar plurales correctamente, incluidos los irregulares frecuentes"
+       "focus": "formar plurales correctamente, incluidos los irregulares frecuentes",
+       "dir": "02-sustantivos-plurales"
       },
       {
        "slug": "contables-incontables",
        "title": "Contables e incontables",
-       "focus": "clasificar sustantivos y elegir cuantificadores"
+       "focus": "clasificar sustantivos y elegir cuantificadores",
+       "dir": "03-contables-incontables"
       },
       {
        "slug": "cuantificadores-some-any-much-many",
        "title": "Some, any, much, many y a lot of",
-       "focus": "cuantificar en afirmativa, negativa y pregunta"
+       "focus": "cuantificar en afirmativa, negativa y pregunta",
+       "dir": "04-cuantificadores-some-any-much-many"
       },
       {
        "slug": "pronombres-sujeto-objeto",
        "title": "Pronombres sujeto y objeto",
-       "focus": "elegir el pronombre correcto según su función"
+       "focus": "elegir el pronombre correcto según su función",
+       "dir": "05-pronombres-sujeto-objeto"
       },
       {
        "slug": "pronombres-indefinidos",
        "title": "Pronombres indefinidos: somebody, anything, nowhere",
-       "focus": "hablar de personas, cosas y lugares sin especificar"
+       "focus": "hablar de personas, cosas y lugares sin especificar",
+       "dir": "06-pronombres-indefinidos"
       },
       {
        "slug": "verbos-regulares-irregulares",
        "title": "Verbos regulares e irregulares: las 40 formas que necesitas",
-       "focus": "reconocer y producir los irregulares más frecuentes"
+       "focus": "reconocer y producir los irregulares más frecuentes",
+       "dir": "07-verbos-regulares-irregulares"
       },
       {
        "slug": "adverbios-modo-lugar-tiempo",
        "title": "Adverbios de modo, lugar y tiempo",
-       "focus": "formar adverbios y ordenarlos en la oración"
+       "focus": "formar adverbios y ordenarlos en la oración",
+       "dir": "08-adverbios-modo-lugar-tiempo"
       },
       {
        "slug": "preposiciones-tiempo-lugar",
        "title": "Preposiciones de tiempo y lugar: in, on, at",
-       "focus": "elegir in/on/at sin traducir del español"
+       "focus": "elegir in/on/at sin traducir del español",
+       "dir": "09-preposiciones-tiempo-lugar"
       },
       {
        "slug": "preposiciones-movimiento",
        "title": "Preposiciones de movimiento: to, into, through, across",
-       "focus": "describir desplazamientos con la preposición correcta"
+       "focus": "describir desplazamientos con la preposición correcta",
+       "dir": "10-preposiciones-movimiento"
       }
      ]
     },
@@ -517,32 +605,38 @@
       {
        "slug": "casa-muebles",
        "title": "La casa y los muebles",
-       "focus": "nombrar partes de la casa y objetos cotidianos"
+       "focus": "nombrar partes de la casa y objetos cotidianos",
+       "dir": "01-casa-muebles"
       },
       {
        "slug": "tareas-del-hogar",
        "title": "Tareas del hogar y frecuencia",
-       "focus": "hablar de chores y con qué frecuencia los haces"
+       "focus": "hablar de chores y con qué frecuencia los haces",
+       "dir": "02-tareas-del-hogar"
       },
       {
        "slug": "have-to-obligaciones",
        "title": "Have to: obligaciones y normas",
-       "focus": "expresar obligaciones propias y de otros"
+       "focus": "expresar obligaciones propias y de otros",
+       "dir": "03-have-to-obligaciones"
       },
       {
        "slug": "rutina-fin-de-semana",
        "title": "Rutina de fin de semana",
-       "focus": "contrastar semana y fin de semana con tiempos y adverbios"
+       "focus": "contrastar semana y fin de semana con tiempos y adverbios",
+       "dir": "04-rutina-fin-de-semana"
       },
       {
        "slug": "compras-cotidianas",
        "title": "Compras cotidianas: panadería, mercado y precios",
-       "focus": "resolver compras pequeñas del día a día"
+       "focus": "resolver compras pequeñas del día a día",
+       "dir": "05-compras-cotidianas"
       },
       {
        "slug": "repaso-vida-diaria",
        "title": "Repaso: un día en tu vida",
-       "focus": "integrar casa, tareas, obligaciones y rutinas en un texto"
+       "focus": "integrar casa, tareas, obligaciones y rutinas en un texto",
+       "dir": "06-repaso-vida-diaria"
       }
      ]
     }
@@ -561,47 +655,56 @@
       {
        "slug": "past-simple-regular",
        "title": "Past simple regular: forma y pronunciación",
-       "focus": "formar y pronunciar el pasado regular con seguridad"
+       "focus": "formar y pronunciar el pasado regular con seguridad",
+       "dir": "01-past-simple-regular"
       },
       {
        "slug": "past-simple-irregular",
        "title": "Past simple irregular: los verbos que más usarás",
-       "focus": "producir los irregulares frecuentes sin dudar"
+       "focus": "producir los irregulares frecuentes sin dudar",
+       "dir": "02-past-simple-irregular"
       },
       {
        "slug": "past-simple-negativo-preguntas",
        "title": "Pasado en negativo y preguntas con did",
-       "focus": "negar y preguntar en pasado sin repetir el pasado"
+       "focus": "negar y preguntar en pasado sin repetir el pasado",
+       "dir": "03-past-simple-negativo-preguntas"
       },
       {
        "slug": "past-continuous",
        "title": "Past continuous: acciones en desarrollo",
-       "focus": "describir acciones en curso en el pasado"
+       "focus": "describir acciones en curso en el pasado",
+       "dir": "04-past-continuous"
       },
       {
        "slug": "past-simple-vs-continuous",
        "title": "Past simple vs past continuous",
-       "focus": "combinar fondo y acción con when y while"
+       "focus": "combinar fondo y acción con when y while",
+       "dir": "05-past-simple-vs-continuous"
       },
       {
        "slug": "was-were",
        "title": "Was y were: el pasado de to be",
-       "focus": "describir estados y situaciones pasadas"
+       "focus": "describir estados y situaciones pasadas",
+       "dir": "06-was-were"
       },
       {
        "slug": "expresiones-de-tiempo-pasado",
        "title": "Expresiones de tiempo pasado: ago, last, yesterday",
-       "focus": "situar acciones en el pasado con marcadores precisos"
+       "focus": "situar acciones en el pasado con marcadores precisos",
+       "dir": "07-expresiones-de-tiempo-pasado"
       },
       {
        "slug": "contar-anecdotas",
        "title": "Contar una anécdota en pasado",
-       "focus": "narrar una historia corta con orden y coherencia"
+       "focus": "narrar una historia corta con orden y coherencia",
+       "dir": "08-contar-anecdotas"
       },
       {
        "slug": "repaso-pasado",
        "title": "Repaso: cuenta un viaje o un día memorable",
-       "focus": "producir una narración pasada de 150 palabras"
+       "focus": "producir una narración pasada de 150 palabras",
+       "dir": "09-repaso-pasado"
       }
      ]
     },
@@ -613,47 +716,56 @@
       {
        "slug": "will-decisiones",
        "title": "Will: decisiones espontáneas y promesas",
-       "focus": "usar will para decidir en el momento y prometer"
+       "focus": "usar will para decidir en el momento y prometer",
+       "dir": "01-will-decisiones"
       },
       {
        "slug": "going-to-planes",
        "title": "Going to: planes e intenciones",
-       "focus": "expresar planes ya decididos e intenciones"
+       "focus": "expresar planes ya decididos e intenciones",
+       "dir": "02-going-to-planes"
       },
       {
        "slug": "presente-continuo-futuro",
        "title": "Presente continuo para citas y arreglos",
-       "focus": "hablar de compromisos en agenda"
+       "focus": "hablar de compromisos en agenda",
+       "dir": "03-presente-continuo-futuro"
       },
       {
        "slug": "will-vs-going-to",
        "title": "Will vs going to: la diferencia que importa",
-       "focus": "elegir el futuro correcto según evidencia y plan"
+       "focus": "elegir el futuro correcto según evidencia y plan",
+       "dir": "04-will-vs-going-to"
       },
       {
        "slug": "predicciones",
        "title": "Predicciones: will, going to y might",
-       "focus": "hacer predicciones con distintos grados de certeza"
+       "focus": "hacer predicciones con distintos grados de certeza",
+       "dir": "05-predicciones"
       },
       {
        "slug": "clausulas-de-tiempo-futuro",
        "title": "When, if y as soon as con futuro",
-       "focus": "usar presente tras when/if sin poner will"
+       "focus": "usar presente tras when/if sin poner will",
+       "dir": "06-clausulas-de-tiempo-futuro"
       },
       {
        "slug": "invitaciones-y-respuestas",
        "title": "Invitar, aceptar y rechazar planes",
-       "focus": "gestionar invitaciones con cortesía"
+       "focus": "gestionar invitaciones con cortesía",
+       "dir": "07-invitaciones-y-respuestas"
       },
       {
        "slug": "futuro-en-conversacion",
        "title": "Hablar del futuro en conversación",
-       "focus": "sostener una conversación sobre planes próximos"
+       "focus": "sostener una conversación sobre planes próximos",
+       "dir": "08-futuro-en-conversacion"
       },
       {
        "slug": "repaso-futuro",
        "title": "Repaso: tus planes para el próximo año",
-       "focus": "producir un texto oral y escrito sobre planes futuros"
+       "focus": "producir un texto oral y escrito sobre planes futuros",
+       "dir": "09-repaso-futuro"
       }
      ]
     },
@@ -665,47 +777,56 @@
       {
        "slug": "comparativos-cortos",
        "title": "Comparativos cortos: -er y cambios ortográficos",
-       "focus": "formar comparativos de adjetivos cortos"
+       "focus": "formar comparativos de adjetivos cortos",
+       "dir": "01-comparativos-cortos"
       },
       {
        "slug": "comparativos-largos",
        "title": "Comparativos largos: more y less",
-       "focus": "comparar con adjetivos de dos o más sílabas"
+       "focus": "comparar con adjetivos de dos o más sílabas",
+       "dir": "02-comparativos-largos"
       },
       {
        "slug": "superlativos",
        "title": "Superlativos: the -est y the most",
-       "focus": "expresar el grado máximo con la forma correcta"
+       "focus": "expresar el grado máximo con la forma correcta",
+       "dir": "03-superlativos"
       },
       {
        "slug": "as-as-igualdad",
        "title": "Comparar igualdad: as ... as y not as ... as",
-       "focus": "comparar en términos de igualdad y desigualdad"
+       "focus": "comparar en términos de igualdad y desigualdad",
+       "dir": "04-as-as-igualdad"
       },
       {
        "slug": "adverbios-ly",
        "title": "Adverbios en -ly: formación y excepciones",
-       "focus": "formar adverbios de modo y reconocer irregulares"
+       "focus": "formar adverbios de modo y reconocer irregulares",
+       "dir": "05-adverbios-ly"
       },
       {
        "slug": "adjetivo-vs-adverbio",
        "title": "Adjetivo vs adverbio: good/well, fast/fast",
-       "focus": "elegir adjetivo o adverbio según lo que modifica"
+       "focus": "elegir adjetivo o adverbio según lo que modifica",
+       "dir": "06-adjetivo-vs-adverbio"
       },
       {
        "slug": "too-enough",
        "title": "Too y enough: exceso y suficiencia",
-       "focus": "expresar exceso y suficiencia con la estructura correcta"
+       "focus": "expresar exceso y suficiencia con la estructura correcta",
+       "dir": "07-too-enough"
       },
       {
        "slug": "comparar-personas-cosas",
        "title": "Comparar personas, lugares y cosas",
-       "focus": "producir comparaciones naturales en contexto"
+       "focus": "producir comparaciones naturales en contexto",
+       "dir": "08-comparar-personas-cosas"
       },
       {
        "slug": "repaso-comparaciones",
        "title": "Repaso: compara dos ciudades, dos trabajos o dos personas",
-       "focus": "escribir y defender una comparación de 150 palabras"
+       "focus": "escribir y defender una comparación de 150 palabras",
+       "dir": "09-repaso-comparaciones"
       }
      ]
     },
@@ -717,42 +838,50 @@
       {
        "slug": "contables-incontables-repaso",
        "title": "Contables e incontables: repaso y trampas",
-       "focus": "clasificar sustantivos y detectar los que cambian de sentido"
+       "focus": "clasificar sustantivos y detectar los que cambian de sentido",
+       "dir": "01-contables-incontables-repaso"
       },
       {
        "slug": "some-any",
        "title": "Some y any: afirmativa, negativa y pregunta",
-       "focus": "elegir some/any según el tipo de oración"
+       "focus": "elegir some/any según el tipo de oración",
+       "dir": "02-some-any"
       },
       {
        "slug": "much-many-a-lot-of",
        "title": "Much, many y a lot of",
-       "focus": "cuantificar en distintos registros y oraciones"
+       "focus": "cuantificar en distintos registros y oraciones",
+       "dir": "03-much-many-a-lot-of"
       },
       {
        "slug": "a-few-a-little",
        "title": "A few, few, a little, little",
-       "focus": "distinguir cantidad positiva de insuficiencia"
+       "focus": "distinguir cantidad positiva de insuficiencia",
+       "dir": "04-a-few-a-little"
       },
       {
        "slug": "how-much-how-many",
        "title": "How much y how many",
-       "focus": "preguntar por cantidad y responder con exactitud"
+       "focus": "preguntar por cantidad y responder con exactitud",
+       "dir": "05-how-much-how-many"
       },
       {
        "slug": "cuantificadores-con-of",
        "title": "Cuantificadores con of: most of, none of, both of",
-       "focus": "cuantificar grupos con determinantes"
+       "focus": "cuantificar grupos con determinantes",
+       "dir": "06-cuantificadores-con-of"
       },
       {
        "slug": "enough-too-cantidad",
        "title": "Enough, too much y too many",
-       "focus": "expresar exceso y suficiencia con sustantivos"
+       "focus": "expresar exceso y suficiencia con sustantivos",
+       "dir": "07-enough-too-cantidad"
       },
       {
        "slug": "repaso-cantidad",
        "title": "Repaso: describe tu consumo y tu tiempo",
-       "focus": "producir un texto con cuantificadores variados"
+       "focus": "producir un texto con cuantificadores variados",
+       "dir": "08-repaso-cantidad"
       }
      ]
     },
@@ -764,47 +893,56 @@
       {
        "slug": "can-could-peticiones",
        "title": "Can y could: peticiones y permiso",
-       "focus": "pedir cosas con el grado de cortesía adecuado"
+       "focus": "pedir cosas con el grado de cortesía adecuado",
+       "dir": "01-can-could-peticiones"
       },
       {
        "slug": "should-consejos",
        "title": "Should: consejos y recomendaciones",
-       "focus": "dar y pedir consejo con should"
+       "focus": "dar y pedir consejo con should",
+       "dir": "02-should-consejos"
       },
       {
        "slug": "must-have-to",
        "title": "Must y have to: obligación",
-       "focus": "distinguir obligación interna, externa y norma"
+       "focus": "distinguir obligación interna, externa y norma",
+       "dir": "03-must-have-to"
       },
       {
        "slug": "mustnt-dont-have-to",
        "title": "Mustn't vs don't have to",
-       "focus": "diferenciar prohibición de ausencia de obligación"
+       "focus": "diferenciar prohibición de ausencia de obligación",
+       "dir": "04-mustnt-dont-have-to"
       },
       {
        "slug": "may-might-posibilidad",
        "title": "May y might: posibilidad",
-       "focus": "expresar posibilidad con distintos grados de certeza"
+       "focus": "expresar posibilidad con distintos grados de certeza",
+       "dir": "05-may-might-posibilidad"
       },
       {
        "slug": "would-like-ofertas",
        "title": "Would like: ofertas y deseos corteses",
-       "focus": "ofrecer y pedir con cortesía"
+       "focus": "ofrecer y pedir con cortesía",
+       "dir": "06-would-like-ofertas"
       },
       {
        "slug": "shall-lets-ofertas",
        "title": "Shall, let's y why don't: sugerencias",
-       "focus": "hacer sugerencias naturales y responder"
+       "focus": "hacer sugerencias naturales y responder",
+       "dir": "07-shall-lets-ofertas"
       },
       {
        "slug": "modales-en-conversacion",
        "title": "Modales en conversación real",
-       "focus": "elegir el modal correcto en situaciones cotidianas"
+       "focus": "elegir el modal correcto en situaciones cotidianas",
+       "dir": "08-modales-en-conversacion"
       },
       {
        "slug": "repaso-modales",
        "title": "Repaso: resuelve 8 situaciones con modales",
-       "focus": "producir respuestas adecuadas a situaciones sociales"
+       "focus": "producir respuestas adecuadas a situaciones sociales",
+       "dir": "09-repaso-modales"
       }
      ]
     },
@@ -816,42 +954,50 @@
       {
        "slug": "present-perfect-forma",
        "title": "Presente perfecto: forma y participios",
-       "focus": "formar have/has + participio con verbos regulares e irregulares"
+       "focus": "formar have/has + participio con verbos regulares e irregulares",
+       "dir": "01-present-perfect-forma"
       },
       {
        "slug": "ever-never",
        "title": "Ever y never: experiencias de vida",
-       "focus": "preguntar y hablar de experiencias sin fecha"
+       "focus": "preguntar y hablar de experiencias sin fecha",
+       "dir": "02-ever-never"
       },
       {
        "slug": "just-already-yet",
        "title": "Just, already y yet",
-       "focus": "marcar acciones recientes y pendientes"
+       "focus": "marcar acciones recientes y pendientes",
+       "dir": "03-just-already-yet"
       },
       {
        "slug": "for-since",
        "title": "For y since: duración y punto de inicio",
-       "focus": "expresar duración con el marcador correcto"
+       "focus": "expresar duración con el marcador correcto",
+       "dir": "04-for-since"
       },
       {
        "slug": "present-perfect-vs-past-simple",
        "title": "Presente perfecto vs pasado simple",
-       "focus": "elegir el tiempo según si hay momento concreto"
+       "focus": "elegir el tiempo según si hay momento concreto",
+       "dir": "05-present-perfect-vs-past-simple"
       },
       {
        "slug": "experiencias-de-vida",
        "title": "Hablar de experiencias de vida",
-       "focus": "sostener una conversación sobre lo vivido"
+       "focus": "sostener una conversación sobre lo vivido",
+       "dir": "06-experiencias-de-vida"
       },
       {
        "slug": "recently-lately",
        "title": "Recently y lately",
-       "focus": "hablar de cambios y novedades recientes"
+       "focus": "hablar de cambios y novedades recientes",
+       "dir": "07-recently-lately"
       },
       {
        "slug": "repaso-present-perfect",
        "title": "Repaso: tu experiencia y tus logros",
-       "focus": "producir un texto con presente perfecto y pasado simple"
+       "focus": "producir un texto con presente perfecto y pasado simple",
+       "dir": "08-repaso-present-perfect"
       }
      ]
     },
@@ -863,42 +1009,50 @@
       {
        "slug": "gerundio-vs-infinitivo",
        "title": "Gerundio vs infinitivo: la regla general",
-       "focus": "decidir entre -ing y to según el verbo principal"
+       "focus": "decidir entre -ing y to según el verbo principal",
+       "dir": "01-gerundio-vs-infinitivo"
       },
       {
        "slug": "verbos-con-to",
        "title": "Verbos seguidos de to + infinitivo",
-       "focus": "usar decide, hope, plan, want y similares"
+       "focus": "usar decide, hope, plan, want y similares",
+       "dir": "02-verbos-con-to"
       },
       {
        "slug": "verbos-con-ing",
        "title": "Verbos seguidos de -ing",
-       "focus": "usar enjoy, avoid, finish, mind y similares"
+       "focus": "usar enjoy, avoid, finish, mind y similares",
+       "dir": "03-verbos-con-ing"
       },
       {
        "slug": "verbo-objeto-infinitivo",
        "title": "Verbo + objeto + to: ask someone to",
-       "focus": "pedir y ordenar con la estructura correcta"
+       "focus": "pedir y ordenar con la estructura correcta",
+       "dir": "04-verbo-objeto-infinitivo"
       },
       {
        "slug": "infinitivo-de-proposito",
        "title": "Infinitivo de propósito: to y in order to",
-       "focus": "explicar para qué haces algo"
+       "focus": "explicar para qué haces algo",
+       "dir": "05-infinitivo-de-proposito"
       },
       {
        "slug": "prefer-would-rather",
        "title": "Prefer y would rather",
-       "focus": "expresar preferencias entre dos opciones"
+       "focus": "expresar preferencias entre dos opciones",
+       "dir": "06-prefer-would-rather"
       },
       {
        "slug": "stop-remember-forget",
        "title": "Stop, remember y forget: cambian de sentido",
-       "focus": "detectar el cambio de significado con -ing o to"
+       "focus": "detectar el cambio de significado con -ing o to",
+       "dir": "07-stop-remember-forget"
       },
       {
        "slug": "repaso-patrones-verbales",
        "title": "Repaso: tus hábitos y tus metas",
-       "focus": "producir un texto con patrones verbales variados"
+       "focus": "producir un texto con patrones verbales variados",
+       "dir": "08-repaso-patrones-verbales"
       }
      ]
     },
@@ -910,42 +1064,50 @@
       {
        "slug": "and-but-or-so-because",
        "title": "And, but, or, so y because",
-       "focus": "unir y contrastar ideas con los conectores básicos"
+       "focus": "unir y contrastar ideas con los conectores básicos",
+       "dir": "01-and-but-or-so-because"
       },
       {
        "slug": "although-though",
        "title": "Although, though y even though",
-       "focus": "expresar concesión sin usar but de más"
+       "focus": "expresar concesión sin usar but de más",
+       "dir": "02-although-though"
       },
       {
        "slug": "however-contraste",
        "title": "However, on the other hand y while",
-       "focus": "contrastar ideas en escritura"
+       "focus": "contrastar ideas en escritura",
+       "dir": "03-however-contraste"
       },
       {
        "slug": "relative-who-which-that",
        "title": "Relativas: who, which y that",
-       "focus": "añadir información sobre personas y cosas"
+       "focus": "añadir información sobre personas y cosas",
+       "dir": "04-relative-who-which-that"
       },
       {
        "slug": "relative-where-whose",
        "title": "Relativas: where y whose",
-       "focus": "describir lugares y posesiones con relativos"
+       "focus": "describir lugares y posesiones con relativos",
+       "dir": "05-relative-where-whose"
       },
       {
        "slug": "defining-non-defining",
        "title": "Relativas especificativas y explicativas",
-       "focus": "decidir cuándo usar comas y cuándo no"
+       "focus": "decidir cuándo usar comas y cuándo no",
+       "dir": "06-defining-non-defining"
       },
       {
        "slug": "conectores-en-escritura",
        "title": "Conectores en escritura: párrafos que fluyen",
-       "focus": "enlazar oraciones y párrafos con cohesión"
+       "focus": "enlazar oraciones y párrafos con cohesión",
+       "dir": "07-conectores-en-escritura"
       },
       {
        "slug": "repaso-conectores",
        "title": "Repaso: escribe un texto con 10 conectores",
-       "focus": "producir un texto cohesionado de 180 palabras"
+       "focus": "producir un texto cohesionado de 180 palabras",
+       "dir": "08-repaso-conectores"
       }
      ]
     },
@@ -957,52 +1119,62 @@
       {
        "slug": "comida-y-cocina",
        "title": "Comida y cocina: verbos y utensilios",
-       "focus": "describir recetas y hábitos alimenticios"
+       "focus": "describir recetas y hábitos alimenticios",
+       "dir": "01-comida-y-cocina"
       },
       {
        "slug": "compras-y-online",
        "title": "Compras y compras online",
-       "focus": "gestionar pedidos, pagos y devoluciones"
+       "focus": "gestionar pedidos, pagos y devoluciones",
+       "dir": "02-compras-y-online"
       },
       {
        "slug": "viajes-y-transporte",
        "title": "Viajes y transporte",
-       "focus": "organizar un viaje de principio a fin"
+       "focus": "organizar un viaje de principio a fin",
+       "dir": "03-viajes-y-transporte"
       },
       {
        "slug": "salud-y-cuerpo",
        "title": "Salud y cuerpo",
-       "focus": "describir dolencias y hábitos saludables"
+       "focus": "describir dolencias y hábitos saludables",
+       "dir": "04-salud-y-cuerpo"
       },
       {
        "slug": "trabajo-y-estudios",
        "title": "Trabajo y estudios",
-       "focus": "hablar de tu ocupación y formación"
+       "focus": "hablar de tu ocupación y formación",
+       "dir": "05-trabajo-y-estudios"
       },
       {
        "slug": "casa-y-hogar",
        "title": "Casa y hogar",
-       "focus": "describir vivienda, barrio y convivencia"
+       "focus": "describir vivienda, barrio y convivencia",
+       "dir": "06-casa-y-hogar"
       },
       {
        "slug": "clima-y-estaciones",
        "title": "Clima y estaciones",
-       "focus": "hablar del tiempo y planear según el clima"
+       "focus": "hablar del tiempo y planear según el clima",
+       "dir": "07-clima-y-estaciones"
       },
       {
        "slug": "ropa-y-moda",
        "title": "Ropa, moda y estilos",
-       "focus": "describir estilos y comprar con criterio"
+       "focus": "describir estilos y comprar con criterio",
+       "dir": "08-ropa-y-moda"
       },
       {
        "slug": "tecnologia-y-apps",
        "title": "Tecnología, apps y redes",
-       "focus": "hablar de tu uso de tecnología"
+       "focus": "hablar de tu uso de tecnología",
+       "dir": "09-tecnologia-y-apps"
       },
       {
        "slug": "tiempo-libre-y-medios",
        "title": "Tiempo libre, series y música",
-       "focus": "recomendar y criticar contenido cultural"
+       "focus": "recomendar y criticar contenido cultural",
+       "dir": "10-tiempo-libre-y-medios"
       }
      ]
     }
@@ -1021,47 +1193,56 @@
       {
        "slug": "present-perfect-continuous",
        "title": "Present perfect continuous: forma y usos",
-       "focus": "expresar duración de acciones que continúan o acaban de terminar"
+       "focus": "expresar duración de acciones que continúan o acaban de terminar",
+       "dir": "01-present-perfect-continuous"
       },
       {
        "slug": "for-since-contraste",
        "title": "For, since y how long",
-       "focus": "preguntar y responder por duración sin errores"
+       "focus": "preguntar y responder por duración sin errores",
+       "dir": "02-for-since-contraste"
       },
       {
        "slug": "been-vs-gone",
        "title": "Been to vs gone to",
-       "focus": "distinguir experiencia de ausencia actual"
+       "focus": "distinguir experiencia de ausencia actual",
+       "dir": "03-been-vs-gone"
       },
       {
        "slug": "perfect-simple-vs-continuous",
        "title": "Perfecto simple vs continuo",
-       "focus": "elegir la forma según resultado o proceso"
+       "focus": "elegir la forma según resultado o proceso",
+       "dir": "04-perfect-simple-vs-continuous"
       },
       {
        "slug": "just-already-yet-deep",
        "title": "Just, already, yet, still y ever",
-       "focus": "colocar los marcadores en su posición natural"
+       "focus": "colocar los marcadores en su posición natural",
+       "dir": "05-just-already-yet-deep"
       },
       {
        "slug": "experiencia-vs-resultado",
        "title": "Experiencia vs resultado presente",
-       "focus": "decidir entre experiencia de vida y consecuencia actual"
+       "focus": "decidir entre experiencia de vida y consecuencia actual",
+       "dir": "06-experiencia-vs-resultado"
       },
       {
        "slug": "present-perfect-passive",
        "title": "Presente perfecto pasivo",
-       "focus": "describir resultados sin decir quién los hizo"
+       "focus": "describir resultados sin decir quién los hizo",
+       "dir": "07-present-perfect-passive"
       },
       {
        "slug": "present-perfect-en-conversacion",
        "title": "Presente perfecto en conversación",
-       "focus": "sostener una conversación con cambios de tiempo naturales"
+       "focus": "sostener una conversación con cambios de tiempo naturales",
+       "dir": "08-present-perfect-en-conversacion"
       },
       {
        "slug": "repaso-perfecto",
        "title": "Repaso: tu trayectoria en 200 palabras",
-       "focus": "producir un texto que combine perfecto y pasado"
+       "focus": "producir un texto que combine perfecto y pasado",
+       "dir": "09-repaso-perfecto"
       }
      ]
     },
@@ -1073,47 +1254,56 @@
       {
        "slug": "past-perfect",
        "title": "Past perfect: el pasado del pasado",
-       "focus": "ordenar dos acciones pasadas con claridad"
+       "focus": "ordenar dos acciones pasadas con claridad",
+       "dir": "01-past-perfect"
       },
       {
        "slug": "past-perfect-continuous",
        "title": "Past perfect continuous: duración previa",
-       "focus": "expresar acciones en curso antes de otro pasado"
+       "focus": "expresar acciones en curso antes de otro pasado",
+       "dir": "02-past-perfect-continuous"
       },
       {
        "slug": "tiempos-narrativos",
        "title": "Combinar tiempos narrativos",
-       "focus": "elegir entre simple, continuous y perfect en una historia"
+       "focus": "elegir entre simple, continuous y perfect en una historia",
+       "dir": "03-tiempos-narrativos"
       },
       {
        "slug": "conectores-narrativos",
        "title": "Conectores narrativos: then, afterwards, meanwhile",
-       "focus": "guiar al lector en el tiempo"
+       "focus": "guiar al lector en el tiempo",
+       "dir": "04-conectores-narrativos"
       },
       {
        "slug": "reported-statements",
        "title": "Estilo indirecto: afirmaciones",
-       "focus": "reportar lo dicho ajustando tiempos y pronombres"
+       "focus": "reportar lo dicho ajustando tiempos y pronombres",
+       "dir": "05-reported-statements"
       },
       {
        "slug": "reported-questions",
        "title": "Estilo indirecto: preguntas y órdenes",
-       "focus": "reportar preguntas sin invertir el orden"
+       "focus": "reportar preguntas sin invertir el orden",
+       "dir": "06-reported-questions"
       },
       {
        "slug": "reporting-verbs",
        "title": "Verbos de reporte: say, tell, warn, admit",
-       "focus": "elegir el verbo que captura la intención"
+       "focus": "elegir el verbo que captura la intención",
+       "dir": "07-reporting-verbs"
       },
       {
        "slug": "contar-una-historia",
        "title": "Contar una historia completa",
-       "focus": "narrar con inicio, nudo, desenlace y detalle"
+       "focus": "narrar con inicio, nudo, desenlace y detalle",
+       "dir": "08-contar-una-historia"
       },
       {
        "slug": "repaso-narracion",
        "title": "Repaso: escribe un relato de 250 palabras",
-       "focus": "producir una narración cohesionada en pasado"
+       "focus": "producir una narración cohesionada en pasado",
+       "dir": "09-repaso-narracion"
       }
      ]
     },
@@ -1125,47 +1315,56 @@
       {
        "slug": "zero-conditional",
        "title": "Condicional cero: verdades y rutinas",
-       "focus": "expresar condiciones siempre verdaderas"
+       "focus": "expresar condiciones siempre verdaderas",
+       "dir": "01-zero-conditional"
       },
       {
        "slug": "first-conditional",
        "title": "Primer condicional: futuro real",
-       "focus": "hablar de consecuencias futuras probables"
+       "focus": "hablar de consecuencias futuras probables",
+       "dir": "02-first-conditional"
       },
       {
        "slug": "second-conditional",
        "title": "Segundo condicional: hipótesis presente",
-       "focus": "imaginar situaciones improbables o irreales"
+       "focus": "imaginar situaciones improbables o irreales",
+       "dir": "03-second-conditional"
       },
       {
        "slug": "third-conditional",
        "title": "Tercer condicional: arrepentimiento",
-       "focus": "imaginar resultados distintos del pasado"
+       "focus": "imaginar resultados distintos del pasado",
+       "dir": "04-third-conditional"
       },
       {
        "slug": "mixed-conditionals",
        "title": "Condicionales mixtos",
-       "focus": "combinar tiempos del segundo y tercer condicional"
+       "focus": "combinar tiempos del segundo y tercer condicional",
+       "dir": "05-mixed-conditionals"
       },
       {
        "slug": "unless",
        "title": "Unless y otras negaciones condicionales",
-       "focus": "sustituir if not sin cambiar el sentido"
+       "focus": "sustituir if not sin cambiar el sentido",
+       "dir": "06-unless"
       },
       {
        "slug": "wish-if-only",
        "title": "Wish y if only",
-       "focus": "expresar deseos sobre presente, pasado y futuro"
+       "focus": "expresar deseos sobre presente, pasado y futuro",
+       "dir": "07-wish-if-only"
       },
       {
        "slug": "condicionales-en-contexto",
        "title": "Condicionales en contexto real",
-       "focus": "usar condicionales en consejos, quejas y planes"
+       "focus": "usar condicionales en consejos, quejas y planes",
+       "dir": "08-condicionales-en-contexto"
       },
       {
        "slug": "repaso-condicionales",
        "title": "Repaso: 12 situaciones hipotéticas",
-       "focus": "producir respuestas hipotéticas correctas"
+       "focus": "producir respuestas hipotéticas correctas",
+       "dir": "09-repaso-condicionales"
       }
      ]
     },
@@ -1177,42 +1376,50 @@
       {
        "slug": "pasiva-presente-pasado",
        "title": "Pasiva en presente y pasado",
-       "focus": "transformar y producir pasivas básicas"
+       "focus": "transformar y producir pasivas básicas",
+       "dir": "01-pasiva-presente-pasado"
       },
       {
        "slug": "pasiva-con-modales",
        "title": "Pasiva con modales",
-       "focus": "expresar obligación, posibilidad y permiso en pasiva"
+       "focus": "expresar obligación, posibilidad y permiso en pasiva",
+       "dir": "02-pasiva-con-modales"
       },
       {
        "slug": "pasiva-con-futuro",
        "title": "Pasiva con will y going to",
-       "focus": "hablar de acciones futuras sin agente"
+       "focus": "hablar de acciones futuras sin agente",
+       "dir": "03-pasiva-con-futuro"
       },
       {
        "slug": "pasiva-impersonal",
        "title": "Pasiva impersonal: it is said, he is believed",
-       "focus": "reportar opiniones generales"
+       "focus": "reportar opiniones generales",
+       "dir": "04-pasiva-impersonal"
       },
       {
        "slug": "have-something-done",
        "title": "Have something done: servicios",
-       "focus": "decir que alguien hace algo por ti"
+       "focus": "decir que alguien hace algo por ti",
+       "dir": "05-have-something-done"
       },
       {
        "slug": "pasiva-en-noticias",
        "title": "Pasiva en noticias y titulares",
-       "focus": "leer y escribir titulares con pasiva"
+       "focus": "leer y escribir titulares con pasiva",
+       "dir": "06-pasiva-en-noticias"
       },
       {
        "slug": "agente-by-with",
        "title": "By y with en la pasiva",
-       "focus": "decidir si nombrar el agente y cómo"
+       "focus": "decidir si nombrar el agente y cómo",
+       "dir": "07-agente-by-with"
       },
       {
        "slug": "repaso-pasiva",
        "title": "Repaso: reescribe 12 oraciones en pasiva",
-       "focus": "elegir activa o pasiva según el foco"
+       "focus": "elegir activa o pasiva según el foco",
+       "dir": "08-repaso-pasiva"
       }
      ]
     },
@@ -1224,42 +1431,50 @@
       {
        "slug": "defining-relative",
        "title": "Relativas especificativas",
-       "focus": "identificar sin comas ni ambigüedad"
+       "focus": "identificar sin comas ni ambigüedad",
+       "dir": "01-defining-relative"
       },
       {
        "slug": "non-defining-relative",
        "title": "Relativas explicativas",
-       "focus": "añadir información extra con comas"
+       "focus": "añadir información extra con comas",
+       "dir": "02-non-defining-relative"
       },
       {
        "slug": "whose-of-which",
        "title": "Whose y of which",
-       "focus": "expresar posesión y pertenencia en relativas"
+       "focus": "expresar posesión y pertenencia en relativas",
+       "dir": "03-whose-of-which"
       },
       {
        "slug": "relative-con-preposicion",
        "title": "Relativos con preposición",
-       "focus": "colocar la preposición de forma natural"
+       "focus": "colocar la preposición de forma natural",
+       "dir": "04-relative-con-preposicion"
       },
       {
        "slug": "reduced-relatives",
        "title": "Relativas reducidas con -ing y -ed",
-       "focus": "comprimir cláusulas en escritura formal"
+       "focus": "comprimir cláusulas en escritura formal",
+       "dir": "05-reduced-relatives"
       },
       {
        "slug": "participle-clauses",
        "title": "Cláusulas de participio",
-       "focus": "conectar acciones y causas sin conector"
+       "focus": "conectar acciones y causas sin conector",
+       "dir": "06-participle-clauses"
       },
       {
        "slug": "cleft-sentences",
        "title": "Cleft sentences:enfatizar con what y it",
-       "focus": "destacar la información importante"
+       "focus": "destacar la información importante",
+       "dir": "07-cleft-sentences"
       },
       {
        "slug": "repaso-relativos",
        "title": "Repaso: combina oraciones y gana fluidez",
-       "focus": "producir textos con relativos variados"
+       "focus": "producir textos con relativos variados",
+       "dir": "08-repaso-relativos"
       }
      ]
     },
@@ -1271,47 +1486,56 @@
       {
        "slug": "deduccion-must-cant",
        "title": "Deducción: must y can't",
-       "focus": "expresar certeza sobre el presente"
+       "focus": "expresar certeza sobre el presente",
+       "dir": "01-deduccion-must-cant"
       },
       {
        "slug": "deduccion-might-may-could",
        "title": "Deducción: might, may y could",
-       "focus": "expresar posibilidad sobre el presente"
+       "focus": "expresar posibilidad sobre el presente",
+       "dir": "02-deduccion-might-may-could"
       },
       {
        "slug": "should-ought-to",
        "title": "Should y ought to: consejo y expectativa",
-       "focus": "dar consejos y expresar lo esperable"
+       "focus": "dar consejos y expresar lo esperable",
+       "dir": "03-should-ought-to"
       },
       {
        "slug": "had-better",
        "title": "Had better: consejo con consecuencia",
-       "focus": "advertir con urgencia"
+       "focus": "advertir con urgencia",
+       "dir": "04-had-better"
       },
       {
        "slug": "be-able-to",
        "title": "Be able to: habilidad en todos los tiempos",
-       "focus": "expresar habilidad donde can no llega"
+       "focus": "expresar habilidad donde can no llega",
+       "dir": "05-be-able-to"
       },
       {
        "slug": "be-allowed-to",
        "title": "Be allowed to: permiso en todos los tiempos",
-       "focus": "hablar de permisos pasados y futuros"
+       "focus": "hablar de permisos pasados y futuros",
+       "dir": "06-be-allowed-to"
       },
       {
        "slug": "need-neednt",
        "title": "Need y needn't",
-       "focus": "expresar necesidad y ausencia de necesidad"
+       "focus": "expresar necesidad y ausencia de necesidad",
+       "dir": "07-need-neednt"
       },
       {
        "slug": "modal-perfects",
        "title": "Modales perfectos: should have, must have, could have",
-       "focus": "juzgar y especular sobre el pasado"
+       "focus": "juzgar y especular sobre el pasado",
+       "dir": "08-modal-perfects"
       },
       {
        "slug": "repaso-modales-avanzados",
        "title": "Repaso: interpreta 10 situaciones",
-       "focus": "elegir el modal perfecto adecuado"
+       "focus": "elegir el modal perfecto adecuado",
+       "dir": "09-repaso-modales-avanzados"
       }
      ]
     },
@@ -1323,47 +1547,56 @@
       {
        "slug": "phrasal-verbs-intro",
        "title": "Qué es un phrasal verb y cómo estudiarlo",
-       "focus": "reconocer tipos y aprender por contexto"
+       "focus": "reconocer tipos y aprender por contexto",
+       "dir": "01-phrasal-verbs-intro"
       },
       {
        "slug": "separables-inseparables",
        "title": "Separables e inseparables",
-       "focus": "colocar el objeto sin romper el verbo"
+       "focus": "colocar el objeto sin romper el verbo",
+       "dir": "02-separables-inseparables"
       },
       {
        "slug": "phrasal-verbs-cotidianos",
        "title": "Phrasal verbs del día a día",
-       "focus": "usar get up, turn on, look for y similares"
+       "focus": "usar get up, turn on, look for y similares",
+       "dir": "03-phrasal-verbs-cotidianos"
       },
       {
        "slug": "phrasal-verbs-trabajo",
        "title": "Phrasal verbs de trabajo y estudio",
-       "focus": "hablar de tareas, plazos y equipos"
+       "focus": "hablar de tareas, plazos y equipos",
+       "dir": "04-phrasal-verbs-trabajo"
       },
       {
        "slug": "phrasal-verbs-viajes",
        "title": "Phrasal verbs de viajes",
-       "focus": "resolver check-in, transporte y equipaje"
+       "focus": "resolver check-in, transporte y equipaje",
+       "dir": "05-phrasal-verbs-viajes"
       },
       {
        "slug": "phrasal-verbs-tecnologia",
        "title": "Phrasal verbs de tecnología",
-       "focus": "hablar de dispositivos, apps y redes"
+       "focus": "hablar de dispositivos, apps y redes",
+       "dir": "06-phrasal-verbs-tecnologia"
       },
       {
        "slug": "phrasal-verbs-relaciones",
        "title": "Phrasal verbs de relaciones",
-       "focus": "hablar de vínculos y conflictos"
+       "focus": "hablar de vínculos y conflictos",
+       "dir": "07-phrasal-verbs-relaciones"
       },
       {
        "slug": "three-word-phrasal-verbs",
        "title": "Phrasal verbs de tres palabras",
-       "focus": "usar put up with, look forward to y otros"
+       "focus": "usar put up with, look forward to y otros",
+       "dir": "08-three-word-phrasal-verbs"
       },
       {
        "slug": "repaso-phrasal-verbs",
        "title": "Repaso: 60 phrasal verbs en contexto",
-       "focus": "producir oraciones propias con cada grupo"
+       "focus": "producir oraciones propias con cada grupo",
+       "dir": "09-repaso-phrasal-verbs"
       }
      ]
     },
@@ -1375,42 +1608,50 @@
       {
        "slug": "prefijos-negativos",
        "title": "Prefijos negativos: un-, in-, dis-, mis-",
-       "focus": "negar adjetivos y verbos correctamente"
+       "focus": "negar adjetivos y verbos correctamente",
+       "dir": "01-prefijos-negativos"
       },
       {
        "slug": "prefijos-de-significado",
        "title": "Prefijos de significado: re-, over-, under-, pre-",
-       "focus": "matizar con prefijos productivos"
+       "focus": "matizar con prefijos productivos",
+       "dir": "02-prefijos-de-significado"
       },
       {
        "slug": "sufijos-sustantivos",
        "title": "Sufijos de sustantivo: -tion, -ment, -ness, -ity",
-       "focus": "convertir verbos y adjetivos en sustantivos"
+       "focus": "convertir verbos y adjetivos en sustantivos",
+       "dir": "03-sufijos-sustantivos"
       },
       {
        "slug": "sufijos-adjetivos",
        "title": "Sufijos de adjetivo: -ful, -less, -able, -ive",
-       "focus": "formar adjetivos y reconocer matices"
+       "focus": "formar adjetivos y reconocer matices",
+       "dir": "04-sufijos-adjetivos"
       },
       {
        "slug": "sufijos-verbos",
        "title": "Sufijos de verbo: -ize, -ify, -en",
-       "focus": "formar verbos a partir de sustantivos y adjetivos"
+       "focus": "formar verbos a partir de sustantivos y adjetivos",
+       "dir": "05-sufijos-verbos"
       },
       {
        "slug": "familias-lexicas",
        "title": "Familias léxicas: una raíz, muchas palabras",
-       "focus": "organizar vocabulario por familia"
+       "focus": "organizar vocabulario por familia",
+       "dir": "06-familias-lexicas"
       },
       {
        "slug": "palabras-compuestas",
        "title": "Palabras compuestas y adjetivos compuestos",
-       "focus": "formar y acentuar compuestos"
+       "focus": "formar y acentuar compuestos",
+       "dir": "07-palabras-compuestas"
       },
       {
        "slug": "repaso-formacion-palabras",
        "title": "Repaso: adivina palabras por sus piezas",
-       "focus": "deducir significado en textos nuevos"
+       "focus": "deducir significado en textos nuevos",
+       "dir": "08-repaso-formacion-palabras"
       }
      ]
     },
@@ -1422,47 +1663,56 @@
       {
        "slug": "ensayo-de-opinion",
        "title": "Ensayo de opinión",
-       "focus": "estructurar introducción, argumentos y conclusión"
+       "focus": "estructurar introducción, argumentos y conclusión",
+       "dir": "01-ensayo-de-opinion"
       },
       {
        "slug": "ensayo-for-and-against",
        "title": "Ensayo a favor y en contra",
-       "focus": "presentar dos posturas con equilibrio"
+       "focus": "presentar dos posturas con equilibrio",
+       "dir": "02-ensayo-for-and-against"
       },
       {
        "slug": "correo-formal-b1",
        "title": "Correo formal B1",
-       "focus": "escribir solicitudes y quejas formales"
+       "focus": "escribir solicitudes y quejas formales",
+       "dir": "03-correo-formal-b1"
       },
       {
        "slug": "correo-informal-b1",
        "title": "Correo informal B1",
-       "focus": "escribir mensajes naturales y organizados"
+       "focus": "escribir mensajes naturales y organizados",
+       "dir": "04-correo-informal-b1"
       },
       {
        "slug": "relato-corto",
        "title": "Relato corto",
-       "focus": "narrar con tiempos verbales y conectores"
+       "focus": "narrar con tiempos verbales y conectores",
+       "dir": "05-relato-corto"
       },
       {
        "slug": "resena-critica",
        "title": "Reseña crítica",
-       "focus": "opinar con criterios y ejemplos"
+       "focus": "opinar con criterios y ejemplos",
+       "dir": "06-resena-critica"
       },
       {
        "slug": "articulo-de-opinion",
        "title": "Artículo de opinión",
-       "focus": "captar atención y sostener una tesis"
+       "focus": "captar atención y sostener una tesis",
+       "dir": "07-articulo-de-opinion"
       },
       {
        "slug": "conectores-escritura-b1",
        "title": "Conectores y cohesión en escritura",
-       "focus": "enlazar ideas sin repetir"
+       "focus": "enlazar ideas sin repetir",
+       "dir": "08-conectores-escritura-b1"
       },
       {
        "slug": "repaso-escritura-b1",
        "title": "Repaso: escribe dos textos completos",
-       "focus": "producir textos de 180-220 palabras"
+       "focus": "producir textos de 180-220 palabras",
+       "dir": "09-repaso-escritura-b1"
       }
      ]
     },
@@ -1474,52 +1724,62 @@
       {
        "slug": "dar-opinion",
        "title": "Dar tu opinión con matices",
-       "focus": "expresar acuerdo, duda y desacuerdo"
+       "focus": "expresar acuerdo, duda y desacuerdo",
+       "dir": "01-dar-opinion"
       },
       {
        "slug": "acuerdo-desacuerdo",
        "title": "Acuerdo y desacuerdo",
-       "focus": "discrepar sin sonar agresivo"
+       "focus": "discrepar sin sonar agresivo",
+       "dir": "02-acuerdo-desacuerdo"
       },
       {
        "slug": "interrumpir-cortesmente",
        "title": "Interrumpir y retomar la palabra",
-       "focus": "entrar en una conversación con cortesía"
+       "focus": "entrar en una conversación con cortesía",
+       "dir": "03-interrumpir-cortesmente"
       },
       {
        "slug": "pedir-aclaracion",
        "title": "Pedir aclaración y reformular",
-       "focus": "resolver malentendidos en tiempo real"
+       "focus": "resolver malentendidos en tiempo real",
+       "dir": "04-pedir-aclaracion"
       },
       {
        "slug": "small-talk",
        "title": "Small talk que no muere",
-       "focus": "mantener charla trivial y pasar a temas"
+       "focus": "mantener charla trivial y pasar a temas",
+       "dir": "05-small-talk"
       },
       {
        "slug": "contar-anecdotas-b1",
        "title": "Contar anécdotas con gracia",
-       "focus": "narrar en conversación con ritmo"
+       "focus": "narrar en conversación con ritmo",
+       "dir": "06-contar-anecdotas-b1"
       },
       {
        "slug": "hacer-sugerencias",
        "title": "Sugerir, proponer y negociar",
-       "focus": "llegar a acuerdos en grupo"
+       "focus": "llegar a acuerdos en grupo",
+       "dir": "07-hacer-sugerencias"
       },
       {
        "slug": "quejas-y-reclamaciones",
        "title": "Quejas y reclamaciones",
-       "focus": "reclamar con firmeza y cortesía"
+       "focus": "reclamar con firmeza y cortesía",
+       "dir": "08-quejas-y-reclamaciones"
       },
       {
        "slug": "llamadas-telefonicas",
        "title": "Llamadas telefónicas",
-       "focus": "gestionar una llamada completa"
+       "focus": "gestionar una llamada completa",
+       "dir": "09-llamadas-telefonicas"
       },
       {
        "slug": "entrevista-basica",
        "title": "Entrevista de trabajo básica",
-       "focus": "responder sobre experiencia y motivación"
+       "focus": "responder sobre experiencia y motivación",
+       "dir": "10-entrevista-basica"
       }
      ]
     },
@@ -1531,37 +1791,44 @@
       {
        "slug": "sintomas-y-dolencias",
        "title": "Síntomas y dolencias: ache, sore, hurt",
-       "focus": "describir qué te duele y cómo empezó"
+       "focus": "describir qué te duele y cómo empezó",
+       "dir": "01-sintomas-y-dolencias"
       },
       {
        "slug": "consulta-medica",
        "title": "La consulta médica paso a paso",
-       "focus": "contar tu historial y entender el diagnóstico"
+       "focus": "contar tu historial y entender el diagnóstico",
+       "dir": "02-consulta-medica"
       },
       {
        "slug": "especialistas-y-pruebas",
        "title": "Especialistas y pruebas médicas",
-       "focus": "pedir cita y entender procedimientos"
+       "focus": "pedir cita y entender procedimientos",
+       "dir": "03-especialistas-y-pruebas"
       },
       {
        "slug": "medicamentos-e-instrucciones",
        "title": "Medicamentos e instrucciones",
-       "focus": "leer prospectos y seguir indicaciones"
+       "focus": "leer prospectos y seguir indicaciones",
+       "dir": "04-medicamentos-e-instrucciones"
       },
       {
        "slug": "nutricion-y-etiquetas",
        "title": "Nutrición y etiquetas de alimentos",
-       "focus": "leer etiquetas y hablar de dieta"
+       "focus": "leer etiquetas y hablar de dieta",
+       "dir": "05-nutricion-y-etiquetas"
       },
       {
        "slug": "fitness-y-habitos",
        "title": "Fitness, gimnasio y hábitos",
-       "focus": "hablar de ejercicio y rutinas saludables"
+       "focus": "hablar de ejercicio y rutinas saludables",
+       "dir": "06-fitness-y-habitos"
       },
       {
        "slug": "repaso-salud",
        "title": "Repaso: simula una consulta completa",
-       "focus": "sostener una conversación médica de 5 minutos"
+       "focus": "sostener una conversación médica de 5 minutos",
+       "dir": "07-repaso-salud"
       }
      ]
     }
@@ -1580,42 +1847,50 @@
       {
        "slug": "mixed-conditionals-b2",
        "title": "Condicionales mixtos en profundidad",
-       "focus": "combinar pasado y presente en una hipótesis"
+       "focus": "combinar pasado y presente en una hipótesis",
+       "dir": "01-mixed-conditionals-b2"
       },
       {
        "slug": "inversion-condicional",
        "title": "Inversión condicional: had I known, were I you",
-       "focus": "usar condicionales formales sin if"
+       "focus": "usar condicionales formales sin if",
+       "dir": "02-inversion-condicional"
       },
       {
        "slug": "wish-if-only-b2",
        "title": "Wish e if only: matices avanzados",
-       "focus": "lamentar, desear y criticar con precisión"
+       "focus": "lamentar, desear y criticar con precisión",
+       "dir": "03-wish-if-only-b2"
       },
       {
        "slug": "as-if-as-though",
        "title": "As if y as though",
-       "focus": "comparar situaciones reales e irreales"
+       "focus": "comparar situaciones reales e irreales",
+       "dir": "04-as-if-as-though"
       },
       {
        "slug": "but-for",
        "title": "But for: condición sin if",
-       "focus": "expresar condiciones negativas formales"
+       "focus": "expresar condiciones negativas formales",
+       "dir": "05-but-for"
       },
       {
        "slug": "alternativas-a-if",
        "title": "Alternativas a if: provided, unless, otherwise",
-       "focus": "variar condicionales en escritura"
+       "focus": "variar condicionales en escritura",
+       "dir": "06-alternativas-a-if"
       },
       {
        "slug": "hipotesis-pasada",
        "title": "Hipótesis sobre el pasado",
-       "focus": "especular sobre lo que pudo ser"
+       "focus": "especular sobre lo que pudo ser",
+       "dir": "07-hipotesis-pasada"
       },
       {
        "slug": "repaso-condicionales-b2",
        "title": "Repaso: debate con hipótesis",
-       "focus": "producir argumentos hipotéticos complejos"
+       "focus": "producir argumentos hipotéticos complejos",
+       "dir": "08-repaso-condicionales-b2"
       }
      ]
     },
@@ -1627,37 +1902,44 @@
       {
        "slug": "cambios-de-tiempo",
        "title": "Cambios de tiempo y deixis",
-       "focus": "ajustar tiempos, lugar y tiempo al reportar"
+       "focus": "ajustar tiempos, lugar y tiempo al reportar",
+       "dir": "01-cambios-de-tiempo"
       },
       {
        "slug": "reporting-verb-patterns",
        "title": "Patrones de verbos de reporte",
-       "focus": "usar advise, accuse, insist, offer con su estructura"
+       "focus": "usar advise, accuse, insist, offer con su estructura",
+       "dir": "02-reporting-verb-patterns"
       },
       {
        "slug": "passive-reporting",
        "title": "Reporte pasivo y fuentes",
-       "focus": "atribuir información sin comprometerte"
+       "focus": "atribuir información sin comprometerte",
+       "dir": "03-passive-reporting"
       },
       {
        "slug": "hedging",
        "title": "Hedging: matizar afirmaciones",
-       "focus": "suavizar claims en escritura académica"
+       "focus": "suavizar claims en escritura académica",
+       "dir": "04-hedging"
       },
       {
        "slug": "reported-questions-commands",
        "title": "Preguntas y órdenes reportadas",
-       "focus": "reportar sin invertir ni usar imperativo"
+       "focus": "reportar sin invertir ni usar imperativo",
+       "dir": "05-reported-questions-commands"
       },
       {
        "slug": "resumir-fuentes",
        "title": "Resumir y parafrasear fuentes",
-       "focus": "integrar ideas ajenas con honestidad"
+       "focus": "integrar ideas ajenas con honestidad",
+       "dir": "06-resumir-fuentes"
       },
       {
        "slug": "repaso-reported",
        "title": "Repaso: reporta un artículo y una entrevista",
-       "focus": "producir un resumen atribuido"
+       "focus": "producir un resumen atribuido",
+       "dir": "07-repaso-reported"
       }
      ]
     },
@@ -1669,37 +1951,44 @@
       {
        "slug": "pasiva-modal-perfecta",
        "title": "Pasiva con modales perfectos",
-       "focus": "expresar juicios sobre acciones pasadas"
+       "focus": "expresar juicios sobre acciones pasadas",
+       "dir": "01-pasiva-modal-perfecta"
       },
       {
        "slug": "construcciones-impersonales",
        "title": "Construcciones impersonales",
-       "focus": "escribir sin agente de forma natural"
+       "focus": "escribir sin agente de forma natural",
+       "dir": "02-construcciones-impersonales"
       },
       {
        "slug": "causativa",
        "title": "Causativa: have/get something done",
-       "focus": "expresar servicios y experiencias provocadas"
+       "focus": "expresar servicios y experiencias provocadas",
+       "dir": "03-causativa"
       },
       {
        "slug": "pasiva-academica",
        "title": "Pasiva en escritura académica",
-       "focus": "elegir activa o pasiva según el foco"
+       "focus": "elegir activa o pasiva según el foco",
+       "dir": "04-pasiva-academica"
       },
       {
        "slug": "nominalizacion",
        "title": "Nominalización: convertir acciones en sustantivos",
-       "focus": "comprimir y formalizar la escritura"
+       "focus": "comprimir y formalizar la escritura",
+       "dir": "05-nominalizacion"
       },
       {
        "slug": "hedging-academico",
        "title": "Hedging y cautela académica",
-       "focus": "evitar afirmaciones absolutas"
+       "focus": "evitar afirmaciones absolutas",
+       "dir": "06-hedging-academico"
       },
       {
        "slug": "repaso-pasiva-avanzada",
        "title": "Repaso: reescribe un texto académico",
-       "focus": "producir un párrafo impersonal y preciso"
+       "focus": "producir un párrafo impersonal y preciso",
+       "dir": "07-repaso-pasiva-avanzada"
       }
      ]
     },
@@ -1711,47 +2000,56 @@
       {
        "slug": "unidad-del-parrafo",
        "title": "Unidad y coherencia del párrafo",
-       "focus": "escribir párrafos con una sola idea"
+       "focus": "escribir párrafos con una sola idea",
+       "dir": "01-unidad-del-parrafo"
       },
       {
        "slug": "cohesion",
        "title": "Cohesión: referencia, sustitución y elipsis",
-       "focus": "evitar repeticiones y saltos"
+       "focus": "evitar repeticiones y saltos",
+       "dir": "02-cohesion"
       },
       {
        "slug": "estructura-argumental",
        "title": "Estructura argumental: tesis, evidencia, concesión",
-       "focus": "construir un argumento sólido"
+       "focus": "construir un argumento sólido",
+       "dir": "03-estructura-argumental"
       },
       {
        "slug": "citar-fuentes",
        "title": "Citar y referenciar fuentes",
-       "focus": "integrar citas sin plagiar"
+       "focus": "integrar citas sin plagiar",
+       "dir": "04-citar-fuentes"
       },
       {
        "slug": "parafrasear",
        "title": "Parafrasear sin copiar",
-       "focus": "reescribir ideas conservando el sentido"
+       "focus": "reescribir ideas conservando el sentido",
+       "dir": "05-parafrasear"
       },
       {
        "slug": "formal-vs-informal",
        "title": "Registro formal vs informal",
-       "focus": "elegir vocabulario y estructuras según audiencia"
+       "focus": "elegir vocabulario y estructuras según audiencia",
+       "dir": "06-formal-vs-informal"
       },
       {
        "slug": "tipos-de-ensayo",
        "title": "Tipos de ensayo académico",
-       "focus": "reconocer y producir cada género"
+       "focus": "reconocer y producir cada género",
+       "dir": "07-tipos-de-ensayo"
       },
       {
        "slug": "conectores-academicos",
        "title": "Conectores académicos",
-       "focus": "usar sin embargo, por tanto y además con precisión"
+       "focus": "usar sin embargo, por tanto y además con precisión",
+       "dir": "08-conectores-academicos"
       },
       {
        "slug": "repaso-escritura-academica",
        "title": "Repaso: ensayo de 300 palabras",
-       "focus": "producir un ensayo con fuentes y estructura"
+       "focus": "producir un ensayo con fuentes y estructura",
+       "dir": "09-repaso-escritura-academica"
       }
      ]
     },
@@ -1763,47 +2061,56 @@
       {
        "slug": "collocations",
        "title": "Colocaciones: las palabras que van juntas",
-       "focus": "memorizar combinaciones frecuentes"
+       "focus": "memorizar combinaciones frecuentes",
+       "dir": "01-collocations"
       },
       {
        "slug": "idioms-trabajo",
        "title": "Idioms de trabajo y negocios",
-       "focus": "entender y usar expresiones laborales"
+       "focus": "entender y usar expresiones laborales",
+       "dir": "02-idioms-trabajo"
       },
       {
        "slug": "idioms-tiempo-dinero",
        "title": "Idioms de tiempo y dinero",
-       "focus": "hablar de plazos y costes con modismos"
+       "focus": "hablar de plazos y costes con modismos",
+       "dir": "03-idioms-tiempo-dinero"
       },
       {
        "slug": "false-friends",
        "title": "False friends: español e inglés",
-       "focus": "evitar traducciones falsas"
+       "focus": "evitar traducciones falsas",
+       "dir": "04-false-friends"
       },
       {
        "slug": "binomios",
        "title": "Binomios y expresiones fijas",
-       "focus": "usar pares naturales como pros and cons"
+       "focus": "usar pares naturales como pros and cons",
+       "dir": "05-binomios"
       },
       {
        "slug": "registro",
        "title": "Registro: formal, neutral e informal",
-       "focus": "elegir la palabra adecuada al contexto"
+       "focus": "elegir la palabra adecuada al contexto",
+       "dir": "06-registro"
       },
       {
        "slug": "vocabulario-formal",
        "title": "Vocabulario formal para escritura",
-       "focus": "sustituir palabras básicas por precisas"
+       "focus": "sustituir palabras básicas por precisas",
+       "dir": "07-vocabulario-formal"
       },
       {
        "slug": "phrasal-verbs-avanzados",
        "title": "Phrasal verbs avanzados",
-       "focus": "usar verbos de nivel B2 con soltura"
+       "focus": "usar verbos de nivel B2 con soltura",
+       "dir": "08-phrasal-verbs-avanzados"
       },
       {
        "slug": "repaso-lexico",
        "title": "Repaso: reescribe con léxico preciso",
-       "focus": "mejorar un texto cambiando elecciones léxicas"
+       "focus": "mejorar un texto cambiando elecciones léxicas",
+       "dir": "09-repaso-lexico"
       }
      ]
     },
@@ -1815,42 +2122,50 @@
       {
        "slug": "connected-speech",
        "title": "Discurso conectado: cómo se unen las palabras",
-       "focus": "reconocer y producir enlaces"
+       "focus": "reconocer y producir enlaces",
+       "dir": "01-connected-speech"
       },
       {
        "slug": "assimilation-elision",
        "title": "Asimilación y elisión",
-       "focus": "entender por qué los nativos \"se comen\" sonidos"
+       "focus": "entender por qué los nativos \"se comen\" sonidos",
+       "dir": "02-assimilation-elision"
       },
       {
        "slug": "weak-forms",
        "title": "Formas débiles: and, of, to, can",
-       "focus": "reducir palabras gramaticales"
+       "focus": "reducir palabras gramaticales",
+       "dir": "03-weak-forms"
       },
       {
        "slug": "stress-shift",
        "title": "Cambio de acento según la palabra",
-       "focus": "acentuar derivados correctamente"
+       "focus": "acentuar derivados correctamente",
+       "dir": "04-stress-shift"
       },
       {
        "slug": "intonation-meaning",
        "title": "Entonación con significado",
-       "focus": "usar tono para actitud y foco"
+       "focus": "usar tono para actitud y foco",
+       "dir": "05-intonation-meaning"
       },
       {
        "slug": "british-vs-american",
        "title": "Británico vs americano: sonidos y vocabulario",
-       "focus": "reconocer y elegir variante"
+       "focus": "reconocer y elegir variante",
+       "dir": "06-british-vs-american"
       },
       {
        "slug": "minimal-pairs-avanzados",
        "title": "Pares mínimos avanzados",
-       "focus": "distinguir contrastes difíciles en habla rápida"
+       "focus": "distinguir contrastes difíciles en habla rápida",
+       "dir": "07-minimal-pairs-avanzados"
       },
       {
        "slug": "repaso-pronunciacion",
        "title": "Repaso: transcribe y reproduce un audio",
-       "focus": "mejorar inteligibilidad con práctica dirigida"
+       "focus": "mejorar inteligibilidad con práctica dirigida",
+       "dir": "08-repaso-pronunciacion"
       }
      ]
     },
@@ -1862,37 +2177,44 @@
       {
        "slug": "estructura-argumento",
        "title": "Estructurar un argumento oral",
-       "focus": "presentar tesis, razones y evidencia"
+       "focus": "presentar tesis, razones y evidencia",
+       "dir": "01-estructura-argumento"
       },
       {
        "slug": "signposting",
        "title": "Signposting: guiar a la audiencia",
-       "focus": "anunciar y conectar partes de una presentación"
+       "focus": "anunciar y conectar partes de una presentación",
+       "dir": "02-signposting"
       },
       {
        "slug": "rebatir",
        "title": "Rebatir y contraargumentar",
-       "focus": "responder a una objeción con evidencia"
+       "focus": "responder a una objeción con evidencia",
+       "dir": "03-rebatir"
       },
       {
        "slug": "hedging-oral",
        "title": "Matizar al hablar",
-       "focus": "expresar cautela sin perder firmeza"
+       "focus": "expresar cautela sin perder firmeza",
+       "dir": "04-hedging-oral"
       },
       {
        "slug": "persuasion",
        "title": "Recursos de persuasión",
-       "focus": "usar repetición, tricolon y ejemplos"
+       "focus": "usar repetición, tricolon y ejemplos",
+       "dir": "05-persuasion"
       },
       {
        "slug": "presentaciones",
        "title": "Presentaciones de 5 minutos",
-       "focus": "diseñar y entregar una presentación clara"
+       "focus": "diseñar y entregar una presentación clara",
+       "dir": "06-presentaciones"
       },
       {
        "slug": "repaso-debate",
        "title": "Repaso: debate en 4 roles",
-       "focus": "sostener un debate estructurado"
+       "focus": "sostener un debate estructurado",
+       "dir": "07-repaso-debate"
       }
      ]
     }
@@ -1911,42 +2233,50 @@
       {
        "slug": "conectores-avanzados",
        "title": "Conectores avanzados y su registro",
-       "focus": "elegir conectores precisos y variados"
+       "focus": "elegir conectores precisos y variados",
+       "dir": "01-conectores-avanzados"
       },
       {
        "slug": "cohesion-avanzada",
        "title": "Cohesión: referencia y progresión temática",
-       "focus": "mantener el hilo sin repetir"
+       "focus": "mantener el hilo sin repetir",
+       "dir": "02-cohesion-avanzada"
       },
       {
        "slug": "concesion",
        "title": "Concesión y contraargumento",
-       "focus": "reconocer la postura contraria con elegancia"
+       "focus": "reconocer la postura contraria con elegancia",
+       "dir": "03-concesion"
       },
       {
        "slug": "hedging-c1",
        "title": "Hedging y distancia epistémica",
-       "focus": "graduar la certeza de tus afirmaciones"
+       "focus": "graduar la certeza de tus afirmaciones",
+       "dir": "04-hedging-c1"
       },
       {
        "slug": "nominalizacion-c1",
        "title": "Nominalización y densidad",
-       "focus": "comprimir información sin perder claridad"
+       "focus": "comprimir información sin perder claridad",
+       "dir": "05-nominalizacion-c1"
       },
       {
        "slug": "registro-c1",
        "title": "Registro y adecuación",
-       "focus": "adaptar el texto a audiencia y propósito"
+       "focus": "adaptar el texto a audiencia y propósito",
+       "dir": "06-registro-c1"
       },
       {
        "slug": "ensayo-argumentativo",
        "title": "Ensayo argumentativo C1",
-       "focus": "producir un ensayo de 350 palabras"
+       "focus": "producir un ensayo de 350 palabras",
+       "dir": "07-ensayo-argumentativo"
       },
       {
        "slug": "repaso-argumentacion",
        "title": "Repaso: reescribe un argumento débil",
-       "focus": "detectar falacias y mejorar la lógica"
+       "focus": "detectar falacias y mejorar la lógica",
+       "dir": "08-repaso-argumentacion"
       }
      ]
     },
@@ -1958,37 +2288,44 @@
       {
        "slug": "subjuntivo",
        "title": "El subjuntivo en inglés",
-       "focus": "usar insist that he be, it is essential that"
+       "focus": "usar insist that he be, it is essential that",
+       "dir": "01-subjuntivo"
       },
       {
        "slug": "inversion",
        "title": "Inversión con adverbios negativos",
-       "focus": "usar never have I, not only did she"
+       "focus": "usar never have I, not only did she",
+       "dir": "02-inversion"
       },
       {
        "slug": "cleft-fronting",
        "title": "Cleft y fronting",
-       "focus": "mover información al frente con intención"
+       "focus": "mover información al frente con intención",
+       "dir": "03-cleft-fronting"
       },
       {
        "slug": "elipsis",
        "title": "Elipsis y sustitución",
-       "focus": "omitir sin perder claridad"
+       "focus": "omitir sin perder claridad",
+       "dir": "04-elipsis"
       },
       {
        "slug": "estructuras-disyuntivas",
        "title": "Estructuras disyuntivas y parentéticas",
-       "focus": "insertar comentarios sin romper la oración"
+       "focus": "insertar comentarios sin romper la oración",
+       "dir": "05-estructuras-disyuntivas"
       },
       {
        "slug": "distancia-formal",
        "title": "Distancia y cortesía formal",
-       "focus": "pedir y criticar con máxima cortesía"
+       "focus": "pedir y criticar con máxima cortesía",
+       "dir": "06-distancia-formal"
       },
       {
        "slug": "repaso-estructuras",
        "title": "Repaso: transforma 15 oraciones",
-       "focus": "producir estructuras formales correctas"
+       "focus": "producir estructuras formales correctas",
+       "dir": "07-repaso-estructuras"
       }
      ]
     },
@@ -2000,42 +2337,50 @@
       {
        "slug": "expresiones-idiomaticas",
        "title": "Expresiones idiomáticas de alta frecuencia",
-       "focus": "usar idioms sin sonar forzado"
+       "focus": "usar idioms sin sonar forzado",
+       "dir": "01-expresiones-idiomaticas"
       },
       {
        "slug": "collocations-avanzadas",
        "title": "Colocaciones avanzadas",
-       "focus": "combinar palabras como un nativo culto"
+       "focus": "combinar palabras como un nativo culto",
+       "dir": "02-collocations-avanzadas"
       },
       {
        "slug": "eufemismos",
        "title": "Eufemismos y lenguaje políticamente correcto",
-       "focus": "reconocer y usar eufemismos"
+       "focus": "reconocer y usar eufemismos",
+       "dir": "03-eufemismos"
       },
       {
        "slug": "slang-registro",
        "title": "Slang y registro coloquial",
-       "focus": "entender slang sin usarlo fuera de contexto"
+       "focus": "entender slang sin usarlo fuera de contexto",
+       "dir": "04-slang-registro"
       },
       {
        "slug": "formacion-palabras-c1",
        "title": "Formación de palabras y neologismos",
-       "focus": "crear y deducir palabras"
+       "focus": "crear y deducir palabras",
+       "dir": "05-formacion-palabras-c1"
       },
       {
        "slug": "sinonimos-precision",
        "title": "Sinónimos y precisión léxica",
-       "focus": "distinguir matices entre casi sinónimos"
+       "focus": "distinguir matices entre casi sinónimos",
+       "dir": "06-sinonimos-precision"
       },
       {
        "slug": "metafora",
        "title": "Metáfora y lenguaje figurado",
-       "focus": "interpretar y producir metáforas"
+       "focus": "interpretar y producir metáforas",
+       "dir": "07-metafora"
       },
       {
        "slug": "repaso-lexico-c1",
        "title": "Repaso: sustituye palabras vagas",
-       "focus": "elevar la precisión de un texto"
+       "focus": "elevar la precisión de un texto",
+       "dir": "08-repaso-lexico-c1"
       }
      ]
     },
@@ -2047,42 +2392,50 @@
       {
        "slug": "retorica-clasica",
        "title": "Retórica clásica: ethos, pathos, logos",
-       "focus": "analizar y aplicar los tres pilares"
+       "focus": "analizar y aplicar los tres pilares",
+       "dir": "01-retorica-clasica"
       },
       {
        "slug": "figuras-retoricas",
        "title": "Figuras retóricas en inglés",
-       "focus": "reconocer y usar anáfora, tricolon y metáfora"
+       "focus": "reconocer y usar anáfora, tricolon y metáfora",
+       "dir": "02-figuras-retoricas"
       },
       {
        "slug": "storytelling-c1",
        "title": "Storytelling avanzado",
-       "focus": "construir relatos con tensión y detalle"
+       "focus": "construir relatos con tensión y detalle",
+       "dir": "03-storytelling-c1"
       },
       {
        "slug": "debate-c1",
        "title": "Debate avanzado",
-       "focus": "defender y atacar posiciones con evidencia"
+       "focus": "defender y atacar posiciones con evidencia",
+       "dir": "04-debate-c1"
       },
       {
        "slug": "negociacion-lenguaje",
        "title": "Lenguaje de negociación",
-       "focus": "abrir, ceder y cerrar con precisión"
+       "focus": "abrir, ceder y cerrar con precisión",
+       "dir": "05-negociacion-lenguaje"
       },
       {
        "slug": "resumir-parafrasear",
        "title": "Resumir y parafrasear fuentes complejas",
-       "focus": "condensar sin distorsionar"
+       "focus": "condensar sin distorsionar",
+       "dir": "06-resumir-parafrasear"
       },
       {
        "slug": "mediacion",
        "title": "Mediación lingüística",
-       "focus": "explicar y reformular para otros"
+       "focus": "explicar y reformular para otros",
+       "dir": "07-mediacion"
       },
       {
        "slug": "repaso-discurso",
        "title": "Repaso: discurso de 3 minutos",
-       "focus": "producir un discurso persuasivo"
+       "focus": "producir un discurso persuasivo",
+       "dir": "08-repaso-discurso"
       }
      ]
     },
@@ -2094,42 +2447,50 @@
       {
        "slug": "critical-review",
        "title": "Reseña crítica",
-       "focus": "evaluar con criterios explícitos"
+       "focus": "evaluar con criterios explícitos",
+       "dir": "01-critical-review"
       },
       {
        "slug": "informe",
        "title": "Informe profesional",
-       "focus": "presentar datos y recomendaciones"
+       "focus": "presentar datos y recomendaciones",
+       "dir": "02-informe"
       },
       {
        "slug": "propuesta",
        "title": "Propuesta",
-       "focus": "justificar una acción y sus beneficios"
+       "focus": "justificar una acción y sus beneficios",
+       "dir": "03-propuesta"
       },
       {
        "slug": "conclusion-efectiva",
        "title": "Conclusiones que cierran",
-       "focus": "sintetizar sin repetir"
+       "focus": "sintetizar sin repetir",
+       "dir": "04-conclusion-efectiva"
       },
       {
        "slug": "puntuacion-avanzada",
        "title": "Puntuación avanzada",
-       "focus": "usar coma, punto y coma y dos puntos con criterio"
+       "focus": "usar coma, punto y coma y dos puntos con criterio",
+       "dir": "05-puntuacion-avanzada"
       },
       {
        "slug": "estilo-concision",
        "title": "Estilo y concisión",
-       "focus": "eliminar redundancia y nominalización excesiva"
+       "focus": "eliminar redundancia y nominalización excesiva",
+       "dir": "06-estilo-concision"
       },
       {
        "slug": "coherencia-global",
        "title": "Coherencia global de un texto largo",
-       "focus": "mantener tesis y progresión"
+       "focus": "mantener tesis y progresión",
+       "dir": "07-coherencia-global"
       },
       {
        "slug": "repaso-escritura-c1",
        "title": "Repaso: portfolio de tres textos",
-       "focus": "producir tres géneros con registro adecuado"
+       "focus": "producir tres géneros con registro adecuado",
+       "dir": "08-repaso-escritura-c1"
       }
      ]
     }
@@ -2148,42 +2509,50 @@
       {
        "slug": "vocabulario-tecnico",
        "title": "Vocabulario técnico esencial para developers",
-       "focus": "nombrar conceptos de software con precisión"
+       "focus": "nombrar conceptos de software con precisión",
+       "dir": "01-vocabulario-tecnico"
       },
       {
        "slug": "leer-codigo-en-voz-alta",
        "title": "Leer código en voz alta",
-       "focus": "describir código con precisión"
+       "focus": "describir código con precisión",
+       "dir": "02-leer-codigo-en-voz-alta"
       },
       {
        "slug": "daily-standup",
        "title": "Daily standup en inglés",
-       "focus": "dar tu update en 60 segundos"
+       "focus": "dar tu update en 60 segundos",
+       "dir": "03-daily-standup"
       },
       {
        "slug": "code-review",
        "title": "Code review: pedir y recibir feedback",
-       "focus": "escribir comentarios claros y amables"
+       "focus": "escribir comentarios claros y amables",
+       "dir": "04-code-review"
       },
       {
        "slug": "documentacion-tecnica",
        "title": "Documentación técnica: leer y escribir",
-       "focus": "entender READMEs y escribir los tuyos"
+       "focus": "entender READMEs y escribir los tuyos",
+       "dir": "05-documentacion-tecnica"
       },
       {
        "slug": "entrevista-tecnica",
        "title": "Entrevista técnica en inglés",
-       "focus": "explicar tu experiencia y resolver en voz alta"
+       "focus": "explicar tu experiencia y resolver en voz alta",
+       "dir": "06-entrevista-tecnica"
       },
       {
        "slug": "acronimos-tech",
        "title": "Acrónimos y jerga técnica",
-       "focus": "usar y pronunciar siglas correctamente"
+       "focus": "usar y pronunciar siglas correctamente",
+       "dir": "07-acronimos-tech"
       },
       {
        "slug": "repaso-programadores",
        "title": "Repaso: simula una reunión técnica",
-       "focus": "participar en una reunión de equipo"
+       "focus": "participar en una reunión de equipo",
+       "dir": "08-repaso-programadores"
       }
      ]
     },
@@ -2195,32 +2564,38 @@
       {
        "slug": "terminos-esenciales",
        "title": "Términos esenciales de ciberseguridad",
-       "focus": "dominar el vocabulario base"
+       "focus": "dominar el vocabulario base",
+       "dir": "01-terminos-esenciales"
       },
       {
        "slug": "siglas-clave",
        "title": "Siglas clave: VPN, MFA, IDS, SOC",
-       "focus": "entender y expandir siglas"
+       "focus": "entender y expandir siglas",
+       "dir": "02-siglas-clave"
       },
       {
        "slug": "cifrado",
        "title": "Cifrado: conceptos y aplicaciones",
-       "focus": "explicar cifrado simétrico y asimétrico"
+       "focus": "explicar cifrado simétrico y asimétrico",
+       "dir": "03-cifrado"
       },
       {
        "slug": "politicas-y-procedimientos",
        "title": "Políticas y procedimientos de seguridad",
-       "focus": "leer y redactar políticas"
+       "focus": "leer y redactar políticas",
+       "dir": "04-politicas-y-procedimientos"
       },
       {
        "slug": "reporte-de-incidente",
        "title": "Reporte de incidente",
-       "focus": "escribir un informe claro y cronológico"
+       "focus": "escribir un informe claro y cronológico",
+       "dir": "05-reporte-de-incidente"
       },
       {
        "slug": "mitigacion",
        "title": "Mitigación y protección de datos",
-       "focus": "proponer medidas con vocabulario técnico"
+       "focus": "proponer medidas con vocabulario técnico",
+       "dir": "06-mitigacion"
       }
      ]
     },
@@ -2232,32 +2607,38 @@
       {
        "slug": "vocabulario-ia",
        "title": "Vocabulario de IA",
-       "focus": "nombrar modelos, datos y métricas"
+       "focus": "nombrar modelos, datos y métricas",
+       "dir": "01-vocabulario-ia"
       },
       {
        "slug": "ml-dl-nlp",
        "title": "Machine learning, deep learning y NLP",
-       "focus": "explicar las diferencias"
+       "focus": "explicar las diferencias",
+       "dir": "02-ml-dl-nlp"
       },
       {
        "slug": "leer-papers",
        "title": "Cómo leer un paper en inglés",
-       "focus": "extraer problema, método y resultados"
+       "focus": "extraer problema, método y resultados",
+       "dir": "03-leer-papers"
       },
       {
        "slug": "prompts-en-ingles",
        "title": "Escribir prompts en inglés",
-       "focus": "formular instrucciones claras y verificables"
+       "focus": "formular instrucciones claras y verificables",
+       "dir": "04-prompts-en-ingles"
       },
       {
        "slug": "roles-en-ia",
        "title": "Roles profesionales en IA",
-       "focus": "entender el mapa de puestos"
+       "focus": "entender el mapa de puestos",
+       "dir": "05-roles-en-ia"
       },
       {
        "slug": "repaso-ia",
        "title": "Repaso: explica un sistema de IA",
-       "focus": "presentar un sistema en 2 minutos"
+       "focus": "presentar un sistema en 2 minutos",
+       "dir": "06-repaso-ia"
       }
      ]
     },
@@ -2269,32 +2650,38 @@
       {
        "slug": "tell-me-about-yourself",
        "title": "Tell me about yourself",
-       "focus": "construir un pitch de 90 segundos"
+       "focus": "construir un pitch de 90 segundos",
+       "dir": "01-tell-me-about-yourself"
       },
       {
        "slug": "metodo-star",
        "title": "Método STAR para behavioral",
-       "focus": "responder con situación, tarea, acción y resultado"
+       "focus": "responder con situación, tarea, acción y resultado",
+       "dir": "02-metodo-star"
       },
       {
        "slug": "system-design-talk",
        "title": "Hablar de system design",
-       "focus": "estructurar una respuesta técnica"
+       "focus": "estructurar una respuesta técnica",
+       "dir": "03-system-design-talk"
       },
       {
        "slug": "preguntas-al-entrevistador",
        "title": "Preguntas para el entrevistador",
-       "focus": "evaluar el puesto con preguntas inteligentes"
+       "focus": "evaluar el puesto con preguntas inteligentes",
+       "dir": "04-preguntas-al-entrevistador"
       },
       {
        "slug": "salary-expectations",
        "title": "Salary expectations",
-       "focus": "negociar sin comprometerte"
+       "focus": "negociar sin comprometerte",
+       "dir": "05-salary-expectations"
       },
       {
        "slug": "repaso-entrevista",
        "title": "Repaso: entrevista simulada completa",
-       "focus": "completar una entrevista de 20 minutos"
+       "focus": "completar una entrevista de 20 minutos",
+       "dir": "06-repaso-entrevista"
       }
      ]
     },
@@ -2306,47 +2693,56 @@
       {
        "slug": "toefl-reading",
        "title": "TOEFL Reading: tipos de pregunta",
-       "focus": "resolver las preguntas del reading"
+       "focus": "resolver las preguntas del reading",
+       "dir": "01-toefl-reading"
       },
       {
        "slug": "toefl-listening",
        "title": "TOEFL Listening: apuntes y respuestas",
-       "focus": "tomar notas y elegir la respuesta"
+       "focus": "tomar notas y elegir la respuesta",
+       "dir": "02-toefl-listening"
       },
       {
        "slug": "toefl-writing",
        "title": "TOEFL Writing: email y discusión académica",
-       "focus": "escribir las dos tareas"
+       "focus": "escribir las dos tareas",
+       "dir": "03-toefl-writing"
       },
       {
        "slug": "toefl-speaking",
        "title": "TOEFL Speaking: interview y listen-and-repeat",
-       "focus": "responder con fluidez y precisión"
+       "focus": "responder con fluidez y precisión",
+       "dir": "04-toefl-speaking"
       },
       {
        "slug": "ielts-reading",
        "title": "IELTS Reading: matching y completion",
-       "focus": "resolver los tipos de tarea"
+       "focus": "resolver los tipos de tarea",
+       "dir": "05-ielts-reading"
       },
       {
        "slug": "ielts-listening",
        "title": "IELTS Listening: mapas y tablas",
-       "focus": "seguir el audio y completar"
+       "focus": "seguir el audio y completar",
+       "dir": "06-ielts-listening"
       },
       {
        "slug": "ielts-writing-task1",
        "title": "IELTS Writing Task 1",
-       "focus": "describir gráficos con estructura"
+       "focus": "describir gráficos con estructura",
+       "dir": "07-ielts-writing-task1"
       },
       {
        "slug": "ielts-writing-task2",
        "title": "IELTS Writing Task 2",
-       "focus": "escribir un ensayo argumentativo"
+       "focus": "escribir un ensayo argumentativo",
+       "dir": "08-ielts-writing-task2"
       },
       {
        "slug": "ielts-speaking",
        "title": "IELTS Speaking: parte 1, 2 y 3",
-       "focus": "hablar 2 minutos con estructura"
+       "focus": "hablar 2 minutos con estructura",
+       "dir": "09-ielts-speaking"
       }
      ]
     }
@@ -2365,37 +2761,44 @@
       {
        "slug": "industrias-y-roles",
        "title": "Industrias, departamentos y cargos",
-       "focus": "situar a alguien en una organización"
+       "focus": "situar a alguien en una organización",
+       "dir": "01-industrias-y-roles"
       },
       {
        "slug": "habilidades-blandas-duras",
        "title": "Skills blandas y duras",
-       "focus": "describir competencias con precisión"
+       "focus": "describir competencias con precisión",
+       "dir": "02-habilidades-blandas-duras"
       },
       {
        "slug": "correo-profesional",
        "title": "Correo profesional: estructura y fórmulas",
-       "focus": "escribir correos claros y accionables"
+       "focus": "escribir correos claros y accionables",
+       "dir": "03-correo-profesional"
       },
       {
        "slug": "pedir-y-delegar",
        "title": "Pedir, delegar y dar plazos",
-       "focus": "asignar trabajo con cortesía"
+       "focus": "asignar trabajo con cortesía",
+       "dir": "04-pedir-y-delegar"
       },
       {
        "slug": "reuniones-frases",
        "title": "Reuniones: abrir, participar y cerrar",
-       "focus": "contribuir en una reunión"
+       "focus": "contribuir en una reunión",
+       "dir": "05-reuniones-frases"
       },
       {
        "slug": "phrasal-verbs-trabajo",
        "title": "Phrasal verbs del trabajo",
-       "focus": "usar follow up, set up, sort out"
+       "focus": "usar follow up, set up, sort out",
+       "dir": "06-phrasal-verbs-trabajo"
       },
       {
        "slug": "repaso-trabajo",
        "title": "Repaso: un día de trabajo en inglés",
-       "focus": "simular correos y reuniones"
+       "focus": "simular correos y reuniones",
+       "dir": "07-repaso-trabajo"
       }
      ]
     },
@@ -2407,42 +2810,50 @@
       {
        "slug": "cv-en-ingles",
        "title": "CV en inglés: estructura y verbos de acción",
-       "focus": "escribir un CV competitivo"
+       "focus": "escribir un CV competitivo",
+       "dir": "01-cv-en-ingles"
       },
       {
        "slug": "cover-letter",
        "title": "Cover letter",
-       "focus": "personalizar una carta de presentación"
+       "focus": "personalizar una carta de presentación",
+       "dir": "02-cover-letter"
       },
       {
        "slug": "linkedin",
        "title": "LinkedIn profesional",
-       "focus": "optimizar perfil y mensajes"
+       "focus": "optimizar perfil y mensajes",
+       "dir": "03-linkedin"
       },
       {
        "slug": "descripciones-de-puesto",
        "title": "Leer descripciones de puesto",
-       "focus": "detectar requisitos y palabras clave"
+       "focus": "detectar requisitos y palabras clave",
+       "dir": "04-descripciones-de-puesto"
       },
       {
        "slug": "entrevista-star",
        "title": "Entrevista con método STAR",
-       "focus": "responder conductuales con evidencia"
+       "focus": "responder conductuales con evidencia",
+       "dir": "05-entrevista-star"
       },
       {
        "slug": "fortalezas-debilidades",
        "title": "Fortalezas y debilidades",
-       "focus": "responder sin clichés"
+       "focus": "responder sin clichés",
+       "dir": "06-fortalezas-debilidades"
       },
       {
        "slug": "salary-y-cierre",
        "title": "Salario y cierre de entrevista",
-       "focus": "negociar y cerrar bien"
+       "focus": "negociar y cerrar bien",
+       "dir": "07-salary-y-cierre"
       },
       {
        "slug": "seguimiento",
        "title": "Seguimiento post-entrevista",
-       "focus": "escribir el thank-you email"
+       "focus": "escribir el thank-you email",
+       "dir": "08-seguimiento"
       }
      ]
     },
@@ -2454,37 +2865,44 @@
       {
        "slug": "liderar-reuniones",
        "title": "Liderar una reunión",
-       "focus": "abrir, gestionar turnos y cerrar acuerdos"
+       "focus": "abrir, gestionar turnos y cerrar acuerdos",
+       "dir": "01-liderar-reuniones"
       },
       {
        "slug": "feedback",
        "title": "Dar feedback constructivo",
-       "focus": "corregir sin desmotivar"
+       "focus": "corregir sin desmotivar",
+       "dir": "02-feedback"
       },
       {
        "slug": "negociacion",
        "title": "Negociación: abrir, ceder y cerrar",
-       "focus": "negociar con estructura"
+       "focus": "negociar con estructura",
+       "dir": "03-negociacion"
       },
       {
        "slug": "presentaciones-negocio",
        "title": "Presentaciones de negocio",
-       "focus": "presentar resultados con claridad"
+       "focus": "presentar resultados con claridad",
+       "dir": "04-presentaciones-negocio"
       },
       {
        "slug": "elevator-pitch",
        "title": "Elevator pitch",
-       "focus": "vender una idea en 60 segundos"
+       "focus": "vender una idea en 60 segundos",
+       "dir": "05-elevator-pitch"
       },
       {
        "slug": "equipos-y-conflictos",
        "title": "Equipos y conflictos",
-       "focus": "mediar y resolver desacuerdos"
+       "focus": "mediar y resolver desacuerdos",
+       "dir": "06-equipos-y-conflictos"
       },
       {
        "slug": "repaso-liderazgo",
        "title": "Repaso: simula una reunión de liderazgo",
-       "focus": "dirigir una reunión completa"
+       "focus": "dirigir una reunión completa",
+       "dir": "07-repaso-liderazgo"
       }
      ]
     },
@@ -2496,52 +2914,62 @@
       {
        "slug": "marketing-vocabulario",
        "title": "Vocabulario de marketing",
-       "focus": "nombrar canales, métricas y campañas"
+       "focus": "nombrar canales, métricas y campañas",
+       "dir": "01-marketing-vocabulario"
       },
       {
        "slug": "social-media-metricas",
        "title": "Redes sociales y métricas",
-       "focus": "interpretar alcance, engagement y conversión"
+       "focus": "interpretar alcance, engagement y conversión",
+       "dir": "02-social-media-metricas"
       },
       {
        "slug": "copywriting-cta",
        "title": "Copywriting y llamadas a la acción",
-       "focus": "escribir un CTA claro y persuasivo"
+       "focus": "escribir un CTA claro y persuasivo",
+       "dir": "03-copywriting-cta"
       },
       {
        "slug": "segmentacion-publico",
        "title": "Segmentación de audiencia",
-       "focus": "definir y describir un público objetivo"
+       "focus": "definir y describir un público objetivo",
+       "dir": "04-segmentacion-publico"
       },
       {
        "slug": "ciclo-de-ventas",
        "title": "Ciclo de ventas y contacto en frío",
-       "focus": "abrir una conversación comercial"
+       "focus": "abrir una conversación comercial",
+       "dir": "05-ciclo-de-ventas"
       },
       {
        "slug": "pitch-y-demo",
        "title": "Pitch, demo y propuesta de valor",
-       "focus": "presentar un producto en 3 minutos"
+       "focus": "presentar un producto en 3 minutos",
+       "dir": "06-pitch-y-demo"
       },
       {
        "slug": "objeciones-y-cierre",
        "title": "Objeciones y cierre",
-       "focus": "responder objeciones y cerrar sin presionar"
+       "focus": "responder objeciones y cerrar sin presionar",
+       "dir": "07-objeciones-y-cierre"
       },
       {
        "slug": "atencion-cliente-telefono",
        "title": "Atención al cliente por teléfono",
-       "focus": "gestionar una llamada completa"
+       "focus": "gestionar una llamada completa",
+       "dir": "08-atencion-cliente-telefono"
       },
       {
        "slug": "atencion-cliente-empatia",
        "title": "Empatía y clientes enfadados",
-       "focus": "calmar y resolver con lenguaje empático"
+       "focus": "calmar y resolver con lenguaje empático",
+       "dir": "09-atencion-cliente-empatia"
       },
       {
        "slug": "startups-e-inversores",
        "title": "Startups e inversores: el pitch",
-       "focus": "presentar un proyecto a inversores"
+       "focus": "presentar un proyecto a inversores",
+       "dir": "10-startups-e-inversores"
       }
      ]
     }

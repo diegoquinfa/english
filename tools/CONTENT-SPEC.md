@@ -28,6 +28,27 @@ NN-slug/
 8. **Respuestas ocultas** en `<details>` dentro de los `.md`.
 9. **Vocabulario en tabla** `| Inglés | IPA | Español | Nota |`, 10–15 entradas.
 
+## Límites de carga cognitiva (obligatorios)
+
+Antes de escribir, asume que el estudiante solo puede sostener **4±1 ideas nuevas**
+a la vez. Los límites están justificados en `tools/PEDAGOGY.md`:
+
+| Métrica | Límite |
+|---|---:|
+| Palabras de `lesson.html` | 900 (aviso) · 1150 (bloqueante) |
+| Palabras de `guide.md` | 1400 · 1750 |
+| Palabras de la explicación (sección 2) | 700 |
+| Vocabulario activo | 8–12 (máx. 15) |
+| Ejemplos | 8–12 |
+| Ítems por bloque A/B/C | 5 |
+| Frase media | ≤ 26 palabras |
+| Práctica / teoría | ≥ 0.45 |
+| Respuesta correcta | ≤ 4 de 8 en la misma letra |
+
+Si no cabe: **divide la clase** en dos o mueve el detalle a `reference/`. No
+comprimas quitando explicación necesaria ni práctica. Al terminar, ejecuta
+`python3 tools/qa.py --batch <id>` y corrige todo lo que marque como `!!` o `!`.
+
 ## `guide.md` — el conocimiento
 
 Encabezado (nivel, curso, clase) y estas secciones:
