@@ -59,7 +59,7 @@ El *past continuous* se parece al «estaba + gerundio» español: *I was cooking
 2. **She was working in the garden.** — *Estaba trabajando en el jardín.* — acción en curso.
 3. **They were waiting at the station.** — *Estaban esperando en la estación.* — descripción de fondo.
 4. **I was cooking while she was reading.** — *Yo cocinaba mientras ella leía.* — dos acciones simultáneas.
-5. **The sun was shining all morning.** — *El sol brillaba toda la mañana.* — ambiente.
+5. **At that moment the sun was shining.** — *En ese momento el sol brillaba.* — ambiente.
 6. **We weren't listening to the radio.** — *No estábamos escuchando la radio.* — negativa con *weren't*.
 7. **Was he driving to work?** — *¿Iba conduciendo al trabajo?* — pregunta con auxiliar delante.
 8. **It was raining and the streets were empty.** — *Llovía y las calles estaban vacías.* — dos descripciones de fondo.
@@ -89,7 +89,7 @@ El *past continuous* se parece al «estaba + gerundio» español: *I was cooking
 | driving | /ˈdraɪvɪŋ/ | conduciendo | *drive → driving* |
 | waiting | /ˈweɪtɪŋ/ | esperando | *wait for* |
 | shining | /ˈʃaɪnɪŋ/ | brillando | *the sun was shining* |
-| background | /ˈbækɡraʊnd/ | fondo, contexto | describe la escena |
+| reading | /ˈriːdɪŋ/ | leyendo | *read → reading* |
 
 ## Fuentes
 

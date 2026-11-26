@@ -70,14 +70,14 @@ El español conjuga seis personas (*trabajé*, *trabajaste*, *trabajó*); el ing
 6. **I wanted to call you yesterday.** — *Quise llamarte ayer.* — *wanted* /ˈwɒntɪd/: /ɪd/ tras /t/.
 7. **My sister moved to Berlin in 2021.** — *Mi hermana se mudó a Berlín en 2021.* — *moved* /muːvd/: /d/ tras /v/.
 8. **The concert started late.** — *El concierto empezó tarde.* — *started* /ˈstɑːtɪd/: /ɪd/ tras /t/.
-9. **We cooked dinner together.** — *Cocinamos la cena juntos.* — *cooked* /kʊkt/: /t/ tras /k/.
+9. **We cooked dinner together last night.** — *Cocinamos la cena juntos anoche.* — *cooked* /kʊkt/: /t/ tras /k/.
 10. **I opened the window and the cat jumped out.** — *Abrí la ventana y el gato saltó fuera.* — *opened* /ˈəʊpənd/: /d/; *jumped* /dʒʌmpt/: /t/.
 
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *I studyed for the exam.* · ✓ **I studied for the exam.** — consonante + *y* cambia a *-ied*.
 2. ✗ *She stoped the car.* · ✓ **She stopped the car.** — vocal corta + consonante: se dobla.
-3. ✗ *We work-ed all day.* (tres sílabas) · ✓ **We worked all day.** /wɜːkt/ — dos sílabas, no tres.
+3. ✗ *We work-ed all day.* (dos sílabas) · ✓ **We worked all day.** /wɜːkt/ — una sílaba, no dos.
 4. ✗ *Yesterday I am working at home.* · ✓ **Yesterday I worked at home.** — marcador pasado, verbo pasado.
 5. ✗ *visited* /ˈvɪzɪt/ · ✓ **visited** /ˈvɪzɪtɪd/ — tras /t/ la terminación suena /ɪd/ y añade sílaba.
 

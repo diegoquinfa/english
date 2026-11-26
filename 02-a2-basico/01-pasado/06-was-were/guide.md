@@ -63,13 +63,13 @@ El español reparte *be* entre *ser* y *estar*, y el inglés lo unifica en *was/
 
 1. **I was very tired after the trip.** — *Estaba muy cansado después del viaje.* — estado con *was*.
 2. **They were at the beach all day.** — *Estuvieron en la playa todo el día.* — lugar con *were*.
-3. **The hotel was small but quiet.** — *El hotel era pequeño pero tranquilo.* — descripción.
+3. **I was born in a small town near the coast.** — *Nací en un pueblo pequeño cerca de la costa.* — *was born*.
 4. **We weren't ready at nine.** — *No estábamos listos a las nueve.* — negativa con *weren't*.
 5. **Was she at work yesterday?** — *¿Estaba ella en el trabajo ayer?* — pregunta sin *did*.
 6. **There was a market near the station.** — *Había un mercado cerca de la estación.* — singular.
 7. **There were many people in the square.** — *Había mucha gente en la plaza.* — plural.
 8. **There wasn't any milk in the fridge.** — *No había leche en la nevera.* — negativa singular.
-9. **It was cold and windy that morning.** — *Hacía frío y viento esa mañana.* — tiempo atmosférico.
+9. **The weather was cold and windy that morning.** — *Hacía frío y viento esa mañana.* — tiempo atmosférico.
 10. **My grandparents were farmers.** — *Mis abuelos eran agricultores.* — profesión en pasado.
 
 ## 4. Errores típicos de hispanohablantes

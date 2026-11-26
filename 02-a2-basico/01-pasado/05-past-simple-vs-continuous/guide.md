@@ -57,7 +57,7 @@ El español hace este contraste con terminaciones: imperfecto para el fondo («c
 ## 3. Ejemplos
 
 1. **I was walking home when I saw Ana.** — *Caminaba a casa cuando vi a Ana.* — fondo + evento.
-2. **When the phone rang, I was cooking.** — *Cuando sonó el teléfono, estaba cocinando.* — *when* + simple.
+2. **When the phone suddenly rang, I was cooking.** — *Cuando sonó el teléfono de repente, estaba cocinando.* — *when* + simple.
 3. **While I was cooking, the phone rang.** — *Mientras cocinaba, sonó el teléfono.* — *while* + continuo.
 4. **She was driving when the light turned red.** — *Conducía cuando el semáforo se puso rojo.* — evento puntual.
 5. **We were having dinner when he arrived.** — *Estábamos cenando cuando llegó.* — fondo interrumpido.
@@ -82,14 +82,14 @@ El español hace este contraste con terminaciones: imperfecto para el fondo («c
 | when | /wen/ | cuando | + evento en simple |
 | while | /waɪl/ | mientras | + duración en continuo |
 | suddenly | /ˈsʌdənli/ | de repente | marca el evento |
-| interrupt | /ˌɪntəˈrʌpt/ | interrumpir | la acción que llega |
+| light | /laɪt/ | semáforo, luz | *the light turned red* |
 | notice | /ˈnəʊtɪs/ | notar | *I noticed…* |
-| realize | /ˈrɪəlaɪz/ | darse cuenta | *I realized…* |
+| turn red | /tɜːn red/ | ponerse rojo | *the light turned red* |
 | hear | /hɪə/ | oír | *I heard* |
 | ring | /rɪŋ/ | sonar | *the phone rang* |
-| crash | /kræʃ/ | chocar, estrellarse | evento brusco |
-| background | /ˈbækɡraʊnd/ | fondo | lo que ya pasaba |
-| at that moment | /ət ðæt ˈməʊmənt/ | en ese momento | ancla temporal |
+| start | /stɑːt/ | empezar | *it started to rain* |
+| noise | /nɔɪz/ | ruido | *I heard the noise* |
+| phone | /fəʊn/ | teléfono | *the phone rang* |
 | get dark | /ɡet dɑːk/ | oscurecer | *it got dark* |
 
 ## Fuentes

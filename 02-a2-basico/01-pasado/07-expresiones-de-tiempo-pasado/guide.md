@@ -86,13 +86,13 @@ El español dice «hace dos días» con *hace* delante; el inglés pone la canti
 | last week | /lɑːst wiːk/ | la semana pasada | sin artículo |
 | last year | /lɑːst jɪə/ | el año pasado | sin artículo |
 | ago | /əˈɡəʊ/ | hace (tiempo) | detrás de la cantidad |
-| the day before yesterday | /ðə deɪ bɪˈfɔːr ˈjestədeɪ/ | anteayer | pasado lejano |
+|  the day before yesterday | /ðə deɪ bɪˈfɔː ˈjestədeɪ/ | anteayer | pasado lejano |
 | the other day | /ði ˈʌðə deɪ/ | el otro día | fecha vaga |
 | a long time ago | /ə lɒŋ taɪm əˈɡəʊ/ | hace mucho tiempo | expresión fija |
-| in 2019 | /ɪn ˈtuː θaʊzənd ənd ˈnaɪntiːn/ | en 2019 | año concreto |
+| in 1990 | /ɪn ˌnaɪnˈtiːn ˈnaɪnti/ | en 1990 | año concreto |
 | yesterday morning | /ˈjestədeɪ ˈmɔːnɪŋ/ | ayer por la mañana | parte del día |
 | last summer | /lɑːst ˈsʌmə/ | el verano pasado | estación |
-| recently | /ˈriːsntli/ | recientemente | también con perfectos |
+| two hours ago | /tuː ˈaʊəz əˈɡəʊ/ | hace dos horas | cantidad + *ago* |
 
 ## Fuentes
 

@@ -95,7 +95,7 @@ En español, un verbo irregular lo es en todas las personas (*fui*, *fuiste*, *f
 | said | /sed/ | dije, dijo | de *say* |
 | came | /keɪm/ | vine, vino | de *come* |
 | found | /faʊnd/ | encontré, encontró | de *find* |
-| thought | /θɔːt/ | pensé, pensó | de *think* |
+| left | /left/ | me fui, salió | de *leave* |
 | bought | /bɔːt/ | compré, compró | de *buy* |
 | told | /təʊld/ | conté, contó | de *tell* |
 

@@ -61,16 +61,16 @@ El español niega y pregunta sin auxiliar: «No fui», «¿Fuiste?». El inglés
 
 ## 3. Ejemplos
 
-1. **I didn't go to work yesterday.** — *No fui a trabajar ayer.* — *didn't* + *go*, no *went*.
+1. **I didn't go to work two days ago.** — *No fui a trabajar hace dos días.* — *didn't* + *go*, no *went*.
 2. **She didn't like the food.** — *No le gustó la comida.* — el pasado está en *didn't*.
 3. **Did you enjoy the concert?** — *¿Disfrutaste el concierto?* — auxiliar delante del sujeto.
-4. **Did they arrive on time?** — *¿Llegaron a tiempo?* — *arrive* en forma base.
-5. **We didn't see anything.** — *No vimos nada.* — *anything* en frase negativa.
+4. **Did they arrive on time last night?** — *¿Llegaron a tiempo anoche?* — *arrive* en forma base.
+5. **We didn't see anything yesterday.** — *Ayer no vimos nada.* — *anything* en frase negativa.
 6. **Where did you go last weekend?** — *¿Adónde fuiste el fin de semana pasado?* — wh- + *did* + sujeto + base.
 7. **What did she say?** — *¿Qué dijo?* — *say*, no *said*.
-8. **Why didn't you call me?** — *¿Por qué no me llamaste?* — *didn't* también en preguntas negativas.
+8. **Why didn't you call me? Did anything happen?** — *¿Por qué no me llamaste? ¿Pasó algo?* — *didn't* también en preguntas negativas.
 9. **Yes, I did. / No, I didn't.** — *Sí. / No.* — respuesta corta sin repetir el verbo.
-10. **He didn't tell anyone.** — *No se lo dijo a nadie.* — *anyone*, no *nobody*.
+10. **He didn't tell anyone and we didn't go anywhere.** — *No se lo dijo a nadie y no fuimos a ningún sitio.* — *anyone* y *anywhere* en negativa.
 
 ## 4. Errores típicos de hispanohablantes
 

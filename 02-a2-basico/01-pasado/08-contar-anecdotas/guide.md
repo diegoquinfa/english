@@ -89,12 +89,12 @@ El español enlaza con «entonces», «luego» y «de repente»; el inglés pref
 | later | /ˈleɪtə/ | más tarde | con cantidad de tiempo |
 | suddenly | /ˈsʌdənli/ | de repente | interrupción |
 | luckily | /ˈlʌkɪli/ | por suerte | reacción positiva |
-| unfortunately | /ʌnˈfɔːtʃənətli/ | por desgracia | reacción negativa |
+| noise | /nɔɪz/ | ruido | *I heard a noise* |
 | in the end | /ɪn ði end/ | al final | resultado |
-| at first | /ət fɜːst/ | al principio | contraste con el final |
-| meanwhile | /ˈmiːnwaɪl/ | mientras tanto | acción paralela |
-| as soon as | /əz suːn əz/ | en cuanto | secuencia inmediata |
-| turn out | /tɜːn aʊt/ | resultar | *it turned out that…* |
+| empty | /ˈempti/ | vacío | descripción de escena |
+| wallet | /ˈwɒlɪt/ | cartera | objeto de la anécdota |
+| pick up | /pɪk ʌp/ | recoger | *I picked it up* |
+| miss | /mɪs/ | perder (un transporte) | *I missed my bus* |
 
 ## Fuentes
 
