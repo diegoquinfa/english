@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Comparaciones: comparativos, superlativos y adverbios
 - **Clase:** 3 de 9
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** expresar el grado máximo con la forma correcta.
 
