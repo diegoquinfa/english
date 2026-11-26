@@ -4,17 +4,17 @@
     python3 tools/batch.py --list              # todos los lotes con su estado
     python3 tools/batch.py --list --pending    # solo los que faltan
     python3 tools/batch.py <batch-id>          # brief completo para un lote
+    python3 tools/batch.py --next              # el siguiente lote pendiente
 
-Un lote es un grupo de clases de un mismo curso. Cada clase tiene cinco
-archivos: README.md, guide.md, practice.md, lesson.html y notes.md.
+Se escriben dos archivos por clase (`guide.md` y `practice.md`); `lesson.html`
+se genera con tools/render_lesson.py.
 """
 import json
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SIZE = {"01-a1-basico": 3, "02-a2-basico": 3}
-FILES = ["README.md", "guide.md", "practice.md", "lesson.html", "notes.md"]
+SIZE = {"01-a1-basico": 5, "02-a2-basico": 5}
 
 
 def load():
@@ -27,7 +27,7 @@ def batches():
     out = []
     for level in data["levels"]:
         for ci, course in enumerate(level["courses"], 1):
-            size = SIZE.get(level["dir"], 4)
+            size = SIZE.get(level["dir"], 6)
             classes = course["classes"]
             k = max(1, len(classes) // size)
             each = -(-len(classes) // k)
@@ -43,13 +43,10 @@ def class_dir(level, course, c):
     return os.path.join(ROOT, level["dir"], course["dir"], c["dir"])
 
 
-def path(level, course, c, name):
-    return os.path.join(class_dir(level, course, c), name)
-
-
 def is_done(level, course, c):
     try:
-        text = open(path(level, course, c, "guide.md"), encoding="utf-8").read()
+        text = open(os.path.join(class_dir(level, course, c), "guide.md"),
+                    encoding="utf-8").read()
     except FileNotFoundError:
         return False
     return "## 2. Explicación" in text
@@ -81,26 +78,23 @@ def brief(bid):
     print(f"\nNivel: {level['title']} ({level['dir']})")
     print(f"Curso: {course['title']} ({course['dir']})")
     print(f"Objetivo del curso: {course['goal']}")
-    print(f"\nEscribe el contenido completo de ESTAS {len(b['classes'])} clases, "
-          "cinco archivos por clase. No toques ningún otro archivo.\n")
+    print(f"\nEscribe el contenido de ESTAS {len(b['classes'])} clases. "
+          "Dos archivos por clase: guide.md y practice.md. "
+          "No toques ningún otro archivo.\n")
     print("Lee primero, completos:")
     print("- tools/CONTENT-SPEC.md")
+    print("- tools/PEDAGOGY.md")
     print("- NOTES.md")
     print(f"- {level['dir']}/{course['dir']}/README.md (orden y vecinos)")
-    print("- Una clase ya escrita del mismo nivel como modelo, si existe")
-    print("  (por ejemplo 01-a1-basico/01-fundamentos/01-el-alfabeto-y-deletrear/).")
+    print("- Una clase ya escrita del mismo nivel como modelo, si existe.")
     print("\n## Clases del lote\n")
     for i, c in enumerate(b["classes"], offset + 1):
         print(f"### {i}. {c['title']}")
-        print(f"- Carpeta: {c['dir']}/")
+        print(f"- Carpeta: {level['dir']}/{course['dir']}/{c['dir']}/")
         print(f"- Foco: {c['focus']}")
         print(f"- Clase {i} de {total}")
-        print("- Archivos:")
-        print(f"    - {c['dir']}/guide.md      (conocimiento: secciones 1–5 + Fuentes)")
-        print(f"    - {c['dir']}/practice.md   (secciones 0 y 6–10)")
-        print(f"    - {c['dir']}/lesson.html   (lección interactiva con quiz)")
-        print(f"    - {c['dir']}/README.md     (índice; actualiza Estado a escrita)")
-        print(f"    - {c['dir']}/notes.md      (déjalo como está)")
+        print(f"- Escribe: {c['dir']}/guide.md y {c['dir']}/practice.md")
+        print(f"- Cambia en {c['dir']}/README.md: Estado a escrita")
         if i > 1:
             print(f"- Anterior: ../{i - 1:02d}-{course['classes'][i - 2]['slug']}/README.md")
         if i < total:
@@ -108,25 +102,21 @@ def brief(bid):
         print()
 
     print("## Reglas de entrega\n")
-    print("1. `guide.md`: secciones 1–5 y Fuentes, con la explicación completa,")
-    print("   10 ejemplos, 5 errores ✗/✓ y tabla de vocabulario con IPA.")
-    print("2. `practice.md`: diagnóstico con respuestas, práctica A/B/C (5+5+5),")
-    print("   autoevaluación de 8 MCQ con respuestas razonadas, producción libre,")
-    print("   prompts de tutor y repaso espaciado.")
-    print("3. `lesson.html`: HTML válido y autocontenido que enlaza")
-    print("   `../../../assets/lesson.css` y `../../../assets/quiz.js`; incluye")
-    print("   objetivo, explicación, ejemplos, vocabulario y los 8 MCQ como")
-    print("   `<div class=\"quiz\" data-quiz data-explain=\"...\">` con botones")
-    print("   `data-opt` y exactamente uno `data-correct` por pregunta.")
-    print("4. `README.md`: conserva el encabezado y pon `- **Estado:** escrita`;")
-    print("   mantén la tabla de archivos y la ruta de estudio.")
-    print("5. `notes.md`: no lo toques.")
-    print("6. Español para explicar; inglés para ejemplos, vocabulario y ejercicios.")
-    print("7. Nada inventado. IPA británica por defecto. Ejercicios resolubles con la clase.")
-    print("8. No crees índices, no modifiques README de curso ni de nivel, no ejecutes")
-    print("   tools/build.py ni tools/restructure.py.")
-    print("9. Al final, verifica con `python3 tools/qa.py --batch <id>` y corrige lo que marque.")
-    print("\nResponde solo: lote, archivos escritos por clase, resultado del QA y dudas.")
+    print("1. `guide.md`: secciones 1–5 y Fuentes; explicación ≤ 700 palabras con")
+    print("   **Contraste con el español**, 10 ejemplos y tabla de 10–15 palabras con IPA.")
+    print("2. `practice.md`: diagnóstico con respuestas, A/B/C (5+5+5), 8 MCQ en el")
+    print("   formato exacto `N. Enunciado — a) … · b) … · c) … · d) …`, respuestas")
+    print("   `N. letra) … — explicación`, producción libre, prompts de tutor y repaso.")
+    print("3. Español para explicar; inglés para ejemplos, vocabulario y ejercicios.")
+    print("4. Una sola idea por clase; si no cabe en 35–45 min, avísalo (no la infles).")
+    print("5. No escribas `lesson.html`: se genera. No toques `notes.md` ni índices.")
+    print("6. Al terminar, por cada clase:")
+    print("     python3 tools/render_lesson.py <ruta-de-la-clase>")
+    print("   y después:")
+    print("     python3 tools/qa.py --batch <id>")
+    print("     python3 tools/test_quiz.py")
+    print("   Corrige todo `!!` y los avisos que puedas resolver.")
+    print("\nResponde solo: lote, clases escritas, resultado de los comandos y dudas.")
 
 
 if __name__ == "__main__":
@@ -135,5 +125,10 @@ if __name__ == "__main__":
         print(__doc__)
     elif args[0] == "--list":
         listing("--pending" in args)
+    elif args[0] == "--next":
+        for b in batches():
+            if status(b) < len(b["classes"]):
+                print(b["id"])
+                break
     else:
         brief(args[0])
