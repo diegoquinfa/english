@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 6 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasiva en presente y pasado](../01-pasiva-presente-pasado/README.md) · [Cantidad: cuantificadores](../../../../02-a2-basico/04-cantidad/README.md)
+- **Prerrequisitos:** [Pasiva en presente y pasado](../01-pasiva-presente-pasado/README.md) · [Cantidad: cuantificadores](../../../02-a2-basico/04-cantidad/README.md)
 - **Tiempo estimado:** 40 min
 > **Al terminar esta clase deberías poder:** leer y escribir titulares con pasiva.
 

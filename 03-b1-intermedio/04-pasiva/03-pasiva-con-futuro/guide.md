@@ -12,7 +12,7 @@
 
 ## 1. La idea en 60 segundos
 
-Para el futuro, la pasiva usa la forma futura de *be* más el participio: *will be announced* o *is going to be built*. El futuro se marca en *be*, no en el verbo principal. Así se habla de planes, promesas y predicciones cuando no importa quién actuará.
+Para el futuro, la pasiva usa un auxiliar futuro + *be* + participio: *will be announced* o *is going to be built*. El verbo principal queda en participio. Así se habla de planes, promesas y predicciones cuando no importa quién actuará.
 
 ## 2. Explicación
 
@@ -48,7 +48,7 @@ La diferencia es la misma que en activa. *Will* expresa una decisión en el mome
 
 ### 2.4 El error de forma
 
-El auxiliar futuro se pone en *be*, y el verbo principal queda en participio: *will be announced*, no *will be announce*. Tampoco se conjuga dos veces: *will is announced* y *is going to will be announced* no existen. En preguntas, solo el primer auxiliar va delante: *Will the meeting be recorded?*
+El auxiliar futuro va antes de *be*, y el verbo principal queda en participio: *will be announced*, no *will be announce*. Tampoco se conjuga dos veces: *will is announced* y *is going to will be announced* no existen. En preguntas, solo el primer auxiliar va delante: *Will the meeting be recorded?*
 
 ### 2.5 Con fechas y plazos
 
@@ -89,11 +89,11 @@ El español usa «se anunciará», «van a construir» o el presente con valor f
 | closed | /kləʊzd/ | cerrado | *will be closed* |
 | finished | /ˈfɪnɪʃt/ | terminado | *won't be finished* |
 | given | /ˈɡɪvn/ | dado | *will be given* |
-| held | /held/ | celebrado | *will be held* |
+| delivered | /dɪˈlɪvəd/ | entregado | *will be delivered* |
 | opened | /ˈəʊpənd/ | inaugurado | *going to be opened* |
 | published | /ˈpʌblɪʃt/ | publicado | *will be published* |
 | recorded | /rɪˈkɔːdɪd/ | grabado | *will be recorded* |
-| repaired | /rɪˈpeəd/ | reparado | *will be repaired* |
+| planted | /ˈplɑːntɪd/ | plantado | *is going to be planted* |
 | sent | /sent/ | enviado | *will be sent* |
 
 ## Fuentes

@@ -90,10 +90,10 @@ Si ves *is said to*, *is believed to* o *is thought to*, la traducción natural 
 | known | /nəʊn/ | sabido | *is known* |
 | expected | /ɪkˈspektɪd/ | esperado | *is expected* |
 | considered | /kənˈsɪdəd/ | considerado | *is considered* |
-| claimed | /kleɪmd/ | afirmado | *is claimed* |
-| rumoured | /ˈruːməd/ | rumoreado | *is rumoured* |
-| supposed | /səˈpəʊzd/ | supuesto | *is supposed to* |
-| estimated | /ˈestɪmeɪtɪd/ | estimado | *is estimated* |
+| abroad | /əˈbrɔːd/ | en el extranjero | *to be abroad* |
+| resigned | /rɪˈzaɪnd/ | dimitido | *to have resigned* |
+| guilty | /ˈɡɪlti/ | culpable | *thought to be guilty* |
+| genius | /ˈdʒiːniəs/ | genio | *said to be a genius* |
 | haunted | /ˈhɔːntɪd/ | encantado | *is said to be haunted* |
 
 ## Fuentes

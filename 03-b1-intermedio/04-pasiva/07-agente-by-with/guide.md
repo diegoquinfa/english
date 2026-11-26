@@ -89,9 +89,9 @@ El español usa «por» para el agente y «con» para el instrumento: «fue escr
 | by | /baɪ/ | por | + agente |
 | with | /wɪð/ | con | + instrumento |
 | agent | /ˈeɪdʒənt/ | agente | quien actúa |
-| instrument | /ˈɪnstrəmənt/ | instrumento | con lo que se actúa |
+| stone | /stəʊn/ | piedra | *broken with a stone* |
 | committee | /kəˈmɪti/ | comité | *by the committee* |
-| author | /ˈɔːθə/ | autor | *by the author* |
+| paint | /peɪnt/ | pintura | *covered with paint* |
 | written | /ˈrɪtn/ | escrito | *written by* |
 | covered | /ˈkʌvəd/ | cubierto | *covered with* |
 | filled | /fɪld/ | lleno | *filled with* |

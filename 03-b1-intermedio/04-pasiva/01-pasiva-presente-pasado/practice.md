@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 1 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasado simple](../../../../02-a2-basico/01-pasado/01-past-simple-regular/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
+- **Prerrequisitos:** [Pasado simple](../../../02-a2-basico/01-pasado/01-past-simple-regular/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
 - **Tiempo estimado:** 40 min
 > **Al terminar esta clase deberías poder:** transformar y producir pasivas básicas.
 

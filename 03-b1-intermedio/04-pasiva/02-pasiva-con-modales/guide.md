@@ -85,14 +85,14 @@ El español usa «se debe», «hay que», «se puede» o «debería ser»: «Hay
 | repaired | /rɪˈpeəd/ | reparado | *can be repaired* |
 | used | /juːzd/ | usado | *can't be used* |
 | worn | /wɔːn/ | llevado (ropa) | *can be worn* |
-| kept | /kept/ | guardado | *must be kept* |
+| allowed | /əˈlaʊd/ | permitido | *isn't allowed* |
 | paid | /peɪd/ | pagado | *has to be paid* |
 | checked | /tʃekt/ | revisado | *should be checked* |
 | booked | /bʊkt/ | reservado | *can be booked* |
 | cleaned | /kliːnd/ | limpiado | *must be cleaned* |
 | returned | /rɪˈtɜːnd/ | devuelto | *must be returned* |
-| delivered | /dɪˈlɪvəd/ | entregado | *can be delivered* |
-| finished | /ˈfɪnɪʃt/ | terminado | *has to be finished* |
+| changed | /tʃeɪndʒd/ | cambiado | *could be changed* |
+| fixed | /fɪkst/ | arreglado | *might be fixed* |
 
 ## Fuentes
 

@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 8 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasiva con modales](../02-pasiva-con-modales/README.md) · [Pasiva impersonal](../04-pasiva-impersonal/README.md) · [Have something done](../05-have-something-done/README.md)
+- **Prerrequisitos:** [Pasiva con modales](../02-pasiva-con-modales/README.md) · [Pasiva impersonal](../04-pasiva-impersonal/README.md) · [Have something done](../05-have-something-done/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
 - **Tiempo estimado:** 45 min
 > **Al terminar esta clase deberías poder:** elegir activa o pasiva según el foco.
 
@@ -111,9 +111,9 @@ C1. b · C2. a · C3. b · C4. b · C5. a
 ## 9. Preguntas para tu tutor IA
 
 1. "Give me twelve sentences to rewrite in the passive or active, explaining each choice."
-2. "Ask me to summarise the passive forms in the course and correct any gap."
+2. "Ask me to summarise the passive forms in the course."
 3. "Show me ten sentences where the passive hides responsibility and discuss the effect."
-4. "Test me on the difference between 'by' and 'with' inside passive sentences."
+4. "Test me on 'by' and 'with' inside passive sentences."
 5. "Role-play an editor: give me facts and ask me to choose the voice."
 
 ## 10. Repaso espaciado

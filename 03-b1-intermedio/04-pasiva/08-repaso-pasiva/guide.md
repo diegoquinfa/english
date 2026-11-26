@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 8 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasiva con modales](../02-pasiva-con-modales/README.md) · [Pasiva impersonal](../04-pasiva-impersonal/README.md) · [Have something done](../05-have-something-done/README.md)
+- **Prerrequisitos:** [Pasiva con modales](../02-pasiva-con-modales/README.md) · [Pasiva impersonal](../04-pasiva-impersonal/README.md) · [Have something done](../05-have-something-done/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
 - **Tiempo estimado:** 45 min
 > **Al terminar esta clase deberías poder:** elegir activa o pasiva según el foco.
 
@@ -96,15 +96,15 @@ El español evita la pasiva con «ser» y prefiere «se» o la activa: «Se cons
 |---|---|---|---|
 | passive | /ˈpæsɪv/ | pasiva | voz pasiva |
 | active | /ˈæktɪv/ | activa | voz activa |
-| agent | /ˈeɪdʒənt/ | agente | quien actúa |
-| subject | /ˈsʌbdʒɪkt/ | sujeto | inicia la frase |
-| object | /ˈɒbdʒɪkt/ | objeto | recibe la acción |
-| participle | /ˈpɑːtɪsɪpl/ | participio | tercera columna |
-| auxiliary | /ɔːɡˈzɪliəri/ | auxiliar | *be*, *have*, *will* |
-| focus | /ˈfəʊkəs/ | foco | información destacada |
-| headline | /ˈhedlaɪn/ | titular | noticia comprimida |
+| made | /meɪd/ | hecho | *was made* |
+| stolen | /ˈstəʊlən/ | robado | *has been stolen* |
+| signed | /saɪnd/ | firmado | *must be signed* |
+| published | /ˈpʌblɪʃt/ | publicado | *will be published* |
+| cancelled | /ˈkænsld/ | cancelado | *has been cancelled* |
+| arrested | /əˈrestɪd/ | detenido | *were arrested* |
+| repaired | /rɪˈpeəd/ | reparado | *had our car repaired* |
 | report | /rɪˈpɔːt/ | informe | texto formal |
-| service | /ˈsɜːvɪs/ | servicio | trabajo encargado |
+| built | /bɪlt/ | construido | *was built* |
 | formal | /ˈfɔːml/ | formal | registro cuidado |
 
 ## Fuentes

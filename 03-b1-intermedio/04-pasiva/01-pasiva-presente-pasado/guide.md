@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 1 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasado simple](../../../../02-a2-basico/01-pasado/01-past-simple-regular/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
+- **Prerrequisitos:** [Pasado simple](../../../02-a2-basico/01-pasado/01-past-simple-regular/README.md) · [Pasiva de presente perfecto](../../01-present-perfect-deep/07-present-perfect-passive/README.md)
 - **Tiempo estimado:** 40 min
 > **Al terminar esta clase deberías poder:** transformar y producir pasivas básicas.
 
@@ -96,15 +96,15 @@ El español usa «se» o «ser + participio»: «Se habla inglés» = *English i
 | built | /bɪlt/ | construido | *was built* |
 | written | /ˈrɪtn/ | escrito | *was written* |
 | made | /meɪd/ | fabricado | *is made* |
-| sold | /səʊld/ | vendido | *was sold* |
+| planted | /ˈplɑːntɪd/ | plantado | *were planted* |
 | stolen | /ˈstəʊlən/ | robado | *was stolen* |
-| repaired | /rɪˈpeəd/ | reparado | *is repaired* |
+| paid | /peɪd/ | pagado | *am paid* |
 | cleaned | /kliːnd/ | limpiado | *is cleaned* |
-| grown | /ɡrəʊn/ | cultivado | *is grown* |
+| closed | /kləʊzd/ | cerrado | *was closed* |
 | spoken | /ˈspəʊkən/ | hablado | *is spoken* |
 | sent | /sent/ | enviado | *was sent* |
 | checked | /tʃekt/ | revisado | *was checked* |
-| delivered | /dɪˈlɪvəd/ | entregado | *is delivered* |
+| cooked | /kʊkt/ | cocinado | *was cooked* |
 
 ## Fuentes
 

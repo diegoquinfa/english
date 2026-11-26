@@ -4,7 +4,7 @@
 - **Curso:** Voz pasiva
 - **Clase:** 6 de 8
 - **Estado:** escrita
-- **Prerrequisitos:** [Pasiva en presente y pasado](../01-pasiva-presente-pasado/README.md) · [Cantidad: cuantificadores](../../../../02-a2-basico/04-cantidad/README.md)
+- **Prerrequisitos:** [Pasiva en presente y pasado](../01-pasiva-presente-pasado/README.md) · [Cantidad: cuantificadores](../../../02-a2-basico/04-cantidad/README.md)
 - **Tiempo estimado:** 40 min
 > **Al terminar esta clase deberías poder:** leer y escribir titulares con pasiva.
 
@@ -81,13 +81,13 @@ El español también comprime: «Detenidos tres hombres tras el robo». Pero usa
 | injured | /ˈɪndʒəd/ | herido | *injured in a crash* |
 | held | /held/ | retenido | *man held over theft* |
 | approved | /əˈpruːvd/ | aprobado | *law approved* |
-| banned | /bænd/ | prohibido | *smoking banned* |
-| called off | /ˌkɔːld ˈɒf/ | suspendido | *match called off* |
-| delayed | /dɪˈleɪd/ | retrasado | *flight delayed* |
-| elected | /ɪˈlektɪd/ | elegido | *mayor elected* |
-| rescued | /ˈreskjuːd/ | rescatado | *climbers rescued* |
-| stolen | /ˈstəʊlən/ | robado | *car stolen* |
-| damaged | /ˈdæmɪdʒd/ | dañado | *roof damaged* |
+| found | /faʊnd/ | encontrado | *found safe* |
+| cancelled | /ˈkænsld/ | cancelado | *match cancelled* |
+| opened | /ˈəʊpənd/ | inaugurado | *hospital opened* |
+| announced | /əˈnaʊnst/ | anunciado | *decision announced* |
+| closed | /kləʊzd/ | cerrado | *road closed* |
+| cut | /kʌt/ | recortado | *jobs cut* |
+| missing | /ˈmɪsɪŋ/ | desaparecido | *missing child* |
 
 ## Fuentes
 

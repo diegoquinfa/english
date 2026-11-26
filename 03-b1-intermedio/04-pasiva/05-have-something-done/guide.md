@@ -71,15 +71,15 @@ El español usa «me corté el pelo», «me han reparado el coche» o «voy a qu
 
 | Inglés | IPA | Español | Nota |
 |---|---|---|---|
-| haircut | /ˈheəkʌt/ | corte de pelo | *have your hair cut* |
+| stolen | /ˈstəʊlən/ | robado | *had my wallet stolen* |
 | repaired | /rɪˈpeəd/ | reparado | *have your car repaired* |
 | painted | /ˈpeɪntɪd/ | pintado | *have your house painted* |
 | cleaned | /kliːnd/ | limpiado | *have your suit cleaned* |
 | checked | /tʃekt/ | revisado | *have your teeth checked* |
-| printed | /ˈprɪntɪd/ | impreso | *have your photos printed* |
+| taken | /ˈteɪkən/ | tomado (foto) | *had their photo taken* |
 | made | /meɪd/ | hecho | *have a suit made* |
 | delivered | /dɪˈlɪvəd/ | entregado | *have furniture delivered* |
-| fixed | /fɪkst/ | arreglado | *have a tap fixed* |
+| mechanic | /məˈkænɪk/ | mecánico | *a mechanic repaired it* |
 | cut | /kʌt/ | cortado | participio invariable |
 | serviced | /ˈsɜːvɪst/ | revisado (coche) | *have your car serviced* |
 | installed | /ɪnˈstɔːld/ | instalado | *have a shower installed* |
