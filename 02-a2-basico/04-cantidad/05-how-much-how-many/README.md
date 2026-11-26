@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Cantidad: cuantificadores y sustantivos
 - **Clase:** 5 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** preguntar por cantidad y responder con exactitud.
 

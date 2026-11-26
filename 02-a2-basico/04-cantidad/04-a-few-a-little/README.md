@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Cantidad: cuantificadores y sustantivos
 - **Clase:** 4 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** distinguir cantidad positiva de insuficiencia.
 
