@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Vocabulario temático A2
 - **Clase:** 10 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** recomendar y criticar contenido cultural.
 

@@ -3,7 +3,7 @@
 - **Nivel:** A2 · Básico
 - **Curso:** Vocabulario temático A2
 - **Clase:** 3 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** organizar un viaje de principio a fin.
 
