@@ -20,11 +20,11 @@ Tres decisiones, no una. ¿Contable singular y uno cualquiera? *a/an*, según el
 
 | Se escribe | Suena | Artículo |
 |---|---|---|
-| university | /ˌjuːnɪˈvɜːsɪti/ | **a** university |
-| hour | /ˈaʊə/ (h muda) | **an** hour |
-| honest | /ˈɒnɪst/ (h muda) | **an** honest man |
-| one-way | /ˈwʌn/ | **a** one-way street |
-| umbrella | /ʌmˈbrelə/ | **an** umbrella |
+| university | /ˌjuːnɪˈvɜːsɪti/ | a university |
+| hour | /ˈaʊə/ (h muda) | an hour |
+| honest | /ˈɒnɪst/ (h muda) | an honest man |
+| one-way | /ˈwʌn/ | a one-way street |
+| umbrella | /ʌmˈbrelə/ | an umbrella |
 
 **2. the: el oyente ya lo identifica.** Segunda mención (*I have a car. The car is old*), único en el contexto (*the sun*, *the door*), superlativos (*the best*), instrumentos (*play the guitar*), ríos y cordilleras (*the Amazon*, *the Andes*) y unos pocos países (*the UK*, *the United States*, *the Netherlands*).
 
@@ -34,9 +34,9 @@ Tres decisiones, no una. ¿Contable singular y uno cualquiera? *a/an*, según el
 
 ### Contraste con el español
 - **Profesiones.** "Soy profesor" → *I'm a teacher*. El inglés exige artículo; es el error número uno.
-- **Genéricos.** "Me gusta el café" → *I like coffee*; "Los perros son leales" → *Dogs are loyal*.
-- **Países con artículo.** "la India", "el Perú" pierden el artículo; el inglés solo lo añade a unos pocos.
-- **Género.** *un/una* marca género; *a/an* solo marca sonido: *a table*, *a boy*.
+- Genéricos. "Me gusta el café" → *I like coffee*; "Los perros son leales" → *Dogs are loyal*.
+- Países con artículo. "la India", "el Perú" pierden el artículo; el inglés solo lo añade a unos pocos.
+- Género. *un/una* marca género; *a/an* solo marca sonido: *a table*, *a boy*.
 - **Camas y escuelas.** "Voy a la cama" → *I go to bed*; "voy al colegio" → *I go to school*.
 
 ## 3. Ejemplos

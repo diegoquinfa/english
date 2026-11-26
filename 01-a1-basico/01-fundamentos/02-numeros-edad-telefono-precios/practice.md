@@ -65,9 +65,9 @@ C1. c · C2. b · C3. b · C4. b · C5. a
 3. «She ___ 25 years old.» — a) have · b) has · c) is · d) are
 4. ¿Qué número es /ˌθɜːˈtiːn/? — a) 13 · b) 30 · c) 33 · d) 3
 5. 100 en palabras… — a) hundred one · b) one hundreds · c) a hundred · d) one hundredth
-6. £5.99 se dice… — a) five point ninety-nine pounds · b) five pound ninety nine · c) ninety-nine five pounds · d) five pounds ninety-nine
+6. £5.99 se dice… — a) five pound ninety-nine · b) ninety-nine five pounds · c) five point ninety-nine · d) five pounds ninety-nine
 7. 21 se escribe… — a) twentyone · b) twenty and one · c) twenty one · d) twenty-one
-8. «¿Cuántos años tienes?» es… — a) How old are you? · b) How many years have you? · c) How years old are you? · d) How much old are you?
+8. «¿Cuántos años tienes?» es… — a) How old are you? · b) How old have you? · c) How years are you? · d) How much years old?
 
 <details><summary>Respuestas y por qué</summary>
 

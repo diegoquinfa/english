@@ -24,7 +24,7 @@ Para contar tu día necesitas tres piezas: **verbos de rutina** (*wake up, get d
 | Trabajo o estudios | *go to work / school*, *start work*, *have lunch*, *finish work* |
 | Tarde y noche | *go home*, *relax*, *have dinner*, *watch TV*, *go to bed*, *sleep* |
 
-Dos parejas que conviene no mezclar: ***wake up*** es abrir los ojos y ***get up*** es salir de la cama; ***go to bed*** es ir a dormir y ***sleep*** es dormir.
+Dos parejas que conviene no mezclar: *wake up* es abrir los ojos y *get up* es salir de la cama; *go to bed* es ir a dormir y *sleep* es dormir.
 
 ### 2.2 Las expresiones de tiempo
 
@@ -32,13 +32,13 @@ Dos parejas que conviene no mezclar: ***wake up*** es abrir los ojos y ***get up
 2. **in the + parte del día:** *in the morning*, *in the afternoon*, *in the evening*; pero **at night**, sin artículo: nunca *in the night* para una rutina.
 3. **on + día:** *on Mondays*, *on Saturday morning*.
 4. **every + periodo:** *every day*, *every week*, *every summer*. *Every day* se escribe en dos palabras.
-5. **once / twice / three times a week** (frecuencia exacta) y ***before* / *after* + actividad:** *twice a week*, *before breakfast*, *after work*, *after dinner*.
+5. once / twice / three times a week (frecuencia exacta) y *before / after* + actividad: *twice a week*, *before breakfast*, *after work*, *after dinner*.
 
 La expresión de tiempo suele ir al final: *I have lunch at one.* También puede abrir la frase para ordenar el relato: *In the morning, I have breakfast.*
 
 ### 2.3 Conectores para ordenar el día
 
-- **first** (primero), **then** (luego), **after that** (después de eso) y **finally** (por último): *First I wake up, then I have a shower. After that I have breakfast, and finally I go to work.*
+- first (primero), then (luego), after that (después de eso) y finally (por último): *First I wake up, then I have a shower. After that I have breakfast, and finally I go to work.*
 
 ### 2.4 El sujeto manda: forma base o -s
 
@@ -46,12 +46,12 @@ La rutina no cambia las reglas del presente simple. Con *I/you/we/they*, verbo b
 
 ### Contraste con el español
 
-- **«Desayunar» es un verbo; *have breakfast* es dos palabras.** Lo mismo con *have lunch* y *have dinner*. No se dice *I breakfast at seven*.
-- **«Me ducho» → *I have a shower*.** El inglés no usa pronombre reflexivo; el verbo es *have*.
-- **«Voy a casa» → *I go home*.** *Home* no lleva *to* ni artículo. «Voy a la cama» → *I go to bed*, sin *the*.
-- **«Por la mañana» → *in the morning*, pero «de noche» → *at night*.** La excepción de *night* es fija.
-- **«Los lunes» → *on Mondays*.** El plural del día lleva *on*, no *in*.
-- **«Todos los días» → *every day*.** En inglés son dos palabras; *everyday* junto es un adjetivo («cotidiano»).
+- «Desayunar» es un verbo; *have breakfast* es dos palabras. Lo mismo con *have lunch* y *have dinner*. No se dice *I breakfast at seven*.
+- «Me ducho» → *I have a shower*. El inglés no usa pronombre reflexivo; el verbo es *have*.
+- «Voy a casa» → *I go home*. *Home* no lleva *to* ni artículo. «Voy a la cama» → *I go to bed*, sin *the*.
+- «Por la mañana» → *in the morning*, pero «de noche» → *at night*. La excepción de *night* es fija.
+- «Los lunes» → *on Mondays*. El plural del día lleva *on*, no *in*.
+- «Todos los días» → *every day*. En inglés son dos palabras; *everyday* junto es un adjetivo («cotidiano»).
 
 ## 3. Ejemplos
 

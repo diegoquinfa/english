@@ -16,20 +16,20 @@ Cuatro demostrativos salen de cruzar dos ejes: **distancia** (cerca / lejos) y *
 
 ## 2. Explicación
 
-**1. La tabla completa.**
+La tabla completa.
 
 | | Singular | Plural |
 |---|---|---|
-| **Cerca** | **this** /ðɪs/ | **these** /ðiːz/ |
-| **Lejos** | **that** /ðæt/ | **those** /ðəʊz/ |
+| Cerca | **this** /ðɪs/ | **these** /ðiːz/ |
+| Lejos | **that** /ðæt/ | **those** /ðəʊz/ |
 
-**2. Concordancia y dos usos.** Singular con *is*, plural con *are*: *This is my bag.* · *These are my keys.* Como determinante va con sustantivo (*this book*, *those photos*); como pronombre va solo (*This is my book.* · *What's that?*).
+Concordancia y dos usos. Singular con *is*, plural con *are*: *This is my bag.* · *These are my keys.* Como determinante va con sustantivo (*this book*, *those photos*); como pronombre va solo (*This is my book.* · *What's that?*).
 
-**3. Cerca y lejos.** Cerca es lo que puedes tocar o tienes en la mano (*This is a good idea*); lejos, lo que está al otro lado de la sala, en una foto o ya pasó (*That was a good film*).
+Cerca y lejos. Cerca es lo que puedes tocar o tienes en la mano (*This is a good idea*); lejos, lo que está al otro lado de la sala, en una foto o ya pasó (*That was a good film*).
 
-**4. Presentar personas.** Con alguien al lado: *This is my friend Ana.* Por teléfono: *Hi, this is Diego.* · *Is that María?*
+Presentar personas. Con alguien al lado: *This is my friend Ana.* Por teléfono: *Hi, this is Diego.* · *Is that María?*
 
-**5. Pronunciación: this y these no son lo mismo.** El español tiende a decir *this* para los dos. Alarga la vocal y haz vibrar la *s* en *these*; si no, te entienden singular.
+**Pronunciación: this y these no son lo mismo.** El español tiende a decir *this* para los dos. Alarga la vocal y haz vibrar la *s* en *these*; si no, te entienden singular.
 
 | Palabra | Vocal | Final | Significado |
 |---|---|---|---|
@@ -37,10 +37,10 @@ Cuatro demostrativos salen de cruzar dos ejes: **distancia** (cerca / lejos) y *
 | these | /iː/ larga | /z/ sonora | estos (varios) |
 
 ### Contraste con el español
-- **Tres grados contra dos.** *este* → *this*; *ese* y *aquel* → *that*. El inglés no distingue "ese" de "aquel".
-- **Neutro sin forma propia.** "esto", "eso", "aquello" se resuelven con *this* y *that* solos.
-- **El plural cambia la palabra.** *este → estos* añade *-s*; *this → these* cambia vocal y consonante.
-- **Concordancia obligatoria.** *this books* no existe: el demostrativo copia el número del sustantivo.
+- Tres grados contra dos. *este* → *this*; *ese* y *aquel* → *that*. El inglés no distingue "ese" de "aquel".
+- Neutro sin forma propia. "esto", "eso", "aquello" se resuelven con *this* y *that* solos.
+- El plural cambia la palabra. *este → estos* añade *-s*; *this → these* cambia vocal y consonante.
+- Concordancia obligatoria. *this books* no existe: el demostrativo copia el número del sustantivo.
 
 ## 3. Ejemplos
 

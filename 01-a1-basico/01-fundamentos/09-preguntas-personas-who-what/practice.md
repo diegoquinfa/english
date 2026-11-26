@@ -62,23 +62,23 @@ C1. b · C2. c · C3. b · C4. b · C5. b
 
 1. *___ is that man?* — *He's my boss.* — a) What · b) Where · c) Who · d) Whose
 2. *___ is your office?* — *On the second floor.* — a) Who · b) What · c) Whose · d) Where
-3. *What's ___ name?* (de él) — a) her · b) his · c) its · d) their
+3. *What's ___ name?* (de él) — a) her · b) its · c) their · d) his
 4. *Where ___ your parents?* — a) is · b) am · c) are · d) be
 5. *What's your job? — ___* — a) I'm engineer. · b) I'm an engineer. · c) I engineer. · d) I'm a engineer.
 6. *___ is Ana?* — *She's at work.* — a) Who · b) What · c) Where · d) Whose
-7. *Who's that? — ___* — a) Is my sister. · b) She's my sister. · c) My sister is she. · d) Hers my sister.
-8. *___ phone is this?* — a) Who's · b) Who · c) Whose · d) What's
+7. *Who's that? — ___* — a) Is my sister. · b) She's my sister. · c) Hers my sister. · d) My sister she.
+8. *___ phone is this?* — a) Whose · b) Who's · c) Who · d) What's
 
 <details><summary>Respuestas y por qué</summary>
 
 1. c) Who — se pregunta por una persona, y la respuesta es una persona.
 2. d) Where — la respuesta *on the second floor* es un lugar.
-3. b) his — el dueño es un hombre (clase 7).
+3. d) his — el dueño es un hombre (clase 7).
 4. c) are — *parents* es plural.
 5. b) I'm an engineer. — profesión con artículo y *an* ante vocal.
 6. c) Where — *at work* responde a un lugar.
 7. b) She's my sister. — la respuesta necesita sujeto y verbo.
-8. c) Whose — *who's* sería *who is* y no pregunta el dueño.
+8. a) Whose — *who's* sería *who is* y no pregunta el dueño.
 
 </details>
 

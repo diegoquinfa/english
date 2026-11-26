@@ -16,30 +16,30 @@ El posesivo inglés mira al **dueño**, no al objeto. Si el dueño es hombre, *h
 
 ## 2. Explicación
 
-**1. Una forma por persona, invariable.**
+Una forma por persona, invariable.
 
 | Persona | Posesivo | Ejemplo |
 |---|---|---|
-| I | **my** | *my phone* |
-| you | **your** | *your name* |
-| he | **his** | *his office* |
-| she | **her** | *her bag* |
-| it | **its** | *its colour* |
-| we | **our** | *our house* |
-| they | **their** | *their children* |
+| I | my | *my phone* |
+| you | your | *your name* |
+| he | his | *his office* |
+| she | her | *her bag* |
+| it | its | *its colour* |
+| we | our | *our house* |
+| they | their | *their children* |
 
-**2. Concuerdan con el dueño, no con la cosa.** *Tom loves **his** job.* · *Ana loves **her** job.* El trabajo es el mismo; cambia quién es el dueño. Y no cambian en plural: *my book* → *my books*, *her key* → *her keys*.
+Concuerdan con el dueño, no con la cosa. *Tom loves **his** job.* · *Ana loves **her** job.* El trabajo es el mismo; cambia quién es el dueño. Y no cambian en plural: *my book* → *my books*, *her key* → *her keys*.
 
-**3. Nunca van con artículo.** *my car*, no *the my car*; *a my friend* no existe.
+Nunca van con artículo. *my car*, no *the my car*; *a my friend* no existe.
 
-**4. its = de una cosa; it's = it is.** *The company changed **its** logo.* · ***It's** cold.* Si puedes decir *it is*, escribe *it's*. *your* cubre tú, usted y vosotros, y *their* vale también para un dueño desconocido: *Someone left **their** umbrella.*
+its = de una cosa; it's = it is. *The company changed **its** logo.* · ***It's** cold.* Si puedes decir *it is*, escribe *it's*. *your* cubre tú, usted y vosotros, y *their* vale también para un dueño desconocido: *Someone left their umbrella.*
 
 ### Contraste con el español
-- **"Su" es ambiguo; el inglés obliga a elegir.** "Su madre" puede ser *his mother*, *her mother*, *their mother* o *your mother*.
-- **Sin variación de número.** "mis libros" → *my books*; "nuestras casas" → *our houses*.
-- **Sin artículo doble.** "el mi coche" no existe en inglés: *my car* y punto.
-- **Partes del cuerpo y ropa.** "Me lavo las manos" → *I wash **my** hands*; "Se puso el abrigo" → *He put on **his** coat*.
-- **"your" no distingue tratamiento.** Es tú, usted y vosotros a la vez.
+- "Su" es ambiguo; el inglés obliga a elegir. "Su madre" puede ser *his mother*, *her mother*, *their mother* o *your mother*.
+- Sin variación de número. "mis libros" → *my books*; "nuestras casas" → *our houses*.
+- Sin artículo doble. "el mi coche" no existe en inglés: *my car* y punto.
+- Partes del cuerpo y ropa. "Me lavo las manos" → *I wash my hands*; "Se puso el abrigo" → *He put on his coat*.
+- "your" no distingue tratamiento. Es tú, usted y vosotros a la vez.
 
 ## 3. Ejemplos
 

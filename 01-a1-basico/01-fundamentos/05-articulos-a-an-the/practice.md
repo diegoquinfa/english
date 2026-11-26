@@ -57,57 +57,23 @@ C1. a) a / a · C2. b) an · C3. c) The · C4. b) the · C5. a) a
 
 ## 7. Autoevaluación
 
-Elige una sola respuesta.
-
-1. ___ apple a day is good for you.
-   - a) An
-   - b) A
-   - c) The
-   - d) —
-2. He works in ___ hospital in Madrid.
-   - a) an
-   - b) the
-   - c) a
-   - d) —
-3. Look at ___ moon!
-   - a) a
-   - b) the
-   - c) an
-   - d) —
-4. ___ Spanish is easy for me.
-   - a) A
-   - b) An
-   - c) The
-   - d) —
-5. She is ___ engineer.
-   - a) an
-   - b) a
-   - c) the
-   - d) —
-6. I go to ___ work by ___ bus.
-   - a) the / a
-   - b) a / the
-   - c) — / —
-   - d) the / the
-7. We stayed in ___ hotel near ___ airport.
-   - a) a / the
-   - b) the / a
-   - c) an / the
-   - d) a / a
-8. ___ dogs next door are noisy.
-   - a) A
-   - b) The
-   - c) An
-   - d) —
+1. *___ apple a day is good for you.* — a) An · b) A · c) The · d) sin artículo
+2. *He works in ___ hospital in Madrid.* — a) an · b) the · c) a · d) sin artículo
+3. *Look at ___ moon!* — a) a · b) the · c) an · d) sin artículo
+4. *___ Spanish is easy for me.* — a) A · b) An · c) The · d) sin artículo
+5. *She is ___ engineer.* — a) an · b) a · c) the · d) sin artículo
+6. *I go to ___ work by ___ bus.* — a) the / a · b) a / the · c) sin / sin · d) the / the
+7. *We stayed in ___ hotel near ___ airport.* — a) a / the · b) the / a · c) an / the · d) a / a
+8. *___ dogs next door are noisy.* — a) A · b) The · c) An · d) sin artículo
 
 <details><summary>Respuestas y por qué</summary>
 
 1. a) An — sonido vocálico /æ/, genérico singular.
 2. c) a — un hospital cualquiera, primera mención.
 3. b) the — único en el contexto.
-4. d) — — los idiomas van sin artículo.
+4. d) sin artículo — los idiomas van sin artículo.
 5. a) an — /ˌen/ vocálico.
-6. c) — / — — *go to work* y *by bus* son fijas.
+6. c) sin / sin — *go to work* y *by bus* son fijas.
 7. a) a / the — hotel nuevo, aeropuerto conocido.
 8. b) The — identifica unos perros concretos.
 

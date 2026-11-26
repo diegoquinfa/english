@@ -18,11 +18,11 @@ Esta clase no enseña gramática nueva: junta todo el curso en un texto. Para de
 
 ### 2.1 La estructura de un texto de rutinas
 
-1. **Quién es y dónde vive:** *My name is Laura and I live in Valencia.*
-2. **La mañana:** *I get up at seven and have breakfast at home.*
-3. **El trabajo o los estudios:** *I start work at nine and have lunch at one.*
-4. **La tarde y la noche:** *In the evening, I relax and cook dinner. I go to bed at eleven.*
-5. **Frecuencia o cierre:** *I usually walk to work, but I never work at the weekend.* Para la segunda persona, repite el mismo orden y añade una frase de contraste al final: *My brother Tom is different.*
+1. Quién es y dónde vive: *My name is Laura and I live in Valencia.*
+2. La mañana: *I get up at seven and have breakfast at home.*
+3. El trabajo o los estudios: *I start work at nine and have lunch at one.*
+4. La tarde y la noche: *In the evening, I relax and cook dinner. I go to bed at eleven.*
+5. Frecuencia o cierre: *I usually walk to work, but I never work at the weekend.* Para la segunda persona, repite el mismo orden y añade una frase de contraste al final: *My brother Tom is different.*
 
 ### 2.2 Un modelo breve
 

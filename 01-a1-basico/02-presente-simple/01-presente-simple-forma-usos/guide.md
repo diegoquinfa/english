@@ -18,11 +18,11 @@ El presente simple describe lo que haces siempre o casi siempre: rutinas, costum
 
 ### 2.1 Cuándo se usa
 
-1. **Rutinas y hábitos.** Lo que haces con regularidad: *I get up at seven.*
-2. **Gustos y estados.** Lo que te gusta o cómo vives: *I like coffee.* / *We live in Valencia.*
-3. **Situaciones estables.** No cambian de un día a otro: *They work in a school.*
-4. **Horarios y programas.** *The film starts at eight.* (el sujeto es singular, por eso *starts*; la terminación se estudia en la clase 2).
-5. **Lo que no hace.** No describe lo que ocurre en este momento: eso es el presente continuo, que verás más adelante. *I work* es «trabajo», no «estoy trabajando».
+1. Rutinas y hábitos. Lo que haces con regularidad: *I get up at seven.*
+2. Gustos y estados. Lo que te gusta o cómo vives: *I like coffee.* / *We live in Valencia.*
+3. Situaciones estables. No cambian de un día a otro: *They work in a school.*
+4. Horarios y programas. *The film starts at eight.* (el sujeto es singular, por eso *starts*; la terminación se estudia en la clase 2).
+5. Lo que no hace. No describe lo que ocurre en este momento: eso es el presente continuo, que verás más adelante. *I work* es «trabajo», no «estoy trabajando».
 
 ### 2.2 La forma con I, you, we, they
 

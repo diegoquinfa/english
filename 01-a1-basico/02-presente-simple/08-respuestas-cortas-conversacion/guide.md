@@ -31,9 +31,9 @@ Una respuesta corta no repite el verbo principal: repite el **auxiliar** de la p
 ### 2.2 Las cuatro reglas
 
 1. **Se repite el auxiliar de la pregunta**, no otro: *Do…? → do*; *Does…? → does*; *Are…? → am/is/are*.
-2. **Se usa un pronombre**, nunca el nombre: *Does Anna work here? → Yes, she does.*
-3. **La respuesta afirmativa no se contrae:** *Yes, I am* (no *Yes, I'm*), *Yes, he does* (no *Yes, he's*).
-4. **La respuesta negativa sí se contrae:** *No, I'm not*, *No, he doesn't*, *No, they aren't*.
+2. Se usa un pronombre, nunca el nombre: *Does Anna work here? → Yes, she does.*
+3. La respuesta afirmativa no se contrae: *Yes, I am* (no *Yes, I'm*), *Yes, he does* (no *Yes, he's*).
+4. La respuesta negativa sí se contrae: *No, I'm not*, *No, he doesn't*, *No, they aren't*.
 
 ### 2.3 Responder y seguir hablando
 
@@ -48,10 +48,10 @@ Regla: **Me too** responde a una frase afirmativa; **Me neither**, a una negativ
 
 ### Contraste con el español
 
-- **«Sí» no basta y el verbo no se repite.** El español responde «Sí» o «No»; el inglés necesita el auxiliar: *Yes, I do*, no *Yes, I work*.
-- **«Yo también» → *Me too*; «yo tampoco» → *Me neither*.** No se traducen palabra por palabra.
-- **La afirmativa no se contrae.** *Yes, I'm* es un error típico; se dice *Yes, I am*.
-- **Con *be* se repite *be*.** «¿Estás cansado? — Sí» → *Are you tired? — Yes, I am.*
+- «Sí» no basta y el verbo no se repite. El español responde «Sí» o «No»; el inglés necesita el auxiliar: *Yes, I do*, no *Yes, I work*.
+- «Yo también» → *Me too*; «yo tampoco» → *Me neither*. No se traducen palabra por palabra.
+- La afirmativa no se contrae. *Yes, I'm* es un error típico; se dice *Yes, I am*.
+- Con *be* se repite *be*. «¿Estás cansado? — Sí» → *Are you tired? — Yes, I am.*
 
 ## 3. Ejemplos
 

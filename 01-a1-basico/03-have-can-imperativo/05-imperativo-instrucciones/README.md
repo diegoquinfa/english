@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Have, can, there is y el imperativo
 - **Clase:** 5 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** dar instrucciones y consejos sin sonar grosero.
 

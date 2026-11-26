@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Have, can, there is y el imperativo
 - **Clase:** 7 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** unir ideas y dar razones con cuatro conectores.
 

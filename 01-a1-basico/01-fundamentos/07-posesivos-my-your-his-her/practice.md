@@ -57,46 +57,14 @@ C1. b) his · C2. b) It's · C3. a) their · C4. b) my · C5. b) her
 
 ## 7. Autoevaluación
 
-1. María is at home with ___ children.
-   - a) his
-   - b) her
-   - c) its
-   - d) their
-2. ___ car is in the garage. (de nosotros)
-   - a) Our
-   - b) Your
-   - c) Their
-   - d) His
-3. The dog is in ___ bed.
-   - a) it's
-   - b) his
-   - c) its
-   - d) her
-4. Peter and ___ wife work here.
-   - a) her
-   - b) his
-   - c) their
-   - d) its
-5. *Is this your phone?* — *Yes, it's ___ phone.*
-   - a) my
-   - b) our
-   - c) his
-   - d) me
-6. ___ hands are cold. (de ti)
-   - a) His
-   - b) Your
-   - c) Its
-   - d) Their
-7. *Where is Ana?* — *She's in ___ office.*
-   - a) his
-   - b) her
-   - c) its
-   - d) our
-8. The students opened ___ books.
-   - a) his
-   - b) its
-   - c) her
-   - d) their
+1. María is at home with ___ children. — a) his · b) her · c) its · d) their
+2. ___ car is in the garage. (de nosotros) — a) Our · b) Your · c) Their · d) His
+3. The dog is in ___ bed. — a) it's · b) his · c) its · d) her
+4. Peter and ___ wife work here. — a) her · b) his · c) their · d) its
+5. *Is this your phone?* — *Yes, it's ___ phone.* — a) my · b) our · c) his · d) me
+6. ___ hands are cold. (de ti) — a) His · b) Its · c) Your · d) Their
+7. *Where is Ana?* — *She's in ___ office.* — a) his · b) her · c) its · d) our
+8. The students opened ___ books. — a) his · b) its · c) her · d) their
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -105,7 +73,7 @@ C1. b) his · C2. b) It's · C3. a) their · C4. b) my · C5. b) her
 3. c) its — animal, y con sustantivo: sin apóstrofo.
 4. b) his — Peter es el dueño; *wife* no cambia nada.
 5. a) my — el dueño del teléfono es quien habla.
-6. b) Your — *tú*, sin distinguir tratamiento.
+6. c) Your — *tú*, sin distinguir tratamiento.
 7. b) her — Ana es mujer.
 8. d) their — varios estudiantes, varios libros.
 

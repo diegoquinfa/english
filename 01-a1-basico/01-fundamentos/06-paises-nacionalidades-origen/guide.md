@@ -37,10 +37,10 @@ Dos piezas y un verbo: *I'm from* + país, o *I'm* + nacionalidad. Las dos son c
 
 ### Contraste con el español
 - **Mayúsculas.** Países, nacionalidades e idiomas siempre con mayúscula: *Spanish*, no *spanish*. En español van en minúscula.
-- **Sin género ni número.** *Spanish* sirve para hombre, mujer, uno o veinte; "española", "españolas" desaparecen.
-- **Sin artículo.** "Soy español" → *I'm Spanish*; para el grupo, *Spanish people*.
-- **Preposición al final.** "¿De dónde eres?" pone *de* delante; *Where are you from?* lo deja al final.
-- **Países con artículo.** "la India", "el Perú", "la Argentina" pierden el artículo; el inglés solo se lo pone a unos pocos.
+- Sin género ni número. *Spanish* sirve para hombre, mujer, uno o veinte; "española", "españolas" desaparecen.
+- Sin artículo. "Soy español" → *I'm Spanish*; para el grupo, *Spanish people*.
+- Preposición al final. "¿De dónde eres?" pone *de* delante; *Where are you from?* lo deja al final.
+- Países con artículo. "la India", "el Perú", "la Argentina" pierden el artículo; el inglés solo se lo pone a unos pocos.
 
 ## 3. Ejemplos
 

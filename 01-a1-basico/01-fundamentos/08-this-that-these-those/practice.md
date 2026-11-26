@@ -57,46 +57,14 @@ C1. b) These · C2. c) That · C3. b) this · C4. c) Those · C5. a) this
 
 ## 7. Autoevaluación
 
-1. *What are ___?* — *They're my keys.*
-   - a) this
-   - b) that
-   - c) these
-   - d) it
-2. ___ is my car, over there.
-   - a) These
-   - b) That
-   - c) This
-   - d) Those
-3. *Are ___ your glasses?* — *Yes, they are.*
-   - a) these
-   - b) this
-   - c) that
-   - d) it
-4. Look at ___ photos here in my hand.
-   - a) that
-   - b) this
-   - c) those
-   - d) these
-5. ___ are her children, next to her.
-   - a) This
-   - b) That
-   - c) Those
-   - d) It
-6. *Hi, ___ is Ana.* (por teléfono)
-   - a) these
-   - b) those
-   - c) this
-   - d) that
-7. ___ book on my desk is very old.
-   - a) These
-   - b) Those
-   - c) This
-   - d) They
-8. I don't like ___ shoes in the window over there.
-   - a) this
-   - b) that
-   - c) these
-   - d) those
+1. *What are ___?* — *They're my keys.* — a) this · b) that · c) these · d) it
+2. ___ is my car, over there. — a) These · b) That · c) This · d) Those
+3. *Are ___ your glasses?* — *Yes, they are.* — a) these · b) this · c) that · d) it
+4. Look at ___ photos here in my hand. — a) that · b) this · c) those · d) these
+5. ___ are her children, next to her. — a) This · b) That · c) Those · d) It
+6. *Hi, ___ is Ana.* (por teléfono) — a) these · b) those · c) this · d) that
+7. ___ book on my desk is very old. — a) This · b) These · c) Those · d) They
+8. I don't like ___ shoes in the window over there. — a) this · b) that · c) these · d) those
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -106,7 +74,7 @@ C1. b) These · C2. c) That · C3. b) this · C4. c) Those · C5. a) this
 4. d) these — "here in my hand" es cerca y plural.
 5. c) Those — varios y a cierta distancia.
 6. c) this — fórmula fija para identificarte al teléfono.
-7. c) This — un libro, en tu mesa.
+7. a) This — un libro, en tu mesa.
 8. d) those — varios y en el escaparate, lejos.
 
 </details>

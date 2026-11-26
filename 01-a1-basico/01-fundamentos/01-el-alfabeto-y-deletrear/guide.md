@@ -55,7 +55,7 @@ Cada letra inglesa tiene un **nombre** que no coincide con el sonido que represe
 | `_` | underscore | *ana underscore lopez* |
 | `-` | hyphen | *ana hyphen lopez* |
 
-En los teléfonos se lee dígito a dígito, en grupos, y el 0 se dice **oh** (*oh-seven-seven*) o **zero** en contextos formales.
+En los teléfonos se lee dígito a dígito, en grupos, y el 0 se dice **oh** (*oh-seven-seven*) o zero en contextos formales.
 
 ### Contraste con el español
 

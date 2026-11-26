@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Have, can, there is y el imperativo
 - **Clase:** 2 de 7
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** reconocer y usar have got en afirmativa, negativa y pregunta.
 

@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Descripciones: personas, lugares y familia
 - **Clase:** 2 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** ordenar varios adjetivos antes de un sustantivo.
 

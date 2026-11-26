@@ -64,9 +64,9 @@ C1. a · C2. c · C3. b · C4. b · C5. b
 2. ¿Cómo se dice `@` en un correo? — a) at · b) dot · c) dash · d) small
 3. «Double T» significa… — a) T T · b) T E · c) T W · d) T I
 4. ¿Qué letra se confunde con G al oído? — a) C · b) J · c) K · d) Z
-5. Para pedir el deletreo dices… — a) How do you spell it? · b) How do you write it? · c) How do you say it? · d) How do you read it?
+5. Para pedir el deletreo dices… — a) Spell it, please. · b) Write it, please. · c) Say it, please. · d) Read it, please.
 6. La Z británica se llama… — a) zee · b) zed · c) zeta · d) zay
-7. «A as in Anna» sirve para… — a) anclar la letra oída · b) separar dos palabras · c) marcar la sílaba tónica · d) indicar una mayúscula
+7. «A as in Anna» sirve para… — a) anclar una letra · b) separar dos palabras · c) marcar la sílaba · d) indicar mayúscula
 8. ¿Qué símbolo es un *hyphen*? — a) `_` · b) `-` · c) `.` · d) `@`
 
 <details><summary>Respuestas y por qué</summary>
@@ -75,9 +75,9 @@ C1. a · C2. c · C3. b · C4. b · C5. b
 2. a) at — es la palabra inglesa para la arroba.
 3. a) T T — *double* indica que la letra se repite.
 4. b) J — /dʒiː/ y /dʒeɪ/ solo se distinguen por la vocal final.
-5. a) How do you spell it? — *spell* es deletrear; *write* es escribir a mano.
+5. a) Spell it, please. — *spell* es deletrear; *write* es escribir a mano.
 6. b) zed — /zed/ en Reino Unido, /ziː/ en Estados Unidos.
-7. a) anclar la letra oída — una palabra conocida desambigua el nombre.
+7. a) anclar una letra — una palabra conocida desambigua el nombre.
 8. b) `-` — el guion corto; `_` es *underscore*.
 
 </details>

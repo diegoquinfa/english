@@ -62,7 +62,7 @@ Con la estación se usa **in**, sin artículo en el uso normal: *in spring*, *in
 - **Británico:** *the fifth of May*; escrita `5 May` o `5th May` (día-mes). **Americano:** *May fifth*; escrita `May 5` (mes-día).
 - **Años:** en dos pares. 2026 = *twenty twenty-six*; 1999 = *nineteen ninety-nine*; 2005 = *two thousand and five*.
 - **on** + día, fecha o día concreto: *on Monday*, *on 5 May*, *on my birthday*.
-- **in** + mes, año o estación: *in May*, *in 2026*, *in winter*. **at** + hora exacta y *night*: *at seven o'clock*, *at night* (clase 11).
+- **in** + mes, año o estación: *in May*, *in 2026*, *in winter*. at + hora exacta y *night*: *at seven o'clock*, *at night* (clase 11).
 
 ### Contraste con el español
 

@@ -48,24 +48,24 @@ C1. a · C2. b · C3. c · C4. b · C5. b
 
 ## 7. Autoevaluación
 
-1. *It's a quarter past six.* ¿Qué hora es? — a) 6:15 · b) 6:45 · c) 5:45 · d) 6:30
+1. *It's a quarter past six.* ¿Qué hora es? — a) 6:45 · b) 5:45 · c) 6:15 · d) 6:30
 2. *It's ten to four.* ¿Qué hora es? — a) 4:10 · b) 3:50 · c) 4:50 · d) 3:10
 3. ¿Cómo se dice 7:00? — a) seven o'clock · b) seven hours · c) seven o'clock thirty · d) seven and zero
 4. *The film starts ___ eight o'clock.* — a) in · b) on · c) at · d) of
 5. *___ time is it?* — a) What · b) How · c) Which · d) When
-6. 8:45 se dice… — a) a quarter to nine · b) a quarter past nine · c) half past eight · d) nine to quarter
-7. *It's noon.* Significa… — a) 12:00 del mediodía · b) 12:00 de la noche · c) 13:00 · d) 11:00 de la mañana
+6. 8:45 se dice… — a) quarter past nine · b) half past eight · c) nine to quarter · d) quarter to nine
+7. *It's noon.* Significa… — a) 12:00 · b) 00:00 · c) 13:00 · d) 11:00
 8. *It's nine ___ night.* — a) in the · b) at · c) on · d) of
 
 <details><summary>Respuestas y por qué</summary>
 
-1. a) 6:15 — *a quarter past* son quince minutos después.
+1. c) 6:15 — *a quarter past* son quince minutos después.
 2. b) 3:50 — *to four* cuenta hacia las cuatro.
 3. a) seven o'clock — *o'clock* con la hora exacta.
 4. c) at — la hora lleva *at*.
 5. a) What — la fórmula fija es *What time is it?*
-6. a) a quarter to nine — faltan quince para las nueve.
-7. a) 12:00 del mediodía — *noon* es mediodía.
+6. d) quarter to nine — faltan quince para las nueve.
+7. a) 12:00 — *noon* es mediodía, las doce del día.
 8. b) at — *at night*, sin artículo.
 
 </details>

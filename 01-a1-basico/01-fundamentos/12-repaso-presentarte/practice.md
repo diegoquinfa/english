@@ -61,23 +61,23 @@ C1. b · C2. a · C3. a · C4. b · C5. b
 ## 7. Autoevaluación
 
 1. *I ___ a student.* — a) is · b) am · c) are · d) be
-2. *She's from Japan. She's ___ .* — a) Japan · b) Japanese · c) the Japan · d) a Japanese
+2. *She's from Japan. She's ___ .* — a) Japan · b) the Japan · c) Japanese · d) a Japanese
 3. *I'm thirty ___ old.* — a) years · b) year · c) age · d) ages
 4. *Tom is in ___ office.* — a) her · b) his · c) their · d) its
-5. *The meeting is ___ Monday.* — a) in · b) on · c) at · d) of
-6. *___ is your job?* — a) Who · b) What · c) Where · d) Whose
-7. *It's half ___ six.* — a) to · b) past · c) and · d) of
+5. *The meeting is ___ Monday.* — a) in · b) at · c) on · d) of
+6. *___ is your job?* — a) What · b) Who · c) Where · d) Whose
+7. *It's half ___ six.* — a) to · b) and · c) of · d) past
 8. *___ your name? — It's Ana.* — a) How is · b) What's · c) Who's · d) Where's
 
 <details><summary>Respuestas y por qué</summary>
 
 1. b) am — *I* con *am* (clase 3).
-2. b) Japanese — nacionalidad como adjetivo, con mayúscula (clase 6).
+2. c) Japanese — nacionalidad como adjetivo, con mayúscula (clase 6).
 3. a) years — *years old* es la fórmula fija (clase 2).
 4. b) his — Tom es hombre (clase 7).
-5. b) on — días con *on* (clase 10).
-6. b) What — *What's your job?* (clase 9).
-7. b) past — *half* solo va con *past* (clase 11).
+5. c) on — días con *on* (clase 10).
+6. a) What — *What's your job?* (clase 9).
+7. d) past — *half* solo va con *past* (clase 11).
 8. b) What's — el nombre se pregunta con *what* (clase 9).
 
 </details>

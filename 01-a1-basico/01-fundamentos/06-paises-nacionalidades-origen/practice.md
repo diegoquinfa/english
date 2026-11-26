@@ -57,46 +57,14 @@ C1. b) are · C2. b) the · C3. a) Colombian · C4. b) What · C5. c) British
 
 ## 7. Autoevaluación
 
-1. Where ___ she from?
-   - a) are
-   - b) am
-   - c) is
-   - d) be
-2. They're from Brazil. They're ___.
-   - a) Brazil
-   - b) Brazilians
-   - c) Brazilian
-   - d) Brasileño
-3. My first language ___ Spanish.
-   - a) are
-   - b) am
-   - c) be
-   - d) is
-4. ___ United States is a big country.
-   - a) A
-   - b) An
-   - c) The
-   - d) —
-5. He's from ___.
-   - a) the Japan
-   - b) Japanese
-   - c) Japan
-   - d) a Japan
-6. *Is she Italian?* — *No, she ___. She's Swiss.*
-   - a) isn't
-   - b) aren't
-   - c) am not
-   - d) don't
-7. I'm from Lima, so I'm ___.
-   - a) Peru
-   - b) Peruvian
-   - c) Peruvians
-   - d) Peruano
-8. My mother is from France. She's ___.
-   - a) Franch
-   - b) France
-   - c) the French
-   - d) French
+1. Where ___ she from? — a) are · b) am · c) is · d) be
+2. They're from Brazil. They're ___. — a) Brazil · b) Brazilians · c) Brazilian · d) Brasileño
+3. My first language ___ Spanish. — a) are · b) am · c) be · d) is
+4. ___ United States is a big country. — a) A · b) An · c) The · d) sin artículo
+5. He's from ___. — a) the Japan · b) Japan · c) Japanese · d) a Japan
+6. *Is she Italian?* — *No, she ___. She's Swiss.* — a) isn't · b) aren't · c) am not · d) don't
+7. I'm from Lima, so I'm ___. — a) Peru · b) Peruvian · c) Peruvians · d) Peruano
+8. My mother is from France. She's ___. — a) Franch · b) France · c) the French · d) French
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -104,7 +72,7 @@ C1. b) are · C2. b) the · C3. a) Colombian · C4. b) What · C5. c) British
 2. c) Brazilian — nacionalidad en singular y sin *s* aunque sean varios.
 3. d) is — *language* es singular.
 4. c) The — *United States* es de los pocos países con artículo.
-5. c) Japan — sin artículo, y *from* pide lugar.
+5. b) Japan — sin artículo, y *from* pide lugar.
 6. a) isn't — respuesta corta negativa de *is*.
 7. b) Peruvian — nacionalidad en adjetivo.
 8. d) French — forma irregular, con mayúscula y sin artículo.

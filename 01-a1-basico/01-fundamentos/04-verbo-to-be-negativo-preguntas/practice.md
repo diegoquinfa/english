@@ -65,7 +65,7 @@ C1. b · C2. d · C3. a · C4. a · C5. b
 3. *She ___ at home.* (negativa) — a) isn't · b) aren't · c) not is · d) no is
 4. *___ he your brother?* — a) Are · b) Do · c) Is · d) Am
 5. *Yes, we ___ .* — a) 're · b) are · c) is · d) do
-6. ¿Cuál es correcta? — a) Do you are ready? · b) You are ready? · c) Are you ready? · d) Is you ready?
+6. ¿Cuál es correcta? — a) Do you ready? · b) You are ready? · c) Are you ready? · d) Is you ready?
 7. *They ___ late.* (negativa) — a) isn't · b) aren't · c) not are · d) no are
 8. *Am I late? — No, ___ .* — a) you aren't · b) you isn't · c) I'm not · d) you don't
 

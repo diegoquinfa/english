@@ -34,8 +34,8 @@ La cifra es orientativa: lo que importa es el orden de la escala. *Always* es el
 1. **Delante del verbo principal:** *I always get up at seven.* / *She usually works at home.*
 2. **Detrás del verbo *be*:** *I am always tired.* / *He is never late.*
 3. **Entre el auxiliar y el verbo** en negativas y preguntas: *I don't usually work on Saturdays.* / *Do you often go to the gym?*
-4. **En medio de la frase, nunca al final:** *I drink coffee always* es incorrecto.
-5. ***Sometimes*** y ***usually*** también pueden abrir la frase, con coma: *Sometimes I walk to work.* Los demás se quedan en el medio.
+4. En medio de la frase, nunca al final: *I drink coffee always* es incorrecto.
+5. *Sometimes* y *usually* también pueden abrir la frase, con coma: *Sometimes I walk to work.* Los demás se quedan en el medio.
 
 ### 2.3 El verbo no pierde su terminación
 
@@ -47,11 +47,11 @@ El adverbio se coloca y el verbo hace lo suyo. Si el sujeto es *he/she/it*, la *
 
 ### Contraste con el español
 
-- **Posición distinta.** El español puede decir «Siempre voy» o «Voy siempre»; el inglés prefiere el medio: *I always go*.
-- **Doble negación.** «No voy nunca» es natural en español; en inglés *I never go*, sin *don't*.
-- **Con *be*.** «Estoy siempre cansado» → *I am always tired*: primero *am*, después el adverbio.
-- **«Normalmente».** En rutinas se traduce por *usually*; *normally* existe, pero *usually* es la opción natural.
-- **El adverbio no conjuga.** La *-s* pertenece al verbo: *He often plays tennis*.
+- Posición distinta. El español puede decir «Siempre voy» o «Voy siempre»; el inglés prefiere el medio: *I always go*.
+- Doble negación. «No voy nunca» es natural en español; en inglés *I never go*, sin *don't*.
+- Con *be*. «Estoy siempre cansado» → *I am always tired*: primero *am*, después el adverbio.
+- «Normalmente». En rutinas se traduce por *usually*; *normally* existe, pero *usually* es la opción natural.
+- El adverbio no conjuga. La *-s* pertenece al verbo: *He often plays tennis*.
 
 ## 3. Ejemplos
 
