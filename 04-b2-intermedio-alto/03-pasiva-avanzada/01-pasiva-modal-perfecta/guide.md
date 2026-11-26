@@ -13,7 +13,7 @@
 
 ## 1. La idea en 60 segundos
 
-Para juzgar algo que ya pasó sin decir quién lo hizo, el inglés usa *modal + have been* + participio: *The report must have been sent*. El modal pone la postura —deducción, reproche, posibilidad— y *have been* la sitúa en el pasado.
+Para juzgar algo pasado sin decir quién lo hizo, el inglés usa *modal + have been* + participio: *The report must have been sent*. El modal pone la postura —deducción, reproche, posibilidad— y *have been* la sitúa en el pasado.
 
 ## 2. Explicación
 
@@ -34,19 +34,19 @@ Modal + *have been* + participio. El modal pone la postura; *have been* coloca l
 
 ### 2.2 Deducción frente a reproche
 
-*Must have been* y *can't have been* describen lo que concluyes de las pruebas. *Should have been* afirma que algo era exigible y no se hizo. Confundirlos invierte el mensaje: *The invoice must have been paid* dice «seguramente se pagó»; *should have been paid* dice «no se pagó y debía pagarse».
+*Must have been* y *can't have been* describen lo que concluyes de las pruebas. *Should have been* afirma que algo era exigible y no se hizo. Confundirlos invierte el mensaje: *must have been paid* sugiere que se pagó; *should have been paid*, que no se pagó y debía pagarse.
 
 ### 2.3 Ocasiones perdidas y necesidad
 
-*Could have been* y *might have been* miran un pasado que no ocurrió; *could* sugiere que había medios, *might* deja la posibilidad más abierta. *Needn't have been* + participio indica que se hizo algo innecesario (*The whole file needn't have been printed*). No es lo mismo que *didn't need to be printed*, que no afirma que se imprimiera. *Would have been* cierra la serie hipotética: *The delay would have been shorter with more staff*.
+*Could have been* y *might have been* miran un pasado que no ocurrió; *could* sugiere que había medios; *might*, una posibilidad abierta. *Needn't have been* + participio indica que se hizo algo innecesario (*The whole file needn't have been printed*). No es lo mismo que *didn't need to be printed*, sin afirmar que se imprimiera. *Would have been* cierra la serie hipotética: *The delay would have been shorter with more staff*.
 
 ### 2.4 Juzgar sin nombrar al culpable
 
-Estas pasivas evalúan un hecho y dejan al agente fuera: *The mistake could have been avoided*. Si la responsabilidad importa, se añade *by*: *The report should have been checked by a supervisor*.
+Estas pasivas evalúan un hecho sin agente: *The mistake could have been avoided*. Si importa, se añade *by*: *The report should have been checked by a supervisor*.
 
 ### Contraste con el español
 
-El español calca la forma: «debería haber sido enviado». El peligro está en *must*: «debe haber sido un error» es deducción, como *It must have been a mistake*, pero para obligación pasada el inglés no usa *must*: dice *had to be sent*. Y «no hacía falta firmarlo» se reparte entre *needn't have been signed* (se firmó) y *didn't need to be signed* (no se firmó).
+El español calca la forma: «debería haber sido enviado». El peligro está en *must*: «debe haber sido un error» es deducción, pero para obligación pasada el inglés no usa *must*: dice *had to be sent*. Y «no hacía falta firmarlo» se reparte entre *needn't have been signed* (se firmó) y *didn't need to be signed* (no se firmó).
 
 ## 3. Ejemplos
 
