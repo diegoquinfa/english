@@ -3,7 +3,7 @@
 - **Nivel:** C1 · Avanzado
 - **Curso:** Discurso, retórica y comunicación
 - **Clase:** 7 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** explicar y reformular para otros.
 

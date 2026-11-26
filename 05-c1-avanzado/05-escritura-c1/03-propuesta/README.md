@@ -3,7 +3,7 @@
 - **Nivel:** C1 · Avanzado
 - **Curso:** Escritura C1: informes, propuestas y crítica
 - **Clase:** 3 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** justificar una acción y sus beneficios.
 

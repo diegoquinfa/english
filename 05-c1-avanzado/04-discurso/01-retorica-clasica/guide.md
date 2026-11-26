@@ -25,15 +25,15 @@ Todo discurso persuade por tres vías a la vez. **Ethos** es por qué te creen a
 | pathos | ¿por qué debería importarme? | una escena, un nombre, un valor |
 | logos | ¿se sigue la conclusión? | dato, razón y enlace explícito |
 
-La tabla es una auditoría: toma un párrafo y pregunta qué columna lo sostiene. Si no hay columna, sobra el párrafo.
+Es una auditoría: toma un párrafo y pregunta qué columna lo sostiene. Si no hay columna, sobra el párrafo.
 
 ### 2.2 Ethos: se demuestra, no se pide
 
-La credibilidad no se anuncia. *I am a reliable expert* no convence; *I have audited public budgets for twelve years* sí. El **ethos** tiene tres fuentes: experiencia, fuente verificable y límites admitidos. La tercera es la más potente: *The sample is small, so read this as a signal, not a verdict.*
+La credibilidad no se anuncia: *I am a reliable expert* no convence; *I have audited public budgets for twelve years* sí. El **ethos** tiene tres fuentes: experiencia, fuente verificable y límites admitidos. La tercera es la más potente: *The sample is small, so read this as a signal, not a verdict.*
 
 ### 2.3 Pathos: una escena, no un adjetivo
 
-La emoción se activa con detalle concreto. *This is a tragedy, a disaster, an outrage* cansa; *one in four families here lost income last winter* hace ver la escena. El **pathos** honesto no exagera el dato: elige el que ya duele y lo deja hablar. Un nombre y un objeto valen más que tres superlativos.
+La emoción se activa con detalle. *This is a tragedy, a disaster, an outrage* cansa; *one in four families here lost income last winter* hace ver la escena. El **pathos** honesto elige el dato que ya duele y lo deja hablar; un nombre vale más que tres superlativos.
 
 ### 2.4 Logos: la cadena visible
 
@@ -41,19 +41,19 @@ La emoción se activa con detalle concreto. *This is a tragedy, a disaster, an o
 
 ### 2.5 El reparto
 
-Tres minutos admiten un movimiento por pilar: ethos al abrir, logos en el centro, pathos al cerrar. Si el pathos abre, el público decide antes de oír los datos. El análisis usa el vocabulario técnico; el discurso, no: decir *my ethos is strong* destruye el ethos.
+Tres minutos admiten un movimiento por pilar: ethos al abrir, logos en el centro, pathos al cerrar. Si el pathos abre, el público decide antes de oír los datos. El análisis usa la jerga; el discurso, no: decir *my ethos is strong* destruye el ethos.
 
 ### Contraste con el español
 
-El español oral construye autoridad con el cargo («como bien sabe») y emoción con adjetivos acumulados. El inglés pide pruebas concretas: un año, una cifra, una fuente. «Yo creo» resta fuerza en ambos idiomas, pero *I think* se sustituye por *the data suggests* cuando hay datos.
+El español oral construye autoridad con el cargo («como bien sabe») y emoción con adjetivos acumulados. El inglés pide pruebas concretas: un año, una cifra, una fuente. «Yo creo» resta fuerza en los dos idiomas; con datos, *I think* pasa a *the data suggests*.
 
 ## 3. Ejemplos
 
-1. **I have spent twelve years auditing city budgets, and I will show you what I found.** — *He pasado doce años auditando presupuestos municipales y les mostraré lo que encontré.* — ethos por experiencia.
+1. **I have spent twelve years auditing city budgets, and I will show you what I found.** — *Llevo doce años auditando presupuestos municipales.* — ethos por experiencia.
 2. **The study covers forty schools; I would not generalise beyond them.** — *El estudio cubre cuarenta escuelas; no generalizaría más allá.* — ethos por límite admitido.
-3. **Last winter, one in four families in this district lost income.** — *El invierno pasado, una de cada cuatro familias de este distrito perdió ingresos.* — pathos concreto.
-4. **Her name was Elena, and she kept the lights on with two jobs.** — *Se llamaba Elena y mantenía la luz encendida con dos trabajos.* — pathos con nombre y escena.
-5. **If the fee rises by eight per cent, the waiting list doubles.** — *Si la tasa sube un ocho por ciento, la lista de espera se duplica.* — logos con dato y consecuencia.
+3. **Last winter, one in four families in this district lost income.** — *Una de cada cuatro familias de este distrito perdió ingresos.* — pathos concreto.
+4. **Her name was Elena, and she kept the lights on with two jobs.** — *Se llamaba Elena y pagaba la luz con dos trabajos.* — pathos con nombre y escena.
+5. **If the fee rises by eight per cent, the waiting list doubles.** — *Si la tasa sube un 8%, la lista de espera se duplica.* — logos con dato y consecuencia.
 6. **The figures come from the 2024 census, not from a survey.** — *Las cifras vienen del censo de 2024, no de una encuesta.* — logos con fuente.
 7. **You may not trust my numbers, so check page four.** — *Puede que no confíen en mis cifras, así que revisen la página cuatro.* — ethos con invitación a verificar.
 8. **This is not about budgets; it is about who gets to sleep at night.** — *No se trata de presupuestos; se trata de quién puede dormir por la noche.* — pathos con valor.

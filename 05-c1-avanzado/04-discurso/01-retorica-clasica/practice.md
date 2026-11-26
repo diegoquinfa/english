@@ -74,7 +74,7 @@ C1. b · C2. a · C3. c · C4. a · C5. c
 
 1. b) ¿se sigue la conclusión? — Logos es razón y prueba.
 2. c) I audited budgets for years. — Experiencia concreta, sin autobombo.
-3. b) One family lost its home. — Una escena concreta y fechada.
+3. b) One family lost its home. — Una escena concreta, no un adjetivo.
 4. d) una fuente — Sin origen, la comparación es opinión.
 5. a) suena más creíble — La honestidad construye ethos.
 6. c) al cerrar — El público oye los datos antes de decidir.

@@ -3,7 +3,7 @@
 - **Nivel:** C1 · Avanzado
 - **Curso:** Discurso, retórica y comunicación
 - **Clase:** 4 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** defender y atacar posiciones con evidencia.
 
