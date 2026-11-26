@@ -3,7 +3,7 @@
 - **Nivel:** B1 · Intermedio
 - **Curso:** Formación de palabras: prefijos y sufijos
 - **Clase:** 1 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** negar adjetivos y verbos correctamente.
 
