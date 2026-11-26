@@ -51,6 +51,8 @@ Pregunta de entrevista: *What do you do to manage stress before an exam?*
 3. Ejemplo: la carrera antes del examen.
 4. Cierre: *So for me, …*
 
+En 45 segundos, añade una frase más de detalle o una comparación.
+
 ### Contraste con el español
 
 La edad usa *be*: *I'm 25 years old*, no *I have 25 years*. *I agree* no lleva *am*. Y el español alarga las respuestas con *bueno, pues*; el inglés usa *well, so* con moderación. En una grabación, el silencio de dos segundos es normal; el relleno constante distrae.

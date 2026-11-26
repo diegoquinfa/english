@@ -29,7 +29,7 @@ La parte 1 es una conversación cotidiana; la 2, un monólogo informativo (aquí
 
 ### 2.2 Tablas: columnas que ordenan
 
-Antes del audio, lee los encabezados y predice qué falta: una hora, un precio, un lugar o un nombre. Las filas siguen el orden del audio. Escucha el parafraseo, no la palabra exacta: *cost* puede sonar como *price*, y *closed* como *not open*. Copia con el límite exacto y revisa el plural.
+Antes del audio, lee los encabezados y predice qué falta: una hora, un precio, un lugar o un nombre. Las filas siguen el orden del audio. Escucha el parafraseo, no la palabra exacta: *cost* puede aparecer como *price*, y *closed* como *not open*. Copia con el límite exacto y revisa el plural.
 
 ### 2.3 Mapas: orientación y ruta
 
@@ -48,7 +48,7 @@ Tabla: *Sports hall — location: ___*
 3. Pasa el café y gira a la derecha en la esquina.
 4. La meta está al final del camino, detrás del aparcamiento.
 
-Respuesta: *behind the car park*. Si la tabla pide una palabra, escribe *car park* o el nombre exacto que oigas.
+Respuesta: *behind the car park*. Con límite de dos palabras, anota *car park*.
 
 ### Contraste con el español
 
@@ -72,7 +72,7 @@ Respuesta: *behind the car park*. Si la tabla pide una palabra, escribe *car par
 1. ✗ Escribir dos palabras cuando pide una. · ✓ Respetar el límite. — el exceso anula la respuesta.
 2. ✗ Perder el lugar del mapa. · ✓ Seguir la ruta con el dedo y las palabras de dirección.
 3. ✗ Cambiar el singular o el plural. · ✓ Copiar la forma que oyes. — *books*, no *book*.
-4. ✗ Esperar la palabra exacta del hueco. · ✓ Escuchar el parafraseo. — *cost* suena como *price*.
+4. ✗ Esperar la palabra exacta del hueco. · ✓ Escuchar el parafraseo. — *cost* aparece como *price*.
 5. ✗ *I didn't heard the number.* · ✓ **I didn't hear the number.** — *did* pide verbo base.
 
 ## 5. Vocabulario y expresiones

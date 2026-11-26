@@ -66,7 +66,7 @@ C1. b · C2. b · C3. b · C4. a · C5. b
 3. *In front of* significa — a) enfrente · b) delante · c) detrás · d) al lado
 4. En una tabla, primero lees — a) los encabezados · b) las respuestas · c) el final · d) la portada
 5. *At the end of* significa — a) al principio · b) al final · c) en medio · d) fuera
-6. Si el audio corrige la ruta — a) ignoras · b) cambias de destino · c) paras · d) repites
+6. Si el audio corrige la ruta — a) ignoras · b) corriges la ruta · c) paras · d) repites
 7. *I ___ hear the number.* — a) didn't · b) don't · c) not · d) no
 8. El tiempo extra para pasar respuestas es — a) 2 min · b) 5 min · c) 10 min · d) 20 min
 
@@ -77,7 +77,7 @@ C1. b · C2. b · C3. b · C4. a · C5. b
 3. b) delante — distinto de *opposite*.
 4. a) los encabezados — dicen qué falta.
 5. b) al final — cierre de la ruta.
-6. b) cambias de destino — el audio manda.
+6. b) corriges la ruta — el audio manda.
 7. a) didn't — pasado con *did*.
 8. c) 10 min — en papel; en ordenador son 2.
 

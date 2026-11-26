@@ -48,6 +48,8 @@ Balas: *cooking / last year / first pasta dish / proud and patient*.
 3. Detalle: el ajo quemado y la familia.
 4. Por qué: paciencia y práctica.
 
+Modelo comprimido: en dos minutos, añade una anécdota y una comparación.
+
 ### Contraste con el español
 
 La edad con *be*: *I'm 25 years old*, no *I have 25 years*. *I agree* no lleva *am*. Y el español rellena con *pues, bueno, este*; el inglés usa *well, so, actually* con moderación. En la parte 3, *having said that* te permite matizar sin contradecirte.

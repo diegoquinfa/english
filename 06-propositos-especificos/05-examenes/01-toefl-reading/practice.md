@@ -64,7 +64,7 @@ C1. b · C2. c · C3. d · C4. b · C5. c
 1. ¿Cuántas preguntas tiene el Reading? — a) 20 · b) 30 · c) 50 · d) 60
 2. ¿Qué tarea pide completar letras? — a) Daily Life · b) Complete the Words · c) Academic Passage · d) Build a Sentence
 3. ¿Qué haces primero ante una pregunta? — a) leer todo · b) traducir todo · c) buscar evidencia · d) elegir la más larga
-4. "Closest in meaning" pide — a) un sinónimo · b) el contexto · c) la idea principal · d) la función
+4. "Closest in meaning" pide — a) un sinónimo · b) el sentido en contexto · c) la idea principal · d) la función
 5. "EXCEPT" indica que buscas — a) la verdadera · b) el propósito · c) una inferencia · d) la que falta
 6. La respuesta correcta suele — a) parafrasear la evidencia · b) repetir el texto · c) ser la más larga · d) usar palabras nuevas
 7. "Why does the author mention X?" pregunta por — a) un dato · b) un sinónimo · c) una relación · d) una cifra

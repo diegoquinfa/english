@@ -54,6 +54,8 @@ Plan: tesis = parcialmente de acuerdo, gratis para carreras prioritarias; razón
 3. Cuerpo 2: concesión y límite.
 4. Conclusión: postura repetida.
 
+Modelo comprimido: en el examen, desarrolla cada cuerpo con un ejemplo más hasta 250 palabras.
+
 ### Contraste con el español
 
 *Actually* no es "actualmente": significa "en realidad". Para "hoy en día" usa *nowadays* o *at present*. *In my opinion* ya introduce la opinión: añadir *I think* sobra. Y *people* es plural: *people think*, nunca *people thinks*.
