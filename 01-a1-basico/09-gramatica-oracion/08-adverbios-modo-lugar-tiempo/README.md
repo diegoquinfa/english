@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Gramática de la oración: piezas y preposiciones
 - **Clase:** 8 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** formar adverbios y ordenarlos en la oración.
 

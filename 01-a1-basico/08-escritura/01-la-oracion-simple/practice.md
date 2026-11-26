@@ -64,7 +64,7 @@ C1. b · C2. a · C3. c · C4. c · C5. a
 2. ¿Cuál es una oración completa? — a) Because I like it. · b) My brother a doctor. · c) The bus arrives at eight. · d) Is very cheap.
 3. *She ___ in a hospital.* — a) work · b) works · c) working · d) to work
 4. ¿Cuál es un fragmento? — a) We live near the park. · b) The park is quiet. · c) Because the park is quiet. · d) I walk in the park.
-5. ¿Qué hace completa a *In the morning, I read*? — a) El sujeto y el verbo · b) Solo el sujeto · c) Solo la coma · d) El punto
+5. ¿Por qué es completa *In the morning, I read*? — a) Tiene sujeto y verbo · b) Tiene coma · c) Tiene punto · d) Tiene complemento
 6. La mejor forma de unir *The shop is small* y *The shop is cheap* es… — a) The shop is small the shop is cheap. · b) The shop is small, cheap. · c) The shop is small and cheap. · d) The shop is small because cheap.
 7. ¿Qué error tiene *My father he works in a bank*? — a) Sujeto duplicado · b) Verbo en pasado · c) Falta el verbo · d) Falta la coma
 8. «Vivo en Madrid» se escribe… — a) Live in Madrid. · b) I live in Madrid. · c) I living in Madrid. · d) Am live in Madrid.
@@ -75,7 +75,7 @@ C1. b · C2. a · C3. c · C4. c · C5. a
 2. c) The bus arrives at eight. — tiene sujeto, verbo y tiempo.
 3. b) works — *she* pide la forma con *-s*.
 4. c) Because the park is quiet. — *because* necesita una oración principal.
-5. a) El sujeto y el verbo — la coma sola no completa nada.
+5. a) Tiene sujeto y verbo — son las dos piezas obligatorias.
 6. c) The shop is small and cheap. — *and* une dos adjetivos sin repetir el sujeto.
 7. a) Sujeto duplicado — se dice *My father works in a bank*.
 8. b) I live in Madrid. — el inglés escribe siempre el sujeto.

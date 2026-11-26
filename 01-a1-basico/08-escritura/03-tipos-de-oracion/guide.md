@@ -4,7 +4,7 @@
 - **Curso:** Escritura: de la oración al correo
 - **Clase:** 3 de 10
 - **Estado:** escrita
-- **Prerrequisitos:** [Mayúsculas y puntuación básica](../02-mayusculas-puntuacion/README.md)
+- **Prerrequisitos:** [Mayúsculas y puntuación básica](../02-mayusculas-puntuacion/README.md) · [Preguntas de sí/no con do y does](../../02-presente-simple/04-preguntas-do-does/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** escribir cada tipo de oración con su puntuación.
 
@@ -29,7 +29,7 @@ Hay dos moldes:
 1. **Sí o no:** auxiliar + sujeto + verbo. *Do you live here?* · *Are you ready?* · *Can she swim?*
 2. **Con palabra Wh-:** palabra + auxiliar + sujeto + verbo. *Where do you live?* · *What is your name?*
 
-El signo *?* va solo al final. El auxiliar es obligatorio en escritura: *Do you live here?*, no *You live here?*
+El signo *?* va solo al final. El auxiliar es obligatorio en un texto cuidado: *Do you live here?*, no *You live here?*
 
 ### 2.3 Imperativa: pide u ordena
 
@@ -42,7 +42,7 @@ La negativa usa *Don't*: *Don't open the window.* El sujeto no se escribe porque
 Dos moldes:
 
 - *What a* + adjetivo + sustantivo singular: *What a nice day!*
-- *How* + adjetivo: *How nice!* · *How cold!*
+- *How* + adjetivo, con o sin sujeto: *How nice!* · *How cold it is!*
 
 En un texto, una exclamación basta para marcar el tono. Tres seguidas lo vuelven ruido.
 

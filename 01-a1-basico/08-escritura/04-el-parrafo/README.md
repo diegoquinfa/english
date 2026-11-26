@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Escritura: de la oración al correo
 - **Clase:** 4 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** construir un párrafo con unidad y coherencia.
 

@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Escritura: de la oración al correo
 - **Clase:** 3 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** escribir cada tipo con su puntuación.
 

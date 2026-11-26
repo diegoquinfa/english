@@ -4,7 +4,7 @@
 - **Curso:** Escritura: de la oración al correo
 - **Clase:** 3 de 10
 - **Estado:** escrita
-- **Prerrequisitos:** [Mayúsculas y puntuación básica](../02-mayusculas-puntuacion/README.md)
+- **Prerrequisitos:** [Mayúsculas y puntuación básica](../02-mayusculas-puntuacion/README.md) · [Preguntas de sí/no con do y does](../../02-presente-simple/04-preguntas-do-does/README.md)
 - **Tiempo estimado:** 35 min
 > **Al terminar esta clase deberías poder:** escribir cada tipo de oración con su puntuación.
 

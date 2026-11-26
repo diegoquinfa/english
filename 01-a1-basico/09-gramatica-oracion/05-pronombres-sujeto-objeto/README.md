@@ -3,7 +3,7 @@
 - **Nivel:** A1 · Básico
 - **Curso:** Gramática de la oración: piezas y preposiciones
 - **Clase:** 5 de 10
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** elegir el pronombre correcto según su función.
 
