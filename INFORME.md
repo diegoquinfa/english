@@ -76,18 +76,33 @@ OK: el quiz responde, corrige y actualiza el marcador
 
 Enlaces internos (`tools/check_links.py`): 0 rotos.
 
-Revision docente hecha: A1, cursos 01–05 (43 clases) → 31 ok, 12 ajustadas
-(respuestas dobles válidas, dos errores factuales, IPA, lecciones
-desincronizadas). Informe: `qa/a1-01-05.md`.
+Revisión docente hecha:
+
+- A1 01–05 (43 clases) → 31 ok, 12 ajustadas. Informe: `qa/a1-01-05.md`.
+- A1 06–10 (51 clases) → 31 ok, 20 ajustadas (16 corregidas en el sitio).
+  Informe: `qa/a1-06-10.md`.
+- A2 en curso al cerrar este informe; los informes quedan en `qa/`.
+
+Las correcciones no fueron cosméticas: respuestas dobles válidas
+(*fits/suits*, *usually don't*, *Brazilians*), una afirmación falsa sobre
+cortesía, dos errores de IPA/ortografía, enunciados rotos y claves que
+contradecían la regla enseñada.
 
 ## 5. Decisiones y límites conocidos
 
 - **Formato de exámenes:** el módulo TOEFL asume el iBT mejorado (Reading y
   Listening adaptativos; Writing email + discusión; Speaking listen-and-repeat +
   interview). Si el examen objetivo es la versión anterior, hay que ajustar 4 clases.
-- **Segunda revisión docente:** A1 01–05 está revisado; A1 06–10, A2, B1, B2, C1,
-  específicos y negocios tienen QA automático limpio pero no revisión humana
-  adicional. Es el siguiente trabajo, no contenido faltante.
+- **Revisión docente:** A1 está revisado completo; A2 se revisó al cerrar. B1, B2,
+  C1, específicos y negocios tienen QA automático limpio (0 avisos, 0
+  bloqueantes) pero no revisión docente adicional. Es el siguiente trabajo, no
+  contenido faltante.
+- **Autoevaluación vs práctica:** en parte de A1 el quiz repite ítems del bloque C
+  de la práctica. No es un error, pero reduce el valor de recuperación; corregirlo
+  exige reescribir ~270 ítems y quedó documentado como mejora pendiente.
+- **Hojas de referencia:** las 10 están creadas (`reference/`), con 120 verbos
+  irregulares, 120 phrasal verbs, 60 false friends y las tablas de sonidos,
+  tiempos, preposiciones, conectores, frases, escritura y vocabulario técnico.
 - **Referencias:** las hojas de `reference/` son de consulta; se generan aparte del
   temario y no sustituyen una clase.
 - **Audio:** las clases de pronunciación indican cómo practicar, pero no incluyen
