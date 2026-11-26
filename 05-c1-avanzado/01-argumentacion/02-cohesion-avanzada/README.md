@@ -3,7 +3,7 @@
 - **Nivel:** C1 · Avanzado
 - **Curso:** Argumentación y cohesión
 - **Clase:** 2 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** mantener el hilo sin repetir.
 

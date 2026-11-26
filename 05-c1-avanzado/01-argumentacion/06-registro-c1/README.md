@@ -3,7 +3,7 @@
 - **Nivel:** C1 · Avanzado
 - **Curso:** Argumentación y cohesión
 - **Clase:** 6 de 8
-- **Estado:** pendiente
+- **Estado:** escrita
 
 > **Al terminar esta clase deberías poder:** adaptar el texto a audiencia y propósito.
 
