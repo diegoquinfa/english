@@ -73,12 +73,12 @@ C1. c · C2. a · C3. c · C4. b · C5. c
 <details><summary>Respuestas y por qué</summary>
 
 1. c) argumentativo — tesis y refutación.
-2. a) consecuencias — *effects*, no *causes*.
+2. a) consecuencias — effects, no causes.
 3. d) Although both views matter… — compara dos y elige.
 4. b) problema-solución — la solución debe ser realista.
 5. c) un grado — admite matices, no solo acuerdo total.
 6. b) tu posición — discutir no es enumerar.
-7. d) problem — *problematic* es «problemático».
+7. d) problem — problematic es «problemático».
 8. b) causa-efecto — explica el origen y sus consecuencias.
 
 </details>

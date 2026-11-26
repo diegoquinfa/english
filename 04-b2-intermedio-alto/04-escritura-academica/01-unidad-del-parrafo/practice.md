@@ -4,7 +4,7 @@
 - **Curso:** Escritura académica
 - **Clase:** 1 de 9
 - **Estado:** escrita
-- **Prerrequisitos:** [Ensayo de opinión (B1)](../../../03-b1-intermedio/09-escritura-b1/01-ensayo-de-opinion/README.md)
+- **Prerrequisitos:** [Escritura B1: textos que se entienden](../../../03-b1-intermedio/09-escritura-b1/README.md) · [Ensayo de opinión (B1)](../../../03-b1-intermedio/09-escritura-b1/01-ensayo-de-opinion/README.md)
 - **Tiempo estimado:** 40 min
 
 > **Al terminar esta clase deberías poder:** escribir párrafos con una sola idea.

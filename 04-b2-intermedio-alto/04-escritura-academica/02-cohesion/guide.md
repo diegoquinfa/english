@@ -66,10 +66,10 @@ El español deja el sujeto vacío; el inglés, no: «Es importante» es *It is i
 3. **Some students revise daily; others never do.** — *Algunos estudiantes repasan a diario; otros nunca.* — elipsis con *do*.
 4. **The report is long, and its length is a problem.** — *El informe es largo, y su longitud es un problema.* — *its* evita la ambigüedad de *it*.
 5. **Fees rose sharply. This increase worried families.** — *Las tasas subieron mucho. Este aumento preocupó a las familias.* — *this* + sustantivo.
-6. **Cities need trees. Such measures also reduce noise.** — *Las ciudades necesitan árboles. Tales medidas también reducen el ruido.* — *such* + sustantivo.
+6. **The council banned cars. Such measures also reduce noise.** — *El ayuntamiento prohibió los coches. Tales medidas también reducen el ruido.* — *such* + sustantivo.
 7. **Online and face-to-face courses differ; the latter needs a room.** — *Los cursos en línea y presenciales difieren; el segundo necesita aula.* — *the latter* con dos elementos.
 8. **You can revise tonight if you want to.** — *Puedes repasar esta noche si quieres.* — elipsis tras *to*.
-9. **The study, the survey and the report agree. The first is the largest.** — *El estudio, la encuesta y el informe coinciden. El primero es el mayor.* — *the first* en una serie.
+9. **The study, the survey and the report agree. The first is the most detailed.** — *El estudio, la encuesta y el informe coinciden. El primero es el más detallado.* — *the first* en una serie.
 10. **This result contradicts earlier work.** — *Este resultado contradice trabajos previos.* — demostrativo anclado.
 
 ## 4. Errores típicos de hispanohablantes
@@ -99,6 +99,6 @@ El español deja el sujeto vacío; el inglés, no: «Es importante» es *It is i
 
 ## Fuentes
 
-- [Purdue OWL: Cohesion and Coherence](https://owl.purdue.edu/owl/general_writing/academic_writing/developing_a_thesis/common_cohesion_and_coherence.html) — enlaces y progresión de ideas.
+- [Purdue OWL: Paragraphs and Paragraphing](https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html) — enlaces internos y progresión de ideas.
 - [English Grammar Today: Pronouns](https://dictionary.cambridge.org/grammar/british-grammar/pronouns) — referencia, sustitución y elipsis.
 - [Academic Word List (Coxhead)](https://www.wgtn.ac.nz/lals/resources/academicwordlist) — vocabulario para evitar sinónimos inventados.

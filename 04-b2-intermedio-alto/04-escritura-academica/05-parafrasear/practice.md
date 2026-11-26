@@ -77,7 +77,7 @@ C1. b · C2. c · C3. b · C4. b · C5. a
 3. c) los términos técnicos — no tienen sinónimo exacto.
 4. d) suggests — conserva la cautela del original.
 5. d) carry out a study — colocación correcta en inglés.
-6. c) en realidad — *actualmente* es *at present*.
+6. c) en realidad — actualmente es at present.
 7. d) al final — la comparación detecta calcos.
 8. c) categoría — el adverbio se convierte en adjetivo y nombre.
 

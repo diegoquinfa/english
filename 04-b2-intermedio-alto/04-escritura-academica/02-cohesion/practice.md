@@ -73,13 +73,13 @@ C1. b · C2. b · C3. c · C4. d · C5. b
 <details><summary>Respuestas y por qué</summary>
 
 1. c) apunta a algo ya dicho — el pronombre retoma el antecedente.
-2. b) elipsis — se omite *recycle glass* tras *do not*.
-3. a) sustitución — *one* reemplaza a *metro*.
+2. b) elipsis — se omite recycle glass tras do not.
+3. a) sustitución — one reemplaza a metro.
 4. d) con dos antecedentes — el lector no sabe a cuál apunta.
 5. b) repetir la palabra clave — el sinónimo inventado rompe la cadena.
-6. c) its — posesivo anclado en *the report*.
+6. c) its — posesivo anclado en the report.
 7. b) el sujeto — cada verbo conjugado lo necesita.
-8. a) fragments — *such* va con sustantivo plural o incontable.
+8. a) fragments — such va con sustantivo plural o incontable.
 
 </details>
 

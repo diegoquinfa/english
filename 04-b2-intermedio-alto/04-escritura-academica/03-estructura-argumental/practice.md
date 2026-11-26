@@ -78,7 +78,7 @@ C1. b · C2. b · C3. c · C4. b · C5. c
 4. b) However — marca el giro tras conceder.
 5. a) no se puede demostrar — cubre demasiado para un párrafo.
 6. c) atacar la objeción más débil — convences a nadie.
-7. a) claim — *such a broad claim* es la colocación.
+7. a) claim — such a broad claim es la colocación.
 8. b) explicación y concesión — sin ellas el argumento es parcial.
 
 </details>

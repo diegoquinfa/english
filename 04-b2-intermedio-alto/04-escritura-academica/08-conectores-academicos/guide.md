@@ -91,6 +91,6 @@ Un conector por frontera basta. No pongas dos (*Moreover, for example*), no mezc
 
 ## Fuentes
 
-- [Purdue OWL: Transitions and Transitional Devices](https://owl.purdue.edu/owl/general_writing/mechanics/transitions_and_transitional_devices.html) — familias de conectores y su función.
+- [Purdue OWL: Transitions and Transitional Devices](https://owl.purdue.edu/owl/general_writing/mechanics/transitions_and_transitional_devices/index.html) — familias de conectores y su función.
 - [English Grammar Today: Linking words](https://dictionary.cambridge.org/grammar/british-grammar/) — puntuación de adverbios y conjunciones.
 - [Academic Word List (Coxhead)](https://www.wgtn.ac.nz/lals/resources/academicwordlist) — conectores académicos frecuentes.

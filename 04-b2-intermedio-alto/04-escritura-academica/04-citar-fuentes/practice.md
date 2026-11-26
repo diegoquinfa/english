@@ -73,13 +73,13 @@ C1. b · C2. b · C3. b · C4. d · C5. c
 <details><summary>Respuestas y por qué</summary>
 
 1. c) quién habla — el lector sabe de quién es la voz.
-2. a) en el paréntesis — *(Smith, 2021, p. 84)*.
+2. a) en el paréntesis — (Smith, 2021, p. 84).
 3. c) “ ” — las angulares son del español.
 4. b) et al. — tres o más autores.
 5. d) tu interpretación — la cita no habla sola.
 6. b) el apellido del autor — orden alfabético.
-7. a) una cita dentro de otra — *cited in*.
-8. b) la coma — *(Smith, 2021)*.
+7. a) una cita dentro de otra — cited in.
+8. b) la coma — (Smith, 2021).
 
 </details>
 

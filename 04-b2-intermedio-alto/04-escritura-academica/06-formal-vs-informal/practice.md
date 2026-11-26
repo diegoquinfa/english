@@ -67,18 +67,18 @@ C1. a · C2. c · C3. b · C4. d · C5. a
 4. ¿Qué versión es más precisa? — a) *pretty good* · b) *really good* · c) *good* · d) *encouraging*
 5. *Due to the fact that* se sustituye por… — a) *because* · b) *due to* · c) *owing* · d) *for*
 6. ¿Qué verbo frasal es académico? — a) find out · b) look into · c) investigate · d) check out
-7. ¿Qué opción evita el relleno? — a) at present · b) now · c) currently · d) today
+7. ¿Qué opción es más concisa que *due to the fact that*? — a) because · b) due to · c) owing to · d) in view of
 8. ¿Qué *I* es aceptable en un ensayo? — a) I feel · b) I guess · c) I think maybe · d) I argue
 
 <details><summary>Respuestas y por qué</summary>
 
-1. a) contracción — *it's* pertenece al registro oral.
+1. a) contracción — it's pertenece al registro oral.
 2. c) investigate — verbo de una palabra y preciso.
 3. b) con pasiva o *readers* — el ensayo no se dirige al lector.
 4. d) encouraging — informa del efecto, no solo del juicio.
 5. a) because — la forma corta dice lo mismo.
 6. c) investigate — los otros tres son frasales.
-7. b) now — las otras tres añaden palabras sin información.
+7. a) because — una palabra dice lo mismo que la frase entera.
 8. d) I argue — verbo fuerte y postura clara.
 
 </details>
