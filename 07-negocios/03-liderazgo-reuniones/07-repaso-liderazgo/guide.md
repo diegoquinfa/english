@@ -67,7 +67,7 @@ Las cinco trampas que ya conoces: *preside* por *chair*, *a feedback* por *some 
 3. **I'm hearing two options; let's take a straw poll.** — *Oigo dos opciones; hagamos un sondeo.* — decidir.
 4. **Can I give you some feedback on the client call?** — *¿Puedo darte mi opinión sobre la llamada?* — corregir.
 5. **Next time, let the client finish before you answer.** — *La próxima vez, deja terminar al cliente.* — feedforward.
-6. **The headline is sales up 12%, driven by the new region.** — *El titular es ventas un 12% arriba, impulsadas por la región nueva.* — informar.
+6. **The headline is sales up 12%, driven by the new region.** — *El titular es que las ventas subieron un 12 %, impulsadas por la nueva región.* — informar.
 7. **We're two points behind plan, and here is why.** — *Estamos dos puntos por debajo del plan, y esta es la razón.* — desviación.
 8. **So we're delaying by two weeks, and Ana will own the plan.** — *Retrasamos dos semanas, y Ana se encarga del plan.* — cerrar.
 9. **That's decided; let's move to the team update.** — *Eso está decidido; pasemos a la actualización del equipo.* — transición.

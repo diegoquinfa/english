@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. I'll follow up ___ the invoice. — a) to · b) on · c) with · d) for
-2. Please set ___ up before lunch. — a) it · b) them · c) this · d) that
+2. The meeting is at ten; please set ___ before lunch. — a) up it · b) it up · c) up · d) it
 3. We need to carry ___ a survey. — a) on · b) off · c) in · d) out
 4. Can I run this ___ you? — a) with · b) by · c) to · d) for
 5. She's taking ___ two new clients. — a) on · b) up · c) off · d) in
@@ -55,7 +55,7 @@
 
 A1. follow up · A2. set up · A3. sort out · A4. carry out · A5. run
 B1. Set it up. · B2. Sort it out. · B3. Put it off. · B4. Follow up on it. · B5. Look into it.
-C1. b · C2. a · C3. d · C4. b · C5. a
+C1. b · C2. b · C3. d · C4. b · C5. a
 
 </details>
 
@@ -63,7 +63,7 @@ C1. b · C2. a · C3. d · C4. b · C5. a
 
 1. ¿Qué significa *sort out*? — a) Posponer algo · b) Resolver algo · c) Entregar algo · d) Investigar algo
 2. «I'll follow up ___ the invoice.» — a) on · b) to · c) with · d) for
-3. «Please set ___ up before lunch.» — a) them · b) this · c) that · d) it
+3. «The meeting is at ten; please set ___ before lunch.» — a) up it · b) it up · c) up · d) it
 4. ¿Cuál es inseparable? — a) set up · b) put off · c) sort out · d) follow up on
 5. «We need to carry ___ a survey.» — a) on · b) off · c) in · d) out
 6. «Can I run this ___ you?» — a) by · b) with · c) to · d) for
@@ -74,7 +74,7 @@ C1. b · C2. a · C3. d · C4. b · C5. a
 
 1. b) Resolver algo — problema que se cierra.
 2. a) on — *follow up on* es inseparable.
-3. d) it — pronombre en medio.
+3. b) it up — pronombre en medio.
 4. d) follow up on — no admite el pronombre en medio.
 5. d) out — *carry out* es realizar.
 6. a) by — *run by* + persona.

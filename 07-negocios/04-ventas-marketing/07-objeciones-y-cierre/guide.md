@@ -42,7 +42,7 @@ Después de la llamada, un correo de tres líneas fija lo acordado: *Thanks for 
 
 ### Contraste con el español
 
-«Objeción» es *objection*. «Está caro» es *it's expensive* o *it's too pricey*, no *it's very expensive* dicho como sentencia. «Descuento» es *discount*; «rebajar» es *lower the price*, no *rebate*. «Cerrar el trato» es *close the deal*. «Pensarlo» es *think it over*. «No presionar» es *don't push*.
+«Objeción» es *objection*. «Está caro» es *it's expensive*; para suavizarlo, *it's a bit pricey*. «Descuento» es *discount*; «rebajar» es *lower the price*, no *rebate*. «Cerrar el trato» es *close the deal*. «Pensarlo» es *think it over*. «No presionar» es *don't push*.
 
 ## 3. Ejemplos
 

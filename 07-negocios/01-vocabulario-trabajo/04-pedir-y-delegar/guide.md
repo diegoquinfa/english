@@ -66,7 +66,7 @@ Cuando el plazo pasa, se recuerda sin acusar: *I'm just chasing the report.* Si 
 6. **I'm away until Friday, so please contact Ana.** — *Estoy fuera hasta el viernes, así que contacta con Ana.* — *until*.
 7. **We need the draft by close of business today.** — *Necesitamos el borrador antes del cierre de hoy.* — plazo exacto.
 8. **Do you have the bandwidth to review two more proposals?** — *¿Tienes capacidad para revisar dos propuestas más?* — carga de trabajo.
-9. **I'm just chasing the report you promised on Monday.** — *Solo reclamo el informe que prometiste el lunes.* — recordatorio.
+9. **I'm just chasing the report we discussed on Monday.** — *Solo reclamo el informe que comentamos el lunes.* — recordatorio.
 10. **If it's still blocked on Wednesday, escalate it to me.** — *Si el miércoles sigue bloqueado, escálalo a mí.* — escalado.
 
 ## 4. Errores típicos de hispanohablantes

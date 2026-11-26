@@ -66,7 +66,7 @@ C1. b · C2. c · C3. d · C4. b · C5. a
 3. «I'm away ___ Friday» describe un estado continuo. — a) by · b) until · c) within · d) for
 4. ¿Cuál es la petición más suave? — a) Send me the file. · b) You must send the file. · c) Please send the file. · d) Would you mind sending the file?
 5. «I'd like you ___ the migration.» — a) lead · b) leading · c) to lead · d) led
-6. ¿Qué significa *bandwidth* en el trabajo? — a) Capacidad disponible · b) Ancho de banda técnico · c) Velocidad de red · d) Tamaño de archivo
+6. «Do you have the bandwidth for this?» significa… — a) ¿Tienes capacidad para esto? · b) ¿Tienes ancho de banda? · c) ¿Tienes velocidad de red? · d) ¿Tienes espacio en disco?
 7. «I'm just ___ the report.» — a) chasing · b) chase · c) chased · d) to chase
 8. «Please ___ the invoice today.» — a) to send · b) sending · c) send · d) sent
 

@@ -46,16 +46,16 @@
 **C. Elige la opción correcta.**
 
 1. We have three items ___ the agenda. — a) in · b) at · c) on · d) of
-2. Could you ___ the minutes today? — a) take · b) make · c) do · d) write
-3. We ___ a decision about the supplier. — a) took · b) made · c) did · d) had
-4. We agreed ___ the new deadline. — a) with · b) to · c) about · d) on
+2. Could you ___ the minutes today? — a) take · b) make · c) do · d) put
+3. We ___ a decision about the supplier. — a) did · b) made · c) done · d) make
+4. We agreed ___ the pilot for a month. — a) to run · b) run · c) running · d) ran
 5. Let's ___ the pricing discussion offline. — a) take · b) make · c) bring · d) put
 
 <details><summary>Respuestas</summary>
 
 A1. agenda · A2. purpose · A3. push · A4. offline · A5. circulate
 B1. Ana will send the contract by Friday. · B2. We'll review the budget next Tuesday. · B3. Tom will send the supplier list by Friday. · B4. Marta will present the pilot results on 15 March. · B5. I'll circulate the minutes today.
-C1. c · C2. a · C3. b · C4. d · C5. a
+C1. c · C2. a · C3. b · C4. a · C5. a
 
 </details>
 
@@ -63,9 +63,9 @@ C1. c · C2. a · C3. b · C4. d · C5. a
 
 1. ¿Qué fija quien abre la reunión? — a) Solo la hora · b) Solo los asistentes · c) Propósito, agenda y tiempo · d) El acta final
 2. «There are three items ___ the agenda.» — a) in · b) at · c) of · d) on
-3. «Could you ___ the minutes?» — a) do · b) make · c) take · d) write
-4. «We ___ a decision about the supplier.» — a) made · b) took · c) did · d) had
-5. «We agreed ___ the new deadline.» — a) with · b) about · c) to · d) on
+3. «Could you ___ the minutes?» — a) do · b) make · c) take · d) put
+4. «We ___ a decision about the supplier.» — a) made · b) did · c) done · d) make
+5. «We agreed ___ the pilot for a month.» — a) to run · b) run · c) running · d) ran
 6. «Let's ___ that and come back to it.» — a) park · b) stop · c) leave · d) close
 7. ¿Qué le falta a una acción para ser útil? — a) Cortesía · b) Dueño y fecha · c) Un adjetivo · d) Una disculpa
 8. «We'll take it ___ and come back on Thursday.» — a) offline · b) online · c) outside · d) away
@@ -76,7 +76,7 @@ C1. c · C2. a · C3. b · C4. d · C5. a
 2. d) on — *items on the agenda*.
 3. c) take — *take the minutes*.
 4. a) made — *make a decision*.
-5. d) on — *agree on* un tema.
+5. a) to run — *agree to* + infinitivo.
 6. a) park — aparcar un tema.
 7. b) Dueño y fecha — sin ellos no se ejecuta.
 8. a) offline — *take it offline* es tratarlo fuera de la sala.

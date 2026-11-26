@@ -64,7 +64,7 @@ C1. b · C2. c · C3. b · C4. b · C5. b
 1. ¿Qué es una objeción? — a) Un rechazo definitivo · b) Una queja formal · c) Una petición de información · d) Un descuento
 2. ¿Cuál es el primer paso del bucle? — a) Reconocer · b) Responder · c) Confirmar · d) Aclarar
 3. «It depends ___ the volume.» — a) of · b) on · c) in · d) from
-4. ¿Qué pregunta convierte un no en información? — a) «Why not, exactly?» · b) «Are you sure?» · c) «Can I discount?» · d) «What would need to be true?»
+4. ¿Qué pregunta convierte un no en información? — a) «Would you like a discount?» · b) «Are you sure?» · c) «Can I call you next week?» · d) «What would need to be true?»
 5. «We can ___ a discount.» — a) to offer · b) offering · c) offer · d) offers
 6. ¿Cómo se cierra sin presión? — a) Insistiendo cada día · b) Proponiendo un paso pequeño · c) Bajando el precio · d) Llamando al jefe
 7. «I look forward to ___ from you.» — a) hearing · b) hear · c) heard · d) to hear

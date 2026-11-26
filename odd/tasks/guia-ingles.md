@@ -17,15 +17,15 @@ Rama: `main` (repo local) · Entrega: commits por unidad de trabajo · Runner: `
 |---|---|---|---|---|
 | T1 | S1, S2 | inline | hecho | `AUDITORIA.md`, `curriculum.json` (428 clases) |
 | T2 | S4 | inline | hecho | `MISSION.md`, `PLAN.md`, `RESOURCES.md`, `GLOSSARY.md`, `assets/` |
-| T3 | S3 | delegado | en curso | lotes `01-*` |
-| T4 | S3 | delegado | pendiente | lotes `02-*` |
-| T5 | S3 | delegado | pendiente | lotes `03-*` |
-| T6 | S3 | delegado | pendiente | lotes `04-*`, `05-*` |
-| T7 | S3 | delegado | pendiente | lotes `06-*`, `07-*` |
-| T8 | S3, S4 | delegado | pendiente | `reference/*.html` |
-| T9 | S3, S4 | delegado | pendiente | `lessons/*.html` |
-| T10 | S6 | delegado | pendiente | QA de contenido por nivel |
-| T11 | S6 | inline | pendiente | informe final con conteos |
+| T3 | S3 | delegado | hecho | 428/428 clases, `qa.py` limpio |
+| T4 | S3 | delegado | hecho | lotes `02-*` |
+| T5 | S3 | delegado | hecho | lotes `03-*` |
+| T6 | S3 | delegado | hecho | lotes `04-*`, `05-*` |
+| T7 | S3 | delegado | hecho | lotes `06-*`, `07-*` |
+| T8 | S3, S4 | delegado | hecho | `reference/*.html` |
+| T9 | S3, S4 | delegado | hecho | `lessons/*.html` |
+| T10 | S6 | delegado | hecho | QA de contenido por nivel |
+| T11 | S6 | inline | hecho | informe final con conteos |
 
 ## Log
 
@@ -76,3 +76,10 @@ Decisiones: carpetas `NN-slug`; cinco archivos por clase (`README.md`, `lesson.h
 `guide.md`, `practice.md`, `notes.md`); QA con severidad y umbrales cognitivos
 (`tools/PEDAGOGY.md`); revisión docente por subagente (`tools/REVIEW-SPEC.md`)
 con veredictos `ok / ajustar / dividir / fusionar`.
+
+### L5 — Cierre
+
+428/428 clases escritas, `qa.py` sin avisos ni bloqueantes, 0 enlaces rotos en
+2245 archivos, quiz probado en Chromium. 10 hojas de referencia, índice de
+lecciones, learning records e informe. Revisión docente de las 428 clases: 277 ok,
+151 ajustadas (claves imposibles, MCQ con dos respuestas, reglas falsas, IPA).

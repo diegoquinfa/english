@@ -80,9 +80,9 @@ La situación y la tarea ocupan dos frases. La acción muestra una decisión y s
 
 1. ✗ *We did the launch and it was good.* · ✓ **I led the launch and we hit the date with 20% more leads.** — primera persona y cifra.
 2. ✗ *Finally, the project was success.* · ✓ **In the end, the project was a success.** — *a success* es sustantivo.
-3. ✗ *I realized me that the channel was weak.* · ✓ **I realized that the channel was weak.** — sin reflexivo.
+3. ✗ *I discussed with my team about the deadline.* · ✓ **I discussed the deadline with my team.** — *discuss* sin preposición.
 4. ✗ *I was responsible to fix the budget.* · ✓ **I was responsible for fixing the budget.** — *for* + *-ing*.
-5. ✗ *We won a lot of time.* · ✓ **We saved a lot of time.** — *save time*.
+5. ✗ *We improved the sales a 20%.* · ✓ **We increased sales by 20%.** — porcentaje con *by*.
 
 ## 5. Vocabulario y expresiones
 

@@ -32,7 +32,7 @@ Agradece, muestra entusiasmo y pide la oferta completa por escrito: *Could you s
 
 ### 2.3 La contraoferta: un número, una razón, flexibilidad
 
-Fórmula: agradecimiento, ancla concreta, razón breve y una concesión. Nombra una cifra, no un rango vago. Investiga el mercado antes de decirla.
+Fórmula: agradecimiento, ancla concreta, razón breve y una concesión. Cuando ya hay una oferta sobre la mesa, nombra una cifra; el rango investigado se usa antes, en la conversación de *salary expectations*. Investiga el mercado antes de decirla.
 
 > Based on my five years in B2B marketing and the scope we discussed, I was hoping for €60,000. I'm flexible on the start date.
 

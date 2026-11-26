@@ -62,7 +62,7 @@ El cierre tiene tres partes: cantidad, uso y hito. *We're raising €500k.* / *H
 
 ## 4. Errores típicos de hispanohablantes
 
-1. ✗ *We want to raise 500k euros.* · ✓ **We're raising €500,000.** — cantidad concreta y en curso.
+1. ✗ *We want to raise 500k euros.* · ✓ **We want to raise €500,000.** — la moneda va delante y sin *euros*.
 2. ✗ *Our revenue grows in 15% monthly.* · ✓ **Revenue grows 15% every month.** — sin *in*.
 3. ✗ *The market is very big.* · ✓ **There are 400,000 shops in Europe.** — cifra, no adjetivo.
 4. ✗ *We have a lot of users.* · ✓ **We have 120 paying shops.** — clientes de pago.

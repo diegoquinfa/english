@@ -54,7 +54,7 @@
 <details><summary>Respuestas</summary>
 
 A1. to · A2. attached · A3. to · A4. by · A5. regards
-B1. Subject: Request: pricing for 500 units · B2. I'm writing to ask about the contract. · B3. Could you confirm the date? I've added the details below. · B4. Could you confirm two things: 1) the date, 2) the name of the courier? · B5. I look forward to hearing from you.
+B1. Subject: Pricing request — 500 units · B2. I'm writing to ask about the contract. · B3. Could you confirm the date? I've added the details below. · B4. Could you confirm two things: 1) the date, 2) the name of the courier? · B5. I look forward to hearing from you.
 C1. b · C2. c · C3. b · C4. c · C5. a
 
 </details>
@@ -66,7 +66,7 @@ C1. b · C2. c · C3. b · C4. c · C5. a
 3. «Please find ___ the contract.» — a) attach · b) attaching · c) attached · d) attachment
 4. «I look forward to ___ from you.» — a) hear · b) heard · c) hearing · d) hears
 5. ¿Dónde va la petición en un correo profesional? — a) Al final · b) En la primera línea · c) En el asunto solo · d) En el posdata
-6. «Dear Mr García» se escribe correctamente… — a) Dear Mr. García: · b) Dear Mr Garcia, · c) Dear Mr García, · d) Dear Mr, García
+6. «Dear Mr García» se escribe correctamente… — a) Dear Mr. García: · b) Dear Mr García; · c) Dear Mr García, · d) Dear Mr, García
 7. Cierras a un cliente cuyo apellido conoces con… — a) Yours faithfully · b) Yours sincerely · c) Cheers · d) Bye
 8. «I've ___ Ana from Procurement.» — a) copied · b) copy · c) copying · d) copies
 

@@ -64,7 +64,7 @@ C1. a · C2. a · C3. b · C4. a · C5. c
 1. ¿Cómo se abre una llamada de soporte? — a) «Tell me what you need» · b) «This is Ana; how can I help?» · c) «Who is calling, please?» · d) «Please wait a moment»
 2. ¿Qué haces antes de compartir datos? — a) Transferir · b) Escalar · c) Colgar · d) Verificar la identidad
 3. «Could you ___ that?» — a) repeat · b) repeat me · c) repeat to me · d) repeating
-4. ¿Cómo pides espera? — a) «Wait a moment» · b) «Hold the line a moment» · c) «Could you hold for a moment?» · d) «Stop talking»
+4. ¿Cómo pides espera? — a) «Wait a moment» · b) «Holding a moment» · c) «Could you hold for a moment?» · d) «Stop talking»
 5. «I'll put you ___ to billing.» — a) with · b) through · c) to · d) on
 6. ¿Qué das al cliente para seguir el caso? — a) Un descuento · b) Tu extensión personal · c) Un correo · d) Un número de referencia
 7. «I can't ___ you.» — a) hear · b) listen · c) hearing · d) to hear

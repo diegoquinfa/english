@@ -10,6 +10,7 @@ respuestas y espacio para tus notas.
 - [PLAN.md](PLAN.md) — orden de estudio y cómo usar la guía.
 - [GLOSSARY.md](GLOSSARY.md) — glosario de términos gramaticales.
 - [RESOURCES.md](RESOURCES.md) — fuentes de confianza y comunidades.
+- [INFORME.md](INFORME.md) — qué se hizo, métricas y verificación.
 - [reference/](reference/README.md) — hojas de referencia para imprimir.
 - [learning-records/](learning-records/) — lo que ya sabes y lo que aprendiste.
 

@@ -61,7 +61,7 @@ C1. a · C2. b · C3. b · C4. b · C5. b
 
 ## 7. Autoevaluación
 
-1. ¿Qué va antes del sustantivo? — a) El adjetivo · b) El artículo · c) El verbo · d) La preposición
+1. ¿Dónde va el adjetivo en inglés? — a) Delante del sustantivo · b) Detrás del sustantivo · c) Al final de la frase · d) Antes del verbo
 2. «People ___ rent in the city.» — a) which · b) who · c) what · d) whose
 3. «A ___ restaurant.» — a) Italian small · b) Italian of small · c) small Italian · d) small of Italian
 4. «People ___ 30.» — a) more than · b) major than · c) above of · d) over
@@ -72,7 +72,7 @@ C1. a · C2. b · C3. b · C4. b · C5. b
 
 <details><summary>Respuestas y por qué</summary>
 
-1. a) El adjetivo — en inglés va delante: *young people*.
+1. a) Delante del sustantivo — en inglés va delante: *young people*.
 2. b) who — *who* se usa para personas.
 3. c) small Italian — tamaño antes de origen.
 4. d) over — *people over 30*.

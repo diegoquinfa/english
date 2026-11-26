@@ -65,7 +65,7 @@ En estilo de acta se omite el verbo auxiliar: *Ana to send the contract by Frida
 
 ### Contraste con el español
 
-«Orden del día» es *agenda*; *order of the day* no se usa en reuniones. «Acta» es *minutes*, siempre en plural: *take the minutes*. «Tomar una decisión» es *make a decision*, no *take*. «Quedamos en probarlo» es *we agreed to test it*. Y «discutir sobre el precio» pierde la preposición: *discuss the price*.
+«Orden del día» es *agenda*; *order of the day* no se usa en reuniones. «Acta» es *minutes*, siempre en plural: *take the minutes*. «Tomar una decisión» es *make a decision*; *take a decision* existe en británico formal, pero *make* es la forma segura. «Quedamos en probarlo» es *we agreed to test it*. Y «discutir sobre el precio» pierde la preposición: *discuss the price*.
 
 ## 3. Ejemplos
 
@@ -84,8 +84,8 @@ En estilo de acta se omite el verbo auxiliar: *Ana to send the contract by Frida
 
 1. ✗ *In the order of the day we have three points.* · ✓ **We have three items on the agenda.** — *agenda*, no *order of the day*.
 2. ✗ *Can you take the act of the meeting?* · ✓ **Could you take the minutes?** — *minutes*, en plural.
-3. ✗ *We took a decision about the supplier.* · ✓ **We made a decision about the supplier.** — *make a decision*.
-4. ✗ *We agreed with the new deadline.* · ✓ **We agreed on the new deadline.** — *agree on* un tema.
+3. ✗ *We did a decision about the supplier.* · ✓ **We made a decision about the supplier.** — *make*, no *do*.
+4. ✗ *We agreed in testing it.* · ✓ **We agreed to test it.** — *agree to* + infinitivo.
 5. ✗ *Let's discuss about the pricing.* · ✓ **Let's discuss the pricing.** — *discuss* sin preposición.
 
 ## 5. Vocabulario y expresiones

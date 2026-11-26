@@ -76,27 +76,43 @@ OK: el quiz responde, corrige y actualiza el marcador
 
 Enlaces internos (`tools/check_links.py`): 0 rotos.
 
-Revisión docente hecha:
+Revisión docente de las 428 clases, por un revisor distinto del autor:
 
-- A1 01–05 (43 clases) → 31 ok, 12 ajustadas. Informe: `qa/a1-01-05.md`.
-- A1 06–10 (51 clases) → 31 ok, 20 ajustadas (16 corregidas en el sitio).
-  Informe: `qa/a1-06-10.md`.
-- A2 en curso al cerrar este informe; los informes quedan en `qa/`.
+| Nivel | Clases | ok | ajustadas |
+|---|---:|---:|---:|
+| A1 | 94 | 62 | 32 |
+| A2 | 78 | 52 | 26 |
+| B1 | 95 | 77 | 18 |
+| B2 | 55 | 29 | 26 |
+| C1 | 39 | 19 | 20 |
+| Específicos | 35 | 25 | 10 |
+| Negocios | 32 | 13 | 19 |
+| **Total** | **428** | **277** | **151** |
 
-Las correcciones no fueron cosméticas: respuestas dobles válidas
-(*fits/suits*, *usually don't*, *Brazilians*), una afirmación falsa sobre
-cortesía, dos errores de IPA/ortografía, enunciados rotos y claves que
-contradecían la regla enseñada.
+Informes: `qa/a1-01-05.md`, `qa/a1-06-10.md`, `qa/a2-01-05.md`,
+`qa/a2-06-09.md`, `qa/b1-01-05.md`, `qa/b1-06-11.md`, `qa/b2-01-04.md`,
+`qa/b2-05-07.md`, `qa/c1.md`, `qa/especificos.md`, `qa/negocios.md`.
+
+Las correcciones no fueron cosméticas. Categorías encontradas:
+
+- **MCQ con dos respuestas válidas** (el defecto más frecuente, >100 ítems):
+  *fits/suits*, *usually don't*, *Brazilians*, *take a decision*, *begin/commence*.
+- **Claves imposibles o erróneas**: un ejercicio de pasiva sin solución pasiva, una
+  clave `Harden` donde la respuesta era `Least privilege`, un ítem con «You ___
+  to apologise» sin opción correcta.
+- **Reglas falsas**: «*the* no se usa con nacionalidades», «*take a decision* es
+  incorrecto», «*click on the link* es incorrecto», un «posesivo doble» inexistente.
+- **IPA y ortografía**: *wrist* /rɪst/ (w muda), *resyllabification*, *-ought* = /ɔːt/.
+- **Enunciados rotos o contradictorios** y objetivos que describían otra clase.
 
 ## 5. Decisiones y límites conocidos
 
 - **Formato de exámenes:** el módulo TOEFL asume el iBT mejorado (Reading y
   Listening adaptativos; Writing email + discusión; Speaking listen-and-repeat +
   interview). Si el examen objetivo es la versión anterior, hay que ajustar 4 clases.
-- **Revisión docente:** A1 está revisado completo; A2 se revisó al cerrar. B1, B2,
-  C1, específicos y negocios tienen QA automático limpio (0 avisos, 0
-  bloqueantes) pero no revisión docente adicional. Es el siguiente trabajo, no
-  contenido faltante.
+- **Revisión docente:** completada en los 7 niveles (428 clases). El criterio de
+  ambigüedad aplicado fue: el MCQ admite una sola respuesta; los bloques A/B/C
+  pueden documentar variantes para el tutor.
 - **Autoevaluación vs práctica:** en parte de A1 el quiz repite ítems del bloque C
   de la práctica. No es un error, pero reduce el valor de recuperación; corregirlo
   exige reescribir ~270 ítems y quedó documentado como mejora pendiente.

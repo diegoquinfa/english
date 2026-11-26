@@ -65,7 +65,7 @@ C1. b · C2. a · C3. c · C4. b · C5. b
 2. «Ana, you have the ___» significa «Ana, tienes la palabra». — a) word · b) voice · c) turn · d) floor
 3. «We're ___; let's return to the decision.» — a) side-tracking · b) side-walking · c) back-walking · d) off-walking
 4. ¿Qué es un «straw poll»? — a) Una votación oficial · b) Una encuesta pagada · c) Un sondeo informal · d) Una lista de temas
-5. «We ___ an agreement on the budget.» — a) arrived · b) reached · c) got · d) took
+5. «We ___ an agreement on the budget.» — a) arrived · b) reached · c) did · d) took
 6. ¿Para qué sirve el «parking lot»? — a) Aparcar temas para luego · b) Cerrar la reunión · c) Votar una propuesta · d) Repartir turnos
 7. «I ___ the meeting every Monday.» — a) preside · b) direct · c) lead on · d) chair
 8. ¿Qué prueba el compromiso al cerrar? — a) Pedir otra reunión · b) Preguntar si alguien ve un problema · c) Leer el acta en voz alta · d) Repetir la agenda

@@ -759,7 +759,7 @@ LEVELS = [
             {
                 "dir": "05-examenes",
                 "title": "Preparación de exámenes: TOEFL e IELTS",
-                "goal": "Conocer el formato y las estrategias de TOEFL iBT e IELTS académico.",
+                "goal": "Conocer el formato (TOEFL iBT posterior a enero de 2026) y las estrategias de TOEFL e IELTS académico.",
                 "classes": [
                     ("toefl-reading", "TOEFL Reading: tipos de pregunta", "resolver las preguntas del reading"),
                     ("toefl-listening", "TOEFL Listening: apuntes y respuestas", "tomar notas y elegir la respuesta"),

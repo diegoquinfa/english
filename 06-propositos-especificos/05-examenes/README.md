@@ -3,7 +3,7 @@
 - **Nivel:** Propósitos específicos
 - **Clases:** 9
 
-**Objetivo del curso:** Conocer el formato y las estrategias de TOEFL iBT e IELTS académico.
+**Objetivo del curso:** Conocer el formato (TOEFL iBT posterior a enero de 2026) y las estrategias de TOEFL e IELTS académico.
 
 ## Clases
 

@@ -67,7 +67,7 @@ C1. a · C2. b · C3. c · C4. b · C5. a
 4. Un paso de 4,0 % a 3,8 % es… — a) Un cambio del 0,2 % · b) Dos puntos porcentuales · c) Un cambio de dos veces · d) 0,2 puntos porcentuales
 5. «Se mantuvo estable» se dice… — a) held steady · b) holded steady · c) held stable · d) stayed steadied
 6. ¿Qué significa *impressions*? — a) Personas distintas alcanzadas · b) Veces que apareció · c) Clics en el enlace · d) Dinero gastado
-7. «Link clicks ___ 38%.» — a) felt · b) fell · c) rose · d) raised
+7. «Los clics subieron un 38 %» → «Link clicks ___ 38%.» — a) felt · b) fell · c) rose · d) raised
 8. ¿Qué se mira primero al leer un informe? — a) El presupuesto · b) El diseño · c) La firma · d) Qué cambió
 
 <details><summary>Respuestas y por qué</summary>

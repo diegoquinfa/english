@@ -53,7 +53,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. point · A2. driving · A3. down · A4. be · A5. deadlock
+A1. point · A2. driving (también vale *pushing*, si hablas de presión de costes) · A3. down · A4. be · A5. deadlock
 B1. If you can take twenty units, we can come down on price. · B2. If you can accept a longer contract, we can deliver earlier. · B3. If you can pay in 30 days, we can extend support. · B4. If you can give us a public reference, we can include training. · B5. If you place the full order, we can offer a two-year warranty.
 C1. b · C2. b · C3. c · C4. a · C5. b
 
@@ -62,10 +62,10 @@ C1. b · C2. b · C3. c · C4. a · C5. b
 ## 7. Autoevaluación
 
 1. ¿Qué hace válida una primera cifra? — a) Que sea redonda · b) Que sea baja · c) Que la diga el cliente · d) Que tenga una razón
-2. «What's ___ the budget this quarter?» — a) moving · b) driving · c) pushing · d) leading
+2. «¿Qué está impulsando el presupuesto este trimestre?» → «What's ___ the budget this quarter?» — a) driving · b) drive · c) driven · d) drives
 3. ¿Qué es una «posición» en una negociación? — a) Lo que piden · b) Lo que necesitan · c) Lo que ofrecen · d) Lo que temen
 4. «If you take twenty units, we ___ come down to nine.» — a) can · b) could to · c) can to · d) will can
-5. «We reached a ___ after three hours.» — a) dead point · b) dead end · c) deadlock · d) deadline
+5. «We reached a ___ after three hours.» — a) dead point · b) dead heat · c) deadlock · d) deadline
 6. ¿Qué es tu «bottom line»? — a) Tu primera oferta · b) Tu mejor cliente · c) Tu resumen final · d) Tu mínimo aceptable
 7. «Can you ___ me a discount?» — a) make · b) do · c) offer · d) put
 8. ¿Qué haces al cerrar un acuerdo? — a) Lo dejas verbal · b) Lo pones por escrito · c) Lo anuncias público · d) Lo repites mañana
@@ -73,7 +73,7 @@ C1. b · C2. b · C3. c · C4. a · C5. b
 <details><summary>Respuestas y por qué</summary>
 
 1. d) Que tenga una razón — una cifra sin base se descarta.
-2. b) driving — *what's driving the budget*.
+2. a) driving — *what's driving the budget*.
 3. a) Lo que piden — el interés es lo que hay detrás.
 4. a) can — *can* sin *to* tras *we*.
 5. c) deadlock — *dead point* no existe.

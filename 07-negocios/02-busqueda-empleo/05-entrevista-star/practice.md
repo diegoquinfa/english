@@ -46,7 +46,7 @@
 **C. Elige la opción correcta.**
 
 1. I ___ responsible for fixing the budget. — a) am · b) is · c) are · d) be
-2. We ___ a lot of time. — a) saved · b) won · c) earned · d) gained
+2. We ___ a lot of time. — a) saved · b) won · c) earned · d) achieved
 3. ___ the end, the project was a success. — a) At · b) In · c) On · d) By
 4. I realized ___ the channel was weak. — a) me · b) that · c) to · d) of
 5. I had ___ deliver the campaign. — a) to · b) for · c) of · d) at
@@ -65,7 +65,7 @@ C1. a · C2. a · C3. b · C4. b · C5. a
 2. ¿Qué parte ocupa más tiempo? — a) Situación · b) Tarea · c) Acción · d) Aprendizaje
 3. «I ___ responsible for the budget.» — a) am · b) is · c) are · d) be
 4. ¿Qué añade la L? — a) Una cifra · b) Una reflexión · c) Un saludo · d) Una fecha
-5. «We ___ a lot of time.» — a) saved · b) won · c) earned · d) gained
+5. «We ___ a lot of time.» — a) saved · b) won · c) earned · d) achieved
 6. ¿Cómo empieza una historia? — a) En primera persona · b) En tercera persona · c) En pasiva · d) Con una cita
 7. «___ the end, we chose option B.» — a) At · b) In · c) On · d) By
 8. ¿Qué hace reutilizable una historia? — a) Cambiar la cifra · b) Cambiar el énfasis · c) Cambiar el resultado · d) Cambiar el nombre

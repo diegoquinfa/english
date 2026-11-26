@@ -47,7 +47,7 @@
 
 1. In the stand-up I give a ___ update. — a) sixty-second · b) sixty-seconds · c) sixty second's · d) sixty seconds
 2. I'm blocked ___ the missing figures. — a) for · b) by · c) with · d) at
-3. Just a ___: the report will be late. — a) heads-up · b) head-up · c) heads up · d) head's up
+3. Just a ___: the report will be late. — a) heads-up · b) head-up · c) heads-up's · d) head's up
 4. Ana will send the contract ___ Friday. — a) until · b) within · c) by · d) on
 5. I'll ___ in Legal before we sign. — a) loop · b) look · c) take · d) run
 
@@ -64,7 +64,7 @@ C1. a · C2. b · C3. a · C4. c · C5. a
 1. ¿Qué produce un *stand-up*? — a) Un parte de 60 segundos · b) Un acta completa · c) Un contrato · d) Un presupuesto
 2. «I'm blocked ___ the missing figures.» — a) for · b) with · c) at · d) by
 3. «Ana will send it ___ Friday.» como fecha límite. — a) until · b) by · c) within · d) on
-4. «Just a ___: the report will be late.» — a) head-up · b) heads-up · c) heads up · d) head's up
+4. «Just a ___: the report will be late.» — a) head-up · b) heads-up · c) heads-up's · d) head's up
 5. ¿Qué lleva una acción para ser ejecutable? — a) Cortesía y disculpa · b) Dueño y fecha · c) Adjetivo y adverbio · d) Contexto y saludo
 6. «I'll ___ in Legal before we sign.» — a) take · b) run · c) look · d) loop
 7. «I work in Sales ___ a bank.» — a) in · b) on · c) at · d) of
@@ -75,7 +75,7 @@ C1. a · C2. b · C3. a · C4. c · C5. a
 1. a) Un parte de 60 segundos — tres frases.
 2. d) by — *blocked by*.
 3. b) by — fecha límite.
-4. b) heads-up — el guion es parte de la palabra.
+4. b) heads-up — compuesto con guion, como *follow-up*.
 5. b) Dueño y fecha — sin ellos no se ejecuta.
 6. d) loop — *loop in*.
 7. c) at — la empresa pide *at*.

@@ -68,7 +68,7 @@ C1. a · C2. a · C3. b · C4. a · C5. a
 5. «I'd like to apply ___ the role.» — a) for · b) to · c) at · d) on
 6. ¿Cuándo conviene aplicar? — a) Con el 100 % de requisitos · b) Con el 70 % de requisitos · c) Solo si eres perfecto · d) Solo con un referido
 7. «Salary based ___ experience.» — a) on · b) in · c) of · d) at
-8. ¿Qué NO haces con las palabras clave? — a) Ignorarlas por completo · b) Copiarlas en CV y LinkedIn · c) Borrarlas del anuncio · d) Traducirlas libremente
+8. ¿Qué haces con las palabras clave de la oferta? — a) Copiarlas tal cual en CV y LinkedIn · b) Traducirlas a tu manera · c) Sustituirlas por sinónimos · d) Dejarlas solo en la oferta
 
 <details><summary>Respuestas y por qué</summary>
 
@@ -79,7 +79,7 @@ C1. a · C2. a · C3. b · C4. a · C5. a
 5. a) for — *apply for* + puesto.
 6. b) Al 70 % de requisitos — nadie cumple el cien por cien.
 7. a) on — *based on*.
-8. d) Traducirlas libremente — el filtro busca la palabra exacta.
+8. a) Copiarlas tal cual en CV y LinkedIn — el filtro busca la palabra exacta.
 
 </details>
 

@@ -35,7 +35,7 @@ La posición es lo que piden; el interés es lo que necesitan. *We need a 10% di
 
 Una concesión sola es un regalo; con condición, es un intercambio: *If you can take twenty units, we can come down to nine.* La fórmula es *if + lo que dan, we can + lo que dan ustedes*. Si la oferta no llega: *That's below where we need to be.* Y si están cerca: *We're close, but not there yet.*
 
-Una regla práctica: no aceptes la primera oferta, ni la tuya ni la suya. Si la suya llega antes que la tuya, respondes con una pregunta: *What else can you offer?*
+Una regla práctica: no aceptes la primera oferta. Si la suya llega antes que tu ancla, respondes con una pregunta: *What else can you offer?*
 
 ### 2.4 Cerrar y dejar constancia
 
@@ -53,7 +53,7 @@ Antes de negociar decides tu *bottom line* y tu alternativa: *If we can't reach 
 4. **If you can take twenty units, we can come down to nine.** — *Si puede llevarse veinte unidades, podemos bajar a nueve.* — condición.
 5. **That's below where we need to be.** — *Eso está por debajo de lo que necesitamos.* — mantener.
 6. **We're close, but not there yet.** — *Estamos cerca, pero todavía no.* — presión suave.
-7. **If we can't reach nine, we'll stay with our current supplier.** — *Si no llegamos a nueve, seguiremos con nuestro proveedor actual.* — alternativa.
+7. **If we can't reach nine, we'll stay with our current supplier.** — *Si no llegamos a nueve, seguiremos con nuestro proveedor actual.* — alternativa (se piensa, no se anuncia).
 8. **So we have a deal: nine per unit, delivery by 30 June.** — *Entonces hay trato: nueve por unidad, entrega antes del 30 de junio.* — cierre.
 9. **I'll send the summary today so we're aligned.** — *Enviaré el resumen hoy para que estemos alineados.* — constancia.
 10. **Let's take a break and come back with two options each.** — *Hagamos una pausa y volvamos con dos opciones cada uno.* — deadlock.

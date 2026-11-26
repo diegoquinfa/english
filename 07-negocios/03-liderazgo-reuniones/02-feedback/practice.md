@@ -30,7 +30,7 @@
 **A. Completa con la palabra correcta.**
 
 1. Can I give you some ___ on the client call?
-2. In yesterday's call, you ___ the client twice.
+2. In yesterday's call, you ___ the client twice. (interrupt)
 3. The client stopped asking questions; that was the ___.
 4. Next time, let her ___ before you answer.
 5. What worked ___ was how you handled the pricing question.

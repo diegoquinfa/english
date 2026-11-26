@@ -66,7 +66,7 @@ Si alguna respuesta es no, el anuncio no está listo.
 2. ✗ *I invite you to try our app.* · ✓ **Try our app.** — el inglés evita el *I invite you*.
 3. ✗ *Download it already.* · ✓ **Download it now.** — *already* no traduce «ya» aquí.
 4. ✗ *Free trial of 14 days.* · ✓ **A 14-day free trial.** — número y *free* antes del sustantivo.
-5. ✗ *Click in the link.* · ✓ **Click the link.** — *click* + objeto directo.
+5. ✗ *Click in the link.* · ✓ **Click the link.** — *click* + objeto directo (o *click on the link*).
 
 ## 5. Vocabulario y expresiones
 

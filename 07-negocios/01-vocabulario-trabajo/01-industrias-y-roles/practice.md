@@ -45,7 +45,7 @@
 
 **C. Elige la opción correcta.**
 
-1. I work ___ a fintech startup. — a) in · b) at · c) as · d) of
+1. I work ___ Norvia, a fintech startup. — a) in · b) at · c) as · d) of
 2. She's ___ engineer at Siemens. — a) a · b) an · c) the · d) no article
 3. Who are you ___ charge of? — a) on · b) at · c) in · d) for
 4. He ___ to the Head of Legal. — a) reports · b) report · c) is report · d) reporting
@@ -53,7 +53,7 @@
 
 <details><summary>Respuestas</summary>
 
-A1. in · A2. at · A3. for · A4. in · A5. as
+A1. in · A2. at · A3. for (también *at*, si describes el lugar) · A4. in · A5. as
 B1. Tom works in IT support and reports to the CTO. · B2. Sofía heads Procurement and manages six buyers. · B3. I'm in charge of the marketing budget. · B4. We're part of a Sales team of twelve. · B5. Elena was promoted to regional director last year.
 C1. b · C2. b · C3. c · C4. a · C5. c
 

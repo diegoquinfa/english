@@ -40,7 +40,7 @@
 1. *The decision today is whether to delay the launch.*
 2. *We're two points behind plan, and here is why.*
 3. *Next time, let the client finish before you answer.*
-4. *Ana, you have the floor.*
+4. *I'm hearing two options; let's take a straw poll.*
 5. *I'll send the decision log this afternoon.*
 
 **C. Elige la opción correcta.**
