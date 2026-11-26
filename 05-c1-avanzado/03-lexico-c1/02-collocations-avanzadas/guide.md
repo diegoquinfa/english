@@ -82,7 +82,7 @@ El español agrupa bajo «fuerte» lo que el inglés reparte: *strong coffee*, *
 ## 4. Errores típicos de hispanohablantes
 
 1. ✗ *The scandal caused a big damage to the brand.* · ✓ **The scandal inflicted serious damage on the brand.** — *damage* es incontable y pide *inflict* o *cause* + *serious*.
-2. ✗ *There is strong pressure on the minister.* · ✓ **There is mounting pressure on the minister.** — la presión que crece es *mounting*.
+2. ✗ *The board was severely concerned about the delay.* · ✓ **The board was deeply concerned about the delay.** — *severely* pide daño o restricción, no emoción.
 3. ✗ *This is a deeply important issue.* · ✓ **This is a hugely important issue.** — *deeply* pide emociones, no valoraciones.
 4. ✗ *We need to make a delicate balance.* · ✓ **We need to strike a delicate balance.** — el equilibrio se *strike*.
 5. ✗ *The plan met a fierce resistance.* · ✓ **The plan met with fierce resistance.** — *meet with* + reacción.
