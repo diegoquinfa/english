@@ -413,7 +413,7 @@ def split_class(level, course, i, total, slug, title, focus, new):
         f'<div class="goal"><p><strong>Objetivo:</strong> {inline(m["goal"])}</p></div>',
     ]
     if "1. La idea en 60 segundos" in body:
-        parts.append('<p class="lead">' + md_to_html(body["1. La idea en 60 segundos"]) + "</p>")
+        parts.append(md_to_html(body["1. La idea en 60 segundos"]).replace("<p>", '<p class="lead">', 1))
     for name, label in [
         ("2. Explicación", "La explicación"),
         ("3. Ejemplos", "Ejemplos"),

@@ -1,0 +1,28 @@
+# Contables e incontables
+
+- **Nivel:** A1 · Básico
+- **Curso:** Gramática de la oración: piezas y preposiciones
+- **Clase:** 3 de 10
+- **Estado:** pendiente
+
+> **Al terminar esta clase deberías poder:** clasificar sustantivos y elegir cuantificadores.
+
+## Qué hay en esta carpeta
+
+| Archivo | Para qué sirve |
+|---|---|
+| [lesson.html](lesson.html) | La lección: explicación visual y quiz con corrección inmediata. |
+| [guide.md](guide.md) | Referencia comprimida: reglas, ejemplos y vocabulario. |
+| [practice.md](practice.md) | Diagnóstico, ejercicios, autoevaluación y producción libre. |
+| [notes.md](notes.md) | Tus apuntes, dudas y errores de esta clase. |
+
+## Cómo estudiarla (35 min)
+
+1. Abre `lesson.html` y haz el quiz del final sin mirar la guía.
+2. Lee `guide.md` y subraya lo que te sorprenda.
+3. Haz `practice.md` completo y corrige con las respuestas.
+4. Anota en `notes.md` los errores y las dudas para tu tutor IA.
+
+## Navegación
+
+[← Sustantivos y plurales regulares e irregulares](../02-sustantivos-plurales/README.md) · [Índice del curso](../README.md) · [Some, any, much, many y a lot of →](../04-cuantificadores-some-any-much-many/README.md)

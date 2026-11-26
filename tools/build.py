@@ -170,6 +170,28 @@ def skeletons():
     return created
 
 
+def refresh_pending_readmes():
+    """Reescribe el README de las clases sin contenido con la plantilla nueva."""
+    changed = 0
+    for level in LEVELS:
+        for course in level["courses"]:
+            total = len(course["classes"])
+            for idx, (slug, title, focus) in enumerate(course["classes"], 1):
+                d = class_dir(level, course, idx, slug)
+                guide = os.path.join(d, "guide.md")
+                if not os.path.exists(guide):
+                    continue
+                if "## 2. Explicación" in open(guide, encoding="utf-8").read():
+                    continue
+                data = dict(title=title, level=level["title"], course=course["title"],
+                            idx=idx, total=total, focus=focus,
+                            nav=rel_nav(level, course, idx, total))
+                with open(os.path.join(d, "README.md"), "w", encoding="utf-8") as f:
+                    f.write(README.format(**data))
+                changed += 1
+    return changed
+
+
 def write_indexes():
     for level in LEVELS:
         for course in level["courses"]:
@@ -316,6 +338,8 @@ if __name__ == "__main__":
             if os.path.isdir(d):
                 shutil.rmtree(d)
         print("esqueletos creados:", skeletons())
+    if "--refresh-pending" in sys.argv:
+        print("readmes pendientes reescritos:", refresh_pending_readmes())
     if "--skeletons" in sys.argv:
         print("esqueletos creados:", skeletons())
     write_indexes()
